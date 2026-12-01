@@ -752,7 +752,7 @@
                 "name": "SNT",
                 "url": "lgTYzaELt4Hifm5IKles3LmwRVQW8OSgRsGm3JvLGbjm36g8TT6nesfe147V9aD78ix15y5cl7SCH9vOR449Yh6EOLJOACPiLz3tTf2IUZA=",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/snt_7bc364b8e1b049f495af62b271aa81fe.png",
-                "type": "CLEARKEY",
+                "type": "HLS",
                 "drm_license_uri": "",
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
