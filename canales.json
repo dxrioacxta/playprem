@@ -2159,13 +2159,6 @@
                 }
             },
             {
-                "name": "ANTENA 3",
-                "url": "omFEKbLe7cDSIp5N8ioyS4iEnGM01qaMZXkwBjJvBtqsbR1TurVPQtPHbFSxeKlx",
-                "icono": "https://findlogovector.com/wp-content/uploads/2018/12/antena-3-tv-logo-vector.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "HISPAN TV",
                 "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYrLw3l/HCQDCUTuZ9yGP555HoQ4sk4AI+IvPe1N/YhRkA==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Hispantv_logo.jpg",
