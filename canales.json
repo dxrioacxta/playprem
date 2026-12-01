@@ -3203,18 +3203,6 @@
                 }
             },
             {
-                "name": "ESPN 5",
-                "url": "SbYkDcleQhjCK7BeM8VPFP2FMFUOL9yv4HvuLp86/YQH898ZcBzq9LSeLgx0kqpK0mReqDHY78jrd8T+sy5ddg==",
-                "icono": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "ESPN 6",
                 "url": "SbYkDcleQhjCK7BeM8VPFP2FMFUOL9yv4HvuLp86/YQH898ZcBzq9LSeLgx0kqpK1svqX9Sdgm1Wmv69XEt9pA==",
                 "icono": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn-lam.png",
@@ -4022,50 +4010,6 @@
         "name": "🎬 CINES 24/7",
         "samples": [
             {
-                "name": "Los Simpsons 24/7",
-                "url": "LF+XZvF1z3P8JjpdMRedgir+urRTdj7FN7B5NByoJqnvKqJMsj6EJ0lO6TOwMa/BfZ7YLoAOxlOy2WXVTo54YI0IENy8wmIR4SXlzhIx/jFBizdGlqIT6OhCSL2aTPoc",
-                "icono": "https://i.imgur.com/cTGT4H3.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "El Chavo 24/7",
-                "url": "JWt/GRpz2Jr2W1d5DIyH2YRsOfmEocXF9kadkdDEq+yFh4I5sWFcBrHiTVbknTayf0AAhjzK4rtI4v59aWXsQx6EOLJOACPiLz3tTf2IUZA=",
-                "icono": "https://i.imgur.com/XwCFYfF.jpeg",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "CANELA NARCO DRAMA",
-                "url": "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",
-                "icono": "https://i.postimg.cc/htMq2TCY/0-16x9.jpg",
-                "type": "HLS"
-            },
-            {
-                "name": "CANELA CINEMA",
-                "url": "/wPCft4dG2shMrcl+ABXkpGhI0qnwITi4UKlbqmUjHlGJl1E3f0lbB5uPnFXd1AMccYREKDaFaBOlnkU4a3kG5Iv8UsicCR5jiDPkX1ZW7HBNDZyXWrcQI+pPRT+Toov5r1Et+cp0lwGXYZiGYpe/IQ8H1tLr8GI4Gsjh7Z1Ftpv5GC6zfqG7v50Ve/pCsR0cvQH9Ipc7JeBnXTUpvpT+Q==",
-                "icono": "https://i.postimg.cc/P5fqft9B/0-16x9-1.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "CINE PLEX",
-                "url": "/wPCft4dG2shMrcl+ABXkj6V9ev2fMouV7KCHqrGH690jZLfxQSWP91wDvuDJxHaT7ytClLmUSu6tixFaj4r67pJVCUyenEycgKVB/VuAdJgAVrTNiABXFph7N2YQzmQTPppwkP3pHWnVR4KmC4vOMaEba3pP7TgD1r/a1SiAGjwDCsvarUYW3gl8lScZC2ABZn2P+1lXgFhH9EN20PMSQ==",
-                "icono": "https://i.postimg.cc/x89RxrBJ/5af711a09831cab3c68f42ff4db9c356.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "ACCION MEXICANA",
                 "url": "/wPCft4dG2shMrcl+ABXkmDnt/mORu9FenTyObvcygPYs702X+k7le8zhD74eRQIsnWGSeQ5TElF8EsDFrkfXOTFyWclESWVv9VbIkz5g2iwcz92zu5BCQAqHBnlNEm9ynK5PdlnenorbBeiO5ZJSLB8d4KXzPHy1w1t0swGWUBonRqGu/lGm4M6WN6je3rROVcRieGdgCShsLan0eBM2rIBOB4ziupZYhml7dMG7d4=",
                 "icono": "https://i.postimg.cc/vBC1T5ts/1775146310895.png",
@@ -4337,18 +4281,6 @@
         "name": "📺NOVELAS",
         "samples": [
             {
-                "name": "Kanal D Drama",
-                "url": "ZaXH8emkMUyWe5Mtq8gHoU8HsmqoLQ31i3qEudTpeXtQgcghwDibVNOX26LlxDRGfe2K7U03wl7z8aVmCiKUeH+uOx1QMizNYwN2GOzbaEDd8URB/oWhcuZhUuHE+ci+g23IqlGn1LIaH91p+4XesnJv7hBCgm45hNnxVB11oZ/vUnHuVLgbEkPL6ms5fLEQ",
-                "icono": "https://play-lh.googleusercontent.com/gr5NLZ4T3dJdykoSJzHsVjNwv4aXgcDCm5hitLmG-eOmOhtlieUoTJufQrCRS-jhy74",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "CANAL DE LAS ESTRELLAS",
                 "url": "OotkfxVKYvrmYki3XM7UefDfhOztdvmGSkn9SEZHcyPjwbLvxEVzi0AtXFVr5iED0QB86cI0cxQr/4rVJPUcc0kLPGUigM/lWGlRFEZZmLKJyRK1r0P0cjaI767hb++O8Df7fxYHFvPwUeC9C413QEBBI85+2BkuSyxyJThoDJpX2AOwsKL4hEpmITvpcReDCQxXUYXhxAomHbwelMdPwon3Y9YiYO25gf7zKob9Eekb4ztUQzKxrjrSST8rP0IMfA3q5yHLcLuYXLIRQaGsS963vJnyx/F/HPCIDxYiPltVD/mxogtSZ+Dg1jS37G+RDBezyp7r+U2hMB56L2W9+mgEYj38jBucJeNzMQFTTJamWJvLbzWqqi9ifLY/e821GzfpObOxykbbxDr2yR78WHvEagylqImXfBNoFD7bn/Y3345ONaxt3vZmjOgDmoauNF3Rw00z+EVWaRY0Uds5dtGjEb+PexW/LxzVapVsP2b3aX1jWVN6RuyYlMUUsMGDuEH5Ow1ril/+It0j5/LfrFSLm0owL1izr9/toxxyLl2wRXVmaO62tNyMH5ioyaDTMH97zvw84ulJtHffAcbuKG2mMycBtYSkvmAT15t+MZmelY8/tIbkYIMjHdcnI8Py8AM06d3ZU2p1qOc6MN+qXQxP3SjM/cvOBXPKhcXUdJTNaIq6iyyNbVLr4CQtO5Ty9onFxj3Vh8QcMMxN7a9tWrrbmuRLsjU7DCsw2X2WAt+eAO9x68ZAx0E1TMQGJ54w4QX9nlbLIAHDPz2fdK68WblaLF+J1JeL6UQaReQfDBQpyVykWaMy5aoM49etqrL2dB3RI/U0qTSvq2ZwWa0IDVTGdUUXToUm+VefofljsayVgfVTokVfqdZ+UwJzgGvvNbjeF7G8MpOotnJA/u23G5I1943QijMI9ZQdOpEd+2BhAW0ovmz923G/f9mXrwXhlj/3Yk14RwfsFjMRRqK+QgkXr+5j45j90ZUmANUShrBq4hscwhwhSlkp6anvtNnD",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO",
@@ -4409,81 +4341,17 @@
                 }
             },
             {
-                "name": "CORAZON",
-                "url": "HVW0WqBZ0V9Vv1KksH8DWPDf8CdqtPPQkQ7ME7EsedA+GkvA5p016iIkpEOWxjJ8gSG7GPg6eyv8JgbzH8KtaQ==",
-                "icono": "https://i.postimg.cc/1tdkvgqm/Corazon-(TV-channel)-logo-2021.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "ROMANCE",
                 "url": "HVW0WqBZ0V9Vv1KksH8DWPDf8CdqtPPQkQ7ME7EsedA+GkvA5p016iIkpEOWxjJ8A4Yq+sv5lBwX1EH6Qh/HSg==",
                 "icono": "https://i.postimg.cc/L5Wn4z8C/42321ed50967db51d8ca37568d8d16d9.jpg",
                 "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "HISTORIAS DE CORAZON",
-                "url": "HVW0WqBZ0V9Vv1KksH8DWPDf8CdqtPPQkQ7ME7EsedA+GkvA5p016iIkpEOWxjJ8Vfz/yfrox6N8mjNEFjTnvQ==",
-                "icono": "https://i.postimg.cc/kDrj8fNN/Corazon-(TV-channel)-logo-2021-png-utm-source-es-wikipedia.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "RCN +",
-                "url": "sOKQwLTpU1IjIcNsyCBiknaPb+os07C6nlEfG+MSnRxlhGCn/7G8N49vFcxN3nc0sgE4HjOK6lliGaXt0wbt3g==",
-                "icono": "https://i.postimg.cc/XYfXgRt5/MJzu-RAN.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TODO NOVELAS",
-                "url": "CKgaWojAhybRHy4vmIwctgJkcRA6tS4A8bOPpi9Is/71x63xp/bpFYdTTTWmpkTlWObc9kFitEgzU6CvxlvKIjXGquC8cvW6PuVv23vtGtSLQcdtzV44QsDT8NcO41h3IKy5OokmihVRbqhSYEbarUlgqV2H+TCcfN7EGB1aaK+AMDch/uRM0iFafn9TBtPRlzSozECgDAMoowywsQeRBknsozCBWpbBCdv+FDutjP6HsTuhvW0PIczgfcz4FT+aA/VjMMJPSJykOU0QER33y070xa9v9f60/cb2l7r9LkPycJbyAVflxIbI6h4YbUMiyKVBVFF+WJRNYxrufV+PD1TfS6tbxO8sjiMYxL08BrqxBwRUETs/ioBX3BzPm34ppojgoTKzHoagzrsHFnUMBELJxIjf3yn7RwtA3GFQBjuPXNE1hwSgEmebBB5JLhhvJYWW0Kf8x6JKR/NFL3zMLg==",
-                "icono": "https://i.postimg.cc/m2GPFZ5W/images.jpg",
-                "type": "HLS",
                 "drm_license_uri": ""
             }
         ]
     },
     {
         "name": "TELEMUNDO Y UNIVERSO",
-        "samples": [
-            {
-                "name": "TELEMUNDO NOTICIAS",
-                "url": "LySMEIgPk0jYwrFqgeSE17XHpyc0rLnaURn3D4OT5zdPkYEowt78spIEbZ4c8AbwT+K6Xes2uZgYGCSH0sEfRtFb/nSx8P3UlIo595tOL3c124TUk/fLOZzHq0YT3FhtDSzJjelgoBaDhcqV1fkwYVTbaOWH/dUPjMwtqXpDIycjl3VjkhwAxQ/hP5zv9aUZ",
-                "icono": "https://i.postimg.cc/yx613kKm/TELEMUNDOMX.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TELEMUNDO 51",
-                "url": "c7Cgk1XOJAFImSvOLZXhdQXDt3XL6wh+AN2WM6gC+Xude2pe1hwUrCjY5Gkf0QGiYzXT/oXAsr5D+9coOI93vTJIO879YsEEUKsTt56kPrmd60zSoJkZYs+2lajmk39ooBHeOfp5SujGdQerktc2a4JvRpixTYZcnT95yIVEGOOkJn8jcrJCJkGYUt4fOsMoCjC2oqyDLkNbHnUonbwDTQ==",
-                "icono": "https://i.postimg.cc/yx613kKm/TELEMUNDOMX.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TELEMUNDO 52",
-                "url": "iNTXTJO147h0sYGaSmR/SCJdGBMcR8ZTMV3uniye21Kde2pe1hwUrCjY5Gkf0QGiYzXT/oXAsr5D+9coOI93vTJIO879YsEEUKsTt56kPrmd60zSoJkZYs+2lajmk39oelu/uImiKUfyT6GOHapVGEwSLmwCW8JweYRyhxrjrqrZYD0VvG/xbERn4nMeveFAicTklAgFMDi8brWcSpaJyRdaf43SXC4S0iG6Eeh32PM=",
-                "icono": "https://i.postimg.cc/yx613kKm/TELEMUNDOMX.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TELEMUNDO ACCION",
-                "url": "LySMEIgPk0jYwrFqgeSE17XHpyc0rLnaURn3D4OT5zdPkYEowt78spIEbZ4c8AbwT+K6Xes2uZgYGCSH0sEfRtFb/nSx8P3UlIo595tOL3c124TUk/fLOZzHq0YT3FhtDSzJjelgoBaDhcqV1fkwYVTbaOWH/dUPjMwtqXpDIycdSCZpAJLnIZ6gQWueL2WM",
-                "icono": "https://i.postimg.cc/yx613kKm/TELEMUNDOMX.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "UNIVERSO",
-                "url": "PR6U9ku2wu9kMcFTfuVDUBDqgqY455U81lVEn+NATHsSuo84uJdPlUqkUbJtAJ+2",
-                "icono": "https://i.postimg.cc/sDQGfqyR/images-7.jpg",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            }
-        ]
+        "samples": []
     },
     {
         "name": "📺INFANTILES",
@@ -4714,13 +4582,6 @@
         "name": "MÚSICALES🎶",
         "samples": [
             {
-                "name": "Karaoke por Stingray",
-                "url": "sCcK9Cztupin/gbM86S2eW2TTmVoKD7yoE+o27UX+6cV5ExokLeTjw0wqMxvvZ24flgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "MTV Flow Latino",
                 "url": "sCcK9Cztupin/gbM86S2eSxwlgHHe3IgLs9ATY5xhMnfDfPUzjL6JGpumNLPKWOmflgxnFFmNEH2w+7YqBvqHw==",
                 "icono": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
@@ -4756,37 +4617,9 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "XITE REGGAE VIBES",
-                "url": "z8eWPCVNPdgsKg8P2Gt2qS2DseW3uYZ2b1T9JXJ4c9u4llLYOZR6tgEV/a4hQjNBYTcI+Y0xSURsJgA12UocnfbWvCBmVXItWNhVHbKPxuq39L07R+zHzAoylLTbYNApdX3+0lGQEHp+uYoq+iXOkx6EOLJOACPiLz3tTf2IUZA=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "XITE R&B FEELS",
-                "url": "z8eWPCVNPdgsKg8P2Gt2qS2DseW3uYZ2b1T9JXJ4c9u4llLYOZR6tgEV/a4hQjNBYTcI+Y0xSURsJgA12UocnaHR7EKYynpu4//G2nVMWk+39L07R+zHzAoylLTbYNApdX3+0lGQEHp+uYoq+iXOkx6EOLJOACPiLz3tTf2IUZA=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "XITE RAP GAME",
-                "url": "z8eWPCVNPdgsKg8P2Gt2qS2DseW3uYZ2b1T9JXJ4c9u4llLYOZR6tgEV/a4hQjNBYTcI+Y0xSURsJgA12UocnW/POqkC+buUAmYBsu9+LJlMFFSy2tqe5CTzwmwqs6aY4oZ+N66x+WRBFmTR95ZRc35YMZxRZjRB9sPu2Kgb6h8=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "MUSIC TOP",
                 "url": "j7nDCP2QB4cfN5WyLrrNObq8CR5foOV6JREOCBJhyQvUUc2AxbQ0WCvIG0qvrVoabseERUOfmirZt+xW3EU3cUM6vw45DHoIKXYPN/QbM6U=",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/d/de/Musictop_logo_2016.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "BOX PLAYLIST",
-                "url": "IhKSUKIxGK/lAGqK1CFodsxBhIWRqbw8TTkAkTh2k9BNklnaEbSx4EZEnHgeuWmW6yF8EWb0GDIOK00nDH2nXqgNGjZiugcyz194/7bitCWyATgeM4rqWWIZpe3TBu3e",
-                "icono": "https://i.ibb.co/RHVnH98/box-playlist.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
@@ -4798,20 +4631,6 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "VEVO POP",
-                "url": "9QiYsfq++H2KVQR1zXzJNEcIK5c5GPOmk4Qt71jy81xPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XfBiTSh8L8JmXhjrXGJUsaLpPwlT2NoByrxMoEgiTEQJ9Swxfgu4RC7VtvY/H6MSwI=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO POP ESPAÑOL",
-                "url": "BqdLgVKoaFmb5R2SU4fUd4DWerhul41fSN9TIm8McTdPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XeKa2Pfc05R/DtqjERjZxzCsTmoveuWETlwx+41TatdldSwxfgu4RC7VtvY/H6MSwI=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "VEVO RETRO",
                 "url": "mAq90+kmCmP2DB+m5mLYaenL0+Ic4x6Yiz0J/4CTUu/1x63xp/bpFYdTTTWmpkTlWObc9kFitEgzU6CvxlvKIjXGquC8cvW6PuVv23vtGtTdQXrKslWJpvbn08NImAV9KLVUBG17sOTh6ouiKfdDYUNLJk9JEyFPRyJ+X6nLbMg=",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
@@ -4819,43 +4638,8 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "VEVO ´70s & ´80s",
-                "url": "shoZk9q5ahRf5Qg/pkwUITl2VN8pYB3WuzJMAYZyXWxPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XcxwagHzGEJXMmlTBDFrNNdq7WF4hnAsY4CUCDPsrJ2+ByDtCc7jm3peh0zP4nBE4M=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "VEVO '90s & '00s",
                 "url": "O2bvxd9cpJymbFlWD+QWBvr3Cyv07RYaf31kxttg1NBPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XexeuBcKjmmFAPpE7GYDJY7Nlm6QDcvOfva2uzX7UfkM9Swxfgu4RC7VtvY/H6MSwI=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO 2010s",
-                "url": "z8eWPCVNPdgsKg8P2Gt2qS2DseW3uYZ2b1T9JXJ4c9uCz5eaOWlaLteu9Iuk0wiGnf/VCMp0yOIO1W4srRcUyZgtJ0/7vIT1ANIBhp3kaarYkFZsHAlC8qpKO1OIUXPQ",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO COUNTRY",
-                "url": "6hPWpwODMtcCoa+tErPzEsJJAzJ+3opOIJBEZ5Vp42zIg+04bBUgTw2wbWWKk7SYAP80zZ4fzRH3R5e355Acl3l0PdaTi4KxLlirIXrmXeNki1hI0pbL8beE8HezsOkXUBPNdui1FaSxfdGLQl/Xk80SC7mUGkZ4pUd9rJ1bQJQZaau7OcOpbnmEq8QMnoD/",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO ROCK",
-                "url": "xg7lzpXYdHxliV+jAA3iPXE32RYCv+O4C4wuNeVmmnFPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XfaoYh0dPgrziuo9RQ7dwp7VuUZVGSUuf8rbYvy9w5fcPgOwuQW0JZTgMFPPXBf6Qs=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO RETRO ROCK",
-                "url": "bAXSAGpKLG6hiS686cONtrT8kEPFxuaNo4eu8X8POL9WY33N0jrWlXiXQPFkavQgku8CUd4yTu+d0QFArC+Vk25WMdUKCl+zUnOMEaRHOGlELmpAqPNyxX1odNsHa6WzczoluO0xio3nzGxASW/CeA==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -4869,13 +4653,6 @@
                 "name": "MIEDO TV ",
                 "url": "YK2HxxmBcmUEWLIVYap8Y5MafqlvPqSueeNSuAnnUJ7IxVX12RbXJRsTIwt3l39967JANzfwj1MgWvf6csNuCYXNoFlC0PBczHMA0idcFrUPXnc0suVC8fW49q7ixYb1D82uABwzaxEJJj2Nr4Ewa2t9lG2+plLIo9VON+f8/htJ8CqTmpTxikzhmhkAYc4tX1ckSyvvfAQZb1qorWhBL/88pmEpAmIMFpgcURfEkrg=",
                 "icono": "https://i.postimg.cc/28zVt46n/download-84.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "GRITOS ",
-                "url": "YK2HxxmBcmUEWLIVYap8Y5MafqlvPqSueeNSuAnnUJ7IxVX12RbXJRsTIwt3l39967JANzfwj1MgWvf6csNuCYXNoFlC0PBczHMA0idcFrUff4JFYenxDK9a/fzkT4xfMVq0OQcOw5Kb9pKeVRM2jaDnmx97+UcbsxeguyWjn6ZzOiW47TGKjefMbEBJb8J4",
-                "icono": "https://i.postimg.cc/q7CRKwbr/download-83.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
