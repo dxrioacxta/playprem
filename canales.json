@@ -1921,18 +1921,6 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "GLOBO AMAZONICA",
-                "url": "Rgdj10cYrp8RebCq7YaXSv+O2m5SrkxO2rf/UAEAJwT88DBKCShAgvUj49EEqEkm",
-                "icono": "https://i.postimg.cc/NjxJvTL9/download-17.jpg",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://rdcplayer.online",
-                    "Referer": "https://rdcplayer.online/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "SBT",
                 "url": "H075GSqR3GlG67TSA6n3w9VabGe9gJZndaNYAR10m6JrKoazn168+xC/YcNDDRg8CjR9/aM6n/uCJCbHT5KcrknsclzKkC/R4uxmAbP6XY9+WDGcUWY0QfbD7tioG+of",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/sbt_e6219203821b4280bc16716488b78be2.png",
@@ -2422,32 +2410,6 @@
     {
         "name": "DEPORTE ESPAÑA🇪🇸",
         "samples": [
-            {
-                "name": "SKY SPORT LA LIGA FHD",
-                "url": "XWELHvdiH6UYRZL3mgWsqEcGDg1YUyZnMAjWUaO5ILXjoNgw2YFbSxNcN9SSXYI1ZxBmiOel7JOC190c/ljKfGtAsI6YW7MJhySiksu/fHI=",
-                "icono": "https://static.wikia.nocookie.net/logopedia/images/3/30/Sky_Sports_LaLiga.svg/revision/latest/scale-to-width-down/250?cb=20231120144249",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwc5qoARIGpbb2A439BHX82EU3oZ3Deep6AJ+X81pEHKMqDBTqqeeZ5+TY2XH35gLmFsj1tiD3z5W11dk6wJLn6zvM+LuqrcZ87iKkQ/88blE="
-            },
-            {
-                "name": "SKY SPORT BUNDESLIGA FHD",
-                "url": "XWELHvdiH6UYRZL3mgWsqEcGDg1YUyZnMAjWUaO5ILWCcTxOdhO7zmxTMu9GNEjMGzFCtiOWgw+jnpXxixOvVmtAsI6YW7MJhySiksu/fHI=",
-                "icono": "https://static.wikia.nocookie.net/logopedia/images/3/39/Sky_Sports_Bundesliga_Mexico.svg/revision/latest/scale-to-width-down/250?cb=20231120144251",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwjfbTE6aCw3p4nr0wZuZm4RlitsKd27dCR0uw8lgxyVwtCbQ2vyCC5QKshe4xObmjA0ovaI7myYIaDvYAwKUtm8SvTKbm9HTdxAijuEamrIQ="
-            },
-            {
-                "name": "SKY SPORT HYPERMOTION",
-                "url": "XWELHvdiH6UYRZL3mgWsqEcGDg1YUyZnMAjWUaO5ILUgz3Gc2DV7XgMb48P19wOv9nUrBTQCaboE+OvpUfPcMWtAsI6YW7MJhySiksu/fHI=",
-                "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu0taB2YON7iSap3muhVOu06lWVvy-mEaV2wLy75tmVg1bxD2IchXUrIjhcpXm1weX05_68wSjlKEYrp2q4j6r1uFpcvI6Fi2dvNNSqOsgIUAz96WFHwyn1YDHv7DJ_73GmM_1M2iX2Z1YEBtPZx0TXqaGqH7ezf-IAYqGVxIbRGgR7xbDr1_KR8CN87k/s512/LaLiga%20Hypermotion%20V.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwRIUQZW5DQK4o55GieHqWl1PD1Uxu8SLAkFREFYBDfZrsIv9kz9Ucp5avYvIX/C+oQKb5DNsvmAwljm5rPU4wnjM7uLLKPjcAjCPoaQ7KJow=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
             {
                 "name": "LA LIGA HYPERMOTION 3",
                 "url": "wb3YOHBoS8KCN890cZ2qlgMmISBSsc4UySgCL6rZb6RfXx1TZPcyrM0AvUIBNVN10Hp0wI1OmEFhII+gnRcSWFJ45cdAe2X9hbHC9DP+pDpihdjVwBb76ZpfgH+6ii7U",
