@@ -4280,18 +4280,6 @@
                 }
             },
             {
-                "name": "TELEMUNDO",
-                "url": "OotkfxVKYvrmYki3XM7UefDfhOztdvmGSkn9SEZHcyPjwbLvxEVzi0AtXFVr5iED0QB86cI0cxQr/4rVJPUcc0kLPGUigM/lWGlRFEZZmLKJyRK1r0P0cjaI767hb++O8Df7fxYHFvPwUeC9C413QEBBI85+2BkuSyxyJThoDJpX2AOwsKL4hEpmITvpcReDCQxXUYXhxAomHbwelMdPwon3Y9YiYO25gf7zKob9Eekb4ztUQzKxrjrSST8rP0IMfA3q5yHLcLuYXLIRQaGsS963vJnyx/F/HPCIDxYiPltVD/mxogtSZ+Dg1jS37G+RDBezyp7r+U2hMB56L2W9+mgEYj38jBucJeNzMQFTTJamWJvLbzWqqi9ifLY/e821GzfpObOxykbbxDr2yR78WHvEagylqImXfBNoFD7bn/Y3345ONaxt3vZmjOgDmoauNF3Rw00z+EVWaRY0Uds5dtGjEb+PexW/LxzVapVsP2b3aX1jWVN6RuyYlMUUsMGDuEH5Ow1ril/+It0j5/LfrFSLm0owL1izr9/toxxyLl2wRXVmaO62tNyMH5ioyaDTMH97zvw84ulJtHffAcbuKG2mMycBtYSkvmAT15t+MZmelY8/tIbkYIMjHdcnI8Py8AM06d3ZU2p1qOc6MN+qXQxP3SjM/cvOBXPKhcXUdJTNaIq6iyyNbVLr4CQtO5Ty9onFxj3Vh8QcMMxN7a9tWrrbmuRLsjU7DCsw2X2WAt+eAO9x68ZAx0E1TMQGJ54w4QX9nlbLIAHDPz2fdK68WblaLF+J1JeL6UQaReQfDBQpyVykWaMy5aoM49etqrL2dB3RI/U0qTSvq2ZwWa0IDVTGdUUXToUm+VefofljsayVgfVTokVfqdZ+UwJzgGvvNbjeF7G8MpOotnJA/u23G6dH+8MLjlCWFXLFfVFQjBikSGYVe/5/RcTu1falhClBz0kzbybVO9iDk3sCh7cbdnS+D2h5NZK0IkxC75MbFu7Xn0KcZzGIMyJCPBBA6peB",
-                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/TuOPfNE6Hir1JE4yflHx1A?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwc6Yf5G8NMb1N4oUnePwfWQPhiIE8a7wFaQNlQMD1HBdEYxer0pLPcfEHC7ngHbzUMomJBPnmOIxiXDbCXJyAixqUL7hZtqSOmblHOKG9vMs=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "TLNOVELAS",
                 "url": "OotkfxVKYvrmYki3XM7UefDfhOztdvmGSkn9SEZHcyPjwbLvxEVzi0AtXFVr5iED0QB86cI0cxQr/4rVJPUcc0kLPGUigM/lWGlRFEZZmLKJyRK1r0P0cjaI767hb++O8Df7fxYHFvPwUeC9C413QEBBI85+2BkuSyxyJThoDJpX2AOwsKL4hEpmITvpcReDCQxXUYXhxAomHbwelMdPwon3Y9YiYO25gf7zKob9Eekb4ztUQzKxrjrSST8rP0IMfA3q5yHLcLuYXLIRQaGsS963vJnyx/F/HPCIDxYiPltVD/mxogtSZ+Dg1jS37G+RDBezyp7r+U2hMB56L2W9+mgEYj38jBucJeNzMQFTTJamWJvLbzWqqi9ifLY/e821GzfpObOxykbbxDr2yR78WHvEagylqImXfBNoFD7bn/Y3345ONaxt3vZmjOgDmoauNF3Rw00z+EVWaRY0Uds5dtGjEb+PexW/LxzVapVsP2b3aX1jWVN6RuyYlMUUsMGDuEH5Ow1ril/+It0j5/LfrFSLm0owL1izr9/toxxyLl2wRXVmaO62tNyMH5ioyaDTMH97zvw84ulJtHffAcbuKG2mMycBtYSkvmAT15t+MZmelY8/tIbkYIMjHdcnI8Py8AM06d3ZU2p1qOc6MN+qXQxP3SjM/cvOBXPKhcXUdJTNaIq6iyyNbVLr4CQtO5Ty9onFxj3Vh8QcMMxN7a9tWrrbmuRLsjU7DCsw2X2WAt+eAO9x68ZAx0E1TMQGJ54w4QX9nlbLIAHDPz2fdK68WblaLF+J1JeL6UQaReQfDBQpyVykWaMy5aoM49etqrL2dB3RI/U0qTSvq2ZwWa0IDVTGdUUXToUm+VefofljsayVgfVTokVfqdZ+UwJzgGvvNbjeF7G8MpOotnJA/u23GyicewhtWalgHel4PduWOyWcYLKvHct//IVwsoYULoEz2uff2Zfd3hV+F5rJlYLLJdVZazaztWuK7M47Q6XqQBQ=",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/fKkBD9R5bUMO1feOQQdzhw?tags=CH_LOGO",
@@ -4602,20 +4590,6 @@
                 "name": "ROCK TV",
                 "url": "9boKwANPeJv0GREn8F+rlEG2UjOEE1DuH/0AlyQ1cwVy4SxEx6LabKjAzD6FRk8EZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp99g/2U7ZyFnSt9vN70WDA0056A24/iuAaiXoTc4U369eTuRG48oVoMjLM4Qb/mNRjuzkcwqjhclm4L1lX6/bnFHK1vF+BSPXgtH1PA9uM/8A==",
                 "icono": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO RETRO",
-                "url": "mAq90+kmCmP2DB+m5mLYaenL0+Ic4x6Yiz0J/4CTUu/1x63xp/bpFYdTTTWmpkTlWObc9kFitEgzU6CvxlvKIjXGquC8cvW6PuVv23vtGtTdQXrKslWJpvbn08NImAV9KLVUBG17sOTh6ouiKfdDYUNLJk9JEyFPRyJ+X6nLbMg=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "VEVO '90s & '00s",
-                "url": "O2bvxd9cpJymbFlWD+QWBvr3Cyv07RYaf31kxttg1NBPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XexeuBcKjmmFAPpE7GYDJY7Nlm6QDcvOfva2uzX7UfkM9Swxfgu4RC7VtvY/H6MSwI=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Vevo_2016_logo.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
