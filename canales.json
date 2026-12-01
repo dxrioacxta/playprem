@@ -2191,15 +2191,10 @@
             },
             {
                 "name": "LA 1 TVE HD",
-                "url": "IoQgYwyPu66JAwLmteir99iQ8CLRd6U6mwhEcKZC4m70jPQ+JyWfnh1EV7fBvlOFKzJ/CfyVfY7RH24ig11kJQ==",
+                "url": "5WGBMI/sBVHY40J2rW0SY/3Pt87vCsOlXQEU7eD60rs7MPhHENgQ4HUU/SS+1hq0+uuQBc+bG7gjlrHujcfWUg==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/7/76/La_1_HD_TVE.png",
                 "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "http://dalive.site:8080",
-                    "Referer": "http://dalive.site:8080/",
-                    "User-Agent": "IPTVSmartersPlayer"
-                }
+                "drm_license_uri": ""
             },
             {
                 "name": "LA 2 TVE HD",
