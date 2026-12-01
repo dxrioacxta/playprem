@@ -3212,18 +3212,6 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "MOVISTAR DEPORTES",
-                "url": "SbYkDcleQhjCK7BeM8VPFP2FMFUOL9yv4HvuLp86/YQH898ZcBzq9LSeLgx0kqpKd3HzNzDEINBBvJ5Ef7yPjw==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/0/05/Logo-deportes-1.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
             }
         ]
     },
@@ -3363,13 +3351,6 @@
                 }
             },
             {
-                "name": "X Sport",
-                "url": "wsHrXvIVp5Y5JhC/TeouklZ8rcOKMRgWjmqRdKU0VQ2fK79IDtGncKBD7hLq3jcAYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "CAZÉTV 1",
                 "url": "i/MNzosxDRAhfeVo5SxBjxmYp1KHlO78BYe39eL4r0SyIs4DGugoP8teYduDFHzYqOS2zXWz2lehipHRR8TYxtPFWgXlbD158gWqDTblxbWwkTBt+dxqd1rUS9pgi6U2TnV8b0fVY60KIPf8tOSMvsmCTmv8N31TzeYfUAvUi6E=",
                 "icono": "https://i.postimg.cc/6Qv9Nb38/cazetv-logo-0-2048x2048-Easy-Resize-com.jpg",
@@ -3399,54 +3380,6 @@
                 "icono": "https://i.postimg.cc/6Qv9Nb38/cazetv-logo-0-2048x2048-Easy-Resize-com.jpg",
                 "type": "CLEARKEY",
                 "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwuM0Cs4D1qzqzMynFFhzuvC7MK70LWHhlqU1DvYP0lU6e2Wa9yLOlgfYIOC+nz6Bt8bv6PvbHukf1mv5FH3UCM+y5Dzfg5K+m9u5h2EYgKQ8=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN",
-                "url": "WN42bfNTp8qlte5C5S0IoCcumCSb6oL6VVfNJbhZFiONz6+ywYzO/ZrtcHcTjysqflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://i.postimg.cc/9MD3FkT1/download-12.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://w1.rdse.seite",
-                    "Referer": "https://w1.rdse.seite/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 2",
-                "url": "WN42bfNTp8qlte5C5S0IoItryn55Mm2XAYzNvyUqBKPxES+iPqftO84jmSho5+pIHoQ4sk4AI+IvPe1N/YhRkA==",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-2_f45bffc4bea445d1becfc4ab30fa6513.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 3",
-                "url": "WN42bfNTp8qlte5C5S0IoKzsSTHDS3X5zv9cM5rAMqjxES+iPqftO84jmSho5+pIHoQ4sk4AI+IvPe1N/YhRkA==",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-3_60a2f5ae150748f2871e6ee61ab77086.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 4",
-                "url": "WN42bfNTp8qlte5C5S0IoN+D4KwJV8mjvpV3uNdmjAzxES+iPqftO84jmSho5+pIHoQ4sk4AI+IvPe1N/YhRkA==",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-4_218857b3502343b3803ff144abfd613f.png",
-                "type": "HLS",
-                "drm_license_uri": "",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py",
