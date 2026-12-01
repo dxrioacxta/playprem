@@ -2198,15 +2198,10 @@
             },
             {
                 "name": "LA 2 TVE HD",
-                "url": "IoQgYwyPu66JAwLmteir99iQ8CLRd6U6mwhEcKZC4m70jPQ+JyWfnh1EV7fBvlOFA+eSpKDFbOAt8ssejfbvYg==",
+                "url": "5WGBMI/sBVHY40J2rW0SY/3Pt87vCsOlXQEU7eD60rsyYgpCkRF5gg2RtvW3Wwwv+uuQBc+bG7gjlrHujcfWUg==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/6/63/La_2_HD.png",
                 "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "http://dalive.site:8080",
-                    "Referer": "http://dalive.site:8080/",
-                    "User-Agent": "IPTVSmartersPlayer"
-                }
+                "drm_license_uri": ""
             },
             {
                 "name": "BOLIVIA TV HD",
