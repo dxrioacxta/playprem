@@ -1733,18 +1733,6 @@
                 }
             },
             {
-                "name": "Aire de Santa Fe",
-                "url": "1ZzbZbDag6zache/Vp8DP+sup4YBgkAbkBOOjfw40rE2WlHScysf7cXJ9csQi+z5ni7HFhz6nmHrQ5SjYI12Grhouzg1y7+e2A8sr7TY8DJ+WDGcUWY0QfbD7tioG+of",
-                "icono": "https://i.imgur.com/60vSWW0.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "24/7 Noticias",
                 "url": "RhXhvzlB4vMRw2RNlPETpl1CdEAmZlXiaeyDRBilUx3KIjZwteLbvbxSYDsjozBz9O/9GdfsUu9tO84r4zW3dw==",
                 "icono": "https://i.imgur.com/4hDCB1M.png",
@@ -1841,56 +1829,6 @@
                 }
             },
             {
-                "name": "Canal 7 Neuquen",
-                "url": "HVW0WqBZ0V9Vv1KksH8DWH8u2UCjD3WpI5uw/BzIZEWr7s+W1B5xvQUyjE8bP3IStUHGko0+nkdmSlAoqIv8TQ==",
-                "icono": "https://www.c7neuquen.com.ar/wp-content/themes/neuquentheme/img/logo3.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "AMÉRICA TUCUMAN",
-                "url": "t3ETA508oiIu5NCSxP9O+ioZHHYO8ppAj8Ck8tACaYxLL1xu6DFj3vv3C0heFppDduDOjqkzFFIc+oBqyoKWf5iVZ1S0boJnrfQWghL5GZo8bCCgKp3ZV0fV1H5HzhvRhif+cHw2JqSG9x92cNiKohFLgbHzUXo5PHZvdaIcPn1M7buDVZuDD/W+Bq3YvRphYU2jbboj/hAsJ1Aovb+AQMkqbSE//Vlrr5tJdSSgMsr+dmh1Jxl1xAam1VmPwNM44QV+g9DFrNSeSjokqUTwZ4HlcIUJHxAhsuIjC8jY7rpWGI+tKR9aJTi/msW3Aqv+30PA0PhYLwf9KV/dHL9HD67KNXIFLq28T10RF+czqyaoxrR72Ow8OEvb5zW5+n3a2dfxi4LDaJ8WpAu0hCcxGW3mR1JbI7zXjO5bqoq7IxBQiwRpn1l9s5b2ui9ZiNh+plv1HG1tI8l4YOSF2tEDgqApxA8pIMs9w8uZAZ4JGTktKP3RbcCow8WyqJp2UNKqCIr9+QN8mfB0FNXLiZZMtgPlw8bpgSIq38435e/77zZ7cb7WSdDpcWLwYbnaa1U7NL/uAvhOR8o4asDDqk6SXlOdAIUEn2uoWZh8IfLGpjIzkj2DlbFLYt9uhvvsx/aTbsBz3pyKJsCNtQLLfJWr8BPk6YYRXDYPL1x/uG0hJgvsXafexGzUxF1qltjDZ2X3uWkWctfIrtUEqDZTJAR6HBltRzgdrlkr/MH4Hhtxu3CcUBo+99lHxQJE3BGEeZcdJa6Fcp1LZZbR7F5cfpAee3DY72BhaUm0GnjlDmQOQ2fFU4Ztma18SyUNn1WAnr8NHrlxkSZJRRpJAZ4RdoZMND5AmEFjHWC7x7LCIbBIpLJQ6M9xiTpFBahmZihjCoooz9CujgcEOWjkYjMqwmAr/t0T8RFX508z7NT+vcz+NqGyahEAGDe0wUAVkMYhUn0l9bichEHV7PS+jzJ1ZEU3A0bHfoy1TqQEStj1rwy3qYJL9RFjAaVyXgjbFzz1k4oZzZMYgme++MXb3eukkIYDfPK4D+r5GhffCJOpSDMbd7VN89p3MA8DHiUUyoZY9kG7nlaSWiweLQcLXDYrMA6Pq/nk5HnEguuq62nlUqE4M5Qn3vsC41bSburySQiCMCIKUGfU2IiWxTyWH7gJxIEycMLBhqYP+rmLFDwhPHbuZ4YGnpCV94In3MQFa5QNWJggU2mhR4qysv/vfriUy7bAUrIrNUejNojy5cikgq6658N5RRA4dadminIcH3hG7kow",
-                "icono": "https://yt3.googleusercontent.com/ytc/AIdro_kN2LLsDht_pqHhwPk-HuwI-ijyPuual4EiYk3MAXoqsNk=s900-c-k-c0x00ffffff-no-rj",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "EL OCHO TUCUMÁN",
-                "url": "HXeyNSwOXvNCIPydGcQ3bpWxsmJAiwGiXAE/ddV0OmALoORbJtn4cnNWHKI4R4z0RO698Dyw3nNeQmTKCaTc26HvjpqY+c1LkTEXoAyzG2aHkyqi1Gka+ZBry/f3nFWIA62TMOk5Te+u3bchx3IWOw==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Elocho_TV_nuevo_logo.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://vmf.edge-apps.net",
-                    "Referer": "https://vmf.edge-apps.net/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "4 Jujuy",
-                "url": "RILdI64xikmAEJBsV18m/o0P8vSGvRSt9fZP7nEMADltZRiUWMa2n2G2NCq41RYGf+Kptszpz9k8IOw1qJbIaGKF2NXAFvvpml+Af7qKLtQ=",
-                "icono": "http://static.tvar.io/imagenes/canal4jujuy.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "San Luis+",
-                "url": "RKF6maGwcd8DAeAJXyKp1/oSXzNZBMvzczK+2D5jxpNXb1TNIkaqD36dihBE+gKVjLHTPWPzr1Pl9gtUHJxf3hdaf43SXC4S0iG6Eeh32PM=",
-                "icono": "https://static.wikia.nocookie.net/logopedia/images/3/35/San_Luis_%2B_%28Logo_2023%29.png/revision/latest?cb=20240627181044",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "2 Celt TV",
                 "url": "v14QlNLJwRtQYxYUiTbyytya1Idh5GvDrenDvFTAbv6iJhKC22SxM+TJx0vyG7lY",
                 "icono": "https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/buenos-aires/celttvtornquist.png",
@@ -1898,42 +1836,9 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "2 Mar del Plata",
-                "url": "jKFiAz0+bzY5UEj8v2Z0H9uc6qYIU6OAmB+rKNkEXHyM4dijBXvyq2J03Uh5VQmfpvcpltTW3s8qjoGRUU36Gw==",
-                "icono": "https://oikoapp.xyz/oikotvpanel/superadmin/paneltv/banners/698fd2b15fd225.78703344.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "2 Posadas",
                 "url": "y2aBDQx4Fo/0vYFoW+Jv8EiEEhihrC3tgXBtbKmCdLNgArQwtpofZ3nf4wzGFPjR2PIQ7M57tszTWqvCaujlgTAb4tS4Tk+3Nb5Q+L9zQ04=",
                 "icono": "https://yt3.googleusercontent.com/JeqwFtrWVXOXE4cxLND1Ulnhk64c5Ow33B7q5iigVv-pYDmlBjS3al0CRtVsAC1jFplX2EO5aQ=s900-c-k-c0x00ffffff-no-r",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "3 TV Publica Pampeana",
-                "url": "HVW0WqBZ0V9Vv1KksH8DWMjYpalVyMyt6JIlFKzcz+qlOQF1R5MRe0395J7rvVhCtVAUw5sNLHe95kf+NMa6chlpq7s5w6lueYSrxAyegP8=",
-                "icono": "https://oikoapp.xyz/oikotvpanel/superadmin/paneltv/banners/690cac6e80eb75.06296214.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "2 San Luis",
-                "url": "HVW0WqBZ0V9Vv1KksH8DWJ46Kp8mpdrbMw0iF2oWCzRYVLwn9ZLqcJaus8oADTq3ZDZT8mbzLxMJtA9npDLw8FGmLT2uFWG0DV2ora0g++E=",
-                "icono": "https://oikoapp.xyz/oikotvpanel/superadmin/paneltv/banners/698fd1d9c02ff5.90467611.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "https://arcast.net",
-                    "Referer": "https://arcast.net/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "2 Ushuaia",
-                "url": "Zro7U9qQ5lmGKoxmVUJKAg==",
-                "icono": "https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/provincias/Canal2deUshuaiaTierraDelFuego.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             },
