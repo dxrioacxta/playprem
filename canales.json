@@ -2160,9 +2160,9 @@
             },
             {
                 "name": "ANTENA 3",
-                "url": "RWjTeAtnANbbt19zUt9xhI2nOuFDvuxn6+onefZbOWlrfobzQts6W1OFIRXzGBXgsgE4HjOK6lliGaXt0wbt3g==",
+                "url": "omFEKbLe7cDSIp5N8ioyS4iEnGM01qaMZXkwBjJvBtqsbR1TurVPQtPHbFSxeKlx",
                 "icono": "https://findlogovector.com/wp-content/uploads/2018/12/antena-3-tv-logo-vector.png",
-                "type": "HLS",
+                "type": "WEBVIEW",
                 "drm_license_uri": ""
             },
             {
