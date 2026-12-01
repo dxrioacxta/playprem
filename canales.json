@@ -2261,30 +2261,9 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "CGTN ESPAÑOL",
-                "url": "gfUBvuhNWAOwzuBEjm2ZTEhba0LkDXEzaK5vLi2vX6j4wufsgOOZ91BnZq8RrKOmobVx8ryJB31DiI9jpDqAR9zqxRS9BrKKHj3KisRpR3njbE4jjjxCTDJ6YxBiYtwB1Y/bJzz2OaFyJncHYMkblWKF2NXAFvvpml+Af7qKLtQ=",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "TELESUR VENEZUELA",
                 "url": "tFKQlYVTHaG+xsdaGcLbXw7Kr9ZIXlk2N2VlqxKaAywMK+n5iUw5HKu1N2pAjqwscxVUKSqt27CKD9EUCZPDNtSwxfgu4RC7VtvY/H6MSwI=",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logotipo_de_Telesur_%282011-2014%29.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "CUBAVISION INTERNACIONAL",
-                "url": "1VJyQeScOYr9XWIy7J1CBPtWiswcNkUTQkrQ1xo//Vdo61eRL/v0QhLpFfDIf6TPYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://commons.wikimedia.org/wiki/Category:Cubavisi%C3%B3n#/media/File%3ACvinternacional.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TVI",
-                "url": "NFl67s5SIldkFXqGRPL2aeUuA2NlkdScH7zmloCI2cz8gQmzlEPORGusGcx4deuz1XKijuvG9YoY/l7UUAPYhgpqNjd9k+owXa8klgfCVPjIOhtnjAm/JxQzNpFY0Q024mdsfPpUfyTqp+MQssliLivMd1FIl+JCXkUacy6GsW/zWRhV4p0hMg9au1F7qDUwHo3XAl4SRtWe+viDmHwhngH2AJV8X7Ir0QOaQTMLWBhl3/DPFM7jMXf3TgzdeOGJOOA2SaTiPwdIrMkcVmj8yhLzXGLSB1UrpGR1m/1giFhZUEjTzdgoujQ5qGSMruQfDQo74w2uXqZSEccYszRmdg==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/1/19/TVI_logo.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
@@ -2301,41 +2280,6 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "ESPN DEPORTES",
-                "url": "PR6U9ku2wu9kMcFTfuVDUBDqgqY455U81lVEn+NATHuiRzUe34dC9oDS4S6AjnKXIhzIzREXXtASlnejtkSmsQ==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/8/82/Espn_deportes.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "ESPN PLUS 1",
-                "url": "PR6U9ku2wu9kMcFTfuVDUBDqgqY455U81lVEn+NATHt+r/QmmgbvahvtGXxvTOXmYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/8/87/Espn%2B.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "MAX 2",
-                "url": "PR6U9ku2wu9kMcFTfuVDUB+VfbmiqyaQDSnhVxx9vqrQE3hJ06wT0B+oSAFrGwJ6",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/5/53/HBO_Max_logo_%28May_2025%29.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "UNIVERSO",
-                "url": "PR6U9ku2wu9kMcFTfuVDUBDqgqY455U81lVEn+NATHsSuo84uJdPlUqkUbJtAJ+2",
-                "icono": "https://i.postimg.cc/sDQGfqyR/images-7.jpg",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "TELEMUNDO",
-                "url": "PR6U9ku2wu9kMcFTfuVDUBDqgqY455U81lVEn+NATHtTvnXpPvcxtC6GlcawgI35YoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/8/84/Telemundo-nuevo-logo.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "FOX ONE",
                 "url": "tLqcuKEgPhd2QIJ+mNQBNeoYn84H8IfczXoVpVLK8As3MZJb5zhyBOQSLFPwyg14DR4PRibackpxOmBfMu80xgt5S81SJ4wD1V4rDYRJpnHy9psqWQBfmh0t2DQwtQk3awuAuCowOxw2cDhy48ZRdQ==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/4/48/Fox_One_Logo.png",
@@ -2346,20 +2290,6 @@
                 "name": "ESPN 1 MÉXICO",
                 "url": "tLqcuKEgPhd2QIJ+mNQBNeoYn84H8IfczXoVpVLK8As3MZJb5zhyBOQSLFPwyg14DR4PRibackpxOmBfMu80xgt5S81SJ4wD1V4rDYRJpnHy9psqWQBfmh0t2DQwtQk3JtXQMaeVbX1e27VG1tIdKg==",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "DANZ F1",
-                "url": "PR6U9ku2wu9kMcFTfuVDUB+VfbmiqyaQDSnhVxx9vqpk8gTCF6A0JcstzZXRDAJX",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png",
-                "type": "WEBVIEW",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "DANZ LALIGA",
-                "url": "PR6U9ku2wu9kMcFTfuVDUB+VfbmiqyaQDSnhVxx9vqrk3XzMgjRn89XT9MMUTYzVYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/e/e6/DAZN_LaLiga_logo.svg",
                 "type": "WEBVIEW",
                 "drm_license_uri": ""
             },
@@ -2575,18 +2505,6 @@
                 }
             },
             {
-                "name": "Dazn Fast",
-                "url": "kloC2iUmw0s4aw4rKJwEXmjWdnuitmgKSbANM17msN+5d/z7ZP0W12dvscmxjp4eE47ULxYVQ078j/cGwuTuefHKi9MLr3Oky9XiMB4xTJ0=",
-                "icono": "https://www.dwdl.de/images/1692002750_dazn-fast.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwKFwBYVFdNNnfBI9bg+fqs43L+LStPIgC864V/jzL2j7AoEzbdLRAlZcLPjtTIQkvY8kVDEjXF3zXAAp5OaHZig==",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "Dazn Ringside",
                 "url": "srK2A5Doe0BhvHuindfMr5GS8qY3JGM+NOa1Z++7rGk4HH7MuP69pfcTj3cJKkYPUa3qu/+QxncyY0h7ig/fsoM90Spyvbmnz0Z15aOUxd2OKgNwB7gryY9uCrS803ch",
                 "icono": "https://images.pluto.tv/channels/64d626ac9b414d000820e2fc/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=224&h=124&dpr=2&q=50",
@@ -2619,18 +2537,6 @@
                 "headers": {
                     "Origin": "www.primevideo.com",
                     "Referer": "www.primevideo.com/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "Red Bull TV",
-                "url": "CHwCEGa49a7AtnU9ij0PqJ3xZOVIHqdfP4ojKXmXq8tDwmkXhK1aQjVlnBleAywL4Iw6W3mmM1wt197p8j9rhi0zAYWR6TrYOU11kFZxR1A8EA85rh5q8DZ2jmPj4xjCxoI90BIGF16yDTF2rWQkYO9Sce5UuBsSQ8vqazl8sRA=",
-                "icono": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/cf356519-2a5a-4d5e-9737-e133f5c5a5c8.jpeg",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
                 }
             }
@@ -2669,196 +2575,17 @@
         "name": "⚽ DEPORTES VARIADOS 2 (SIN BLOQUEO✅)",
         "samples": [
             {
-                "name": "ESPN PREMIUM",
-                "url": "Hn/nIUf4UxHj+VX4HAs5I2NNzRf71rDhuyPcea03kSrIw+NckNcqLcyCHqaZ8H2EzFerEI1IoTT/QytuuSjzdBd6+mbY3lhMd9p/J3E2R0s=",
-                "icono": "https://geo.edge.pontiscloud.com:9002/images/2182/CH_LOGO/800/542/0/0/50191211073985.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "ESPN 1",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7XhR9TNjdgUDq9NwrIc20w1lzOiW47TGKjefMbEBJb8J4",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 2",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xpf+vuaFeR4tXUXd3DI1PLzUsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-2_f45bffc4bea445d1becfc4ab30fa6513.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 3",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xvb5uyUQArolVxnJ38oxSF3UsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-3_60a2f5ae150748f2871e6ee61ab77086.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 4",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xtt0suTYMF1rHhq0QGVjK9XUsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-4_218857b3502343b3803ff144abfd613f.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 5",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7XiPH8VNvc3b5eQ+e3oJco+TUsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-5_adaebf2c8bd7440696f87e844b375975.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 6",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xrfstzou5wiUCYW5VqRMR1HUsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn_660a27baf43344968326c178550f1f3f.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "ESPN 7",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7XmKd81uMYDMUBKKNluCmUIXUsMX4LuEQu1bb2Px+jEsC",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/espn-7_4ff4919cca464e00bc0089db9facd438.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "FOX SPORTS 1",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7XscMNKy/EYOvN1IAFDr3bxmVwUF6LaSDs+LlvAxnAi0X",
-                "icono": "https://i.ibb.co/VpmSTrq8/Logo-Fox-Sports-Argentina-2023-copy-1350x900.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "FOX SPORTS 2",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7XkkIFDKLqSmNtBTafd1HVirvUnHuVLgbEkPL6ms5fLEQ",
-                "icono": "https://i.ibb.co/xqZR62PS/FOX-Sports-2-AR.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "FOX SPORTS 3",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xu6ivHrCtNqal1F0y9Z/tkjvUnHuVLgbEkPL6ms5fLEQ",
-                "icono": "https://i.ibb.co/HT66ns5/FOX-Sports-3-AR.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "D SPORTS",
-                "url": "Hn/nIUf4UxHj+VX4HAs5I4v+nMo/gpHSeEuhoqAoDd9jq36wq9eluMQEmPVcLjge766H+4RfloAaSVzQUYDvJg==",
-                "icono": "https://i.ibb.co/jkTvMpKH/DTV-sports-logo-white.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "D SPORTS+",
-                "url": "R1408x1TsXZgAQvCVLCfRy07ljyulAZq72S8UXsRX5E0cAvFD5ONbuxqi4pKhCYz",
-                "icono": "https://i.ibb.co/jkTvMpKH/DTV-sports-logo-white.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "D SPORTS 2",
-                "url": "Hn/nIUf4UxHj+VX4HAs5I4v+nMo/gpHSeEuhoqAoDd9iH44nWvBnCCIZfK5WH26VAAUB+nrstDN5+FRycB04eA==",
-                "icono": "https://i.ibb.co/jkTvMpKH/DTV-sports-logo-white.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "PX SPORTS",
-                "url": "R1408x1TsXZgAQvCVLCfRy07ljyulAZq72S8UXsRX5HWDjXxm8Jquvfbrnwq44dm",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/3/38/PX_Sports_-_Logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "Bein Sports Xtra",
                 "url": "wqUnHzApqkPBJjln2vkP1LhAG4p5UoU8C8/+MnYllHbhzrDUAepuF3iSRRjzyF0YHoQ4sk4AI+IvPe1N/YhRkA==",
                 "icono": "https://i.ibb.co/yFP5Ldf1/large-white.png",
                 "type": "HLS",
                 "drm_license_uri": ""
-            },
-            {
-                "name": "TYC SPORTS",
-                "url": "EBmoTOjFeqNzrO4xhNqVQTsStEContaklm/QhkahYO9H6tIH8f95/nV+iErNCfGTFtqPVKNxe0/OocuImqV7Xtj1H9d93G+FT1gHb/GKjqaVwUF6LaSDs+LlvAxnAi0X",
-                "icono": "https://i.ibb.co/Fqjhk1TJ/960px-Ty-C-Sports-Logo-svg.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
             }
         ]
     },
     {
         "name": "DEPORTE ESPAÑA🇪🇸",
         "samples": [
-            {
-                "name": "LA LIGA TV",
-                "url": "i/MNzosxDRAhfeVo5SxBjxmYp1KHlO78BYe39eL4r0SyIs4DGugoP8teYduDFHzY2rlRxoTo+ny0eXW46vB1JPLLIOEA85V4FyVsrRuc9ftHoJinsaJL4P0Ut5xu/aJkCLPWRrL6ifwhe2MzHcvCOcmCTmv8N31TzeYfUAvUi6E=",
-                "icono": "https://i.ibb.co/HDqc38p/LaLigaTV.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwPZqmuIGjqiwZGfltngUCu1gf6f7UCR8BHj4Hh6XKoTprlXWHCOzr6+0ZpVEEpYbjiD7pg5KSUjx5LEupPd0SMK35xHvOGIfpr4uEUVcEG9U=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
             {
                 "name": "SKY SPORT LA LIGA FHD",
                 "url": "XWELHvdiH6UYRZL3mgWsqEcGDg1YUyZnMAjWUaO5ILXjoNgw2YFbSxNcN9SSXYI1ZxBmiOel7JOC190c/ljKfGtAsI6YW7MJhySiksu/fHI=",
@@ -2886,35 +2613,11 @@
                 }
             },
             {
-                "name": "LA LIGA HYPERMOTION 2",
-                "url": "i/MNzosxDRAhfeVo5SxBjxmYp1KHlO78BYe39eL4r0SyIs4DGugoP8teYduDFHzYest54W7jT5/ijWfw4pHNrpBSw3042jskFhe8zixCJzRzhpQ2qmaCanOqJ8eNhgA9RaIZvRlvh66Cc2cvQGe02MmCTmv8N31TzeYfUAvUi6E=",
-                "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu0taB2YON7iSap3muhVOu06lWVvy-mEaV2wLy75tmVg1bxD2IchXUrIjhcpXm1weX05_68wSjlKEYrp2q4j6r1uFpcvI6Fi2dvNNSqOsgIUAz96WFHwyn1YDHv7DJ_73GmM_1M2iX2Z1YEBtPZx0TXqaGqH7ezf-IAYqGVxIbRGgR7xbDr1_KR8CN87k/s512/LaLiga%20Hypermotion%20V.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwycl1c6dkvxQ9fYia7wzvXKlfqtFUtqJRusPUeChpBcIdWltIlLvUp1q8lz8sQrJMQ5ySMy2UvjO8JRjweIKnBd7s2uXDKUP8j7dQNR1G+uI=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "LA LIGA HYPERMOTION 3",
                 "url": "wb3YOHBoS8KCN890cZ2qlgMmISBSsc4UySgCL6rZb6RfXx1TZPcyrM0AvUIBNVN10Hp0wI1OmEFhII+gnRcSWFJ45cdAe2X9hbHC9DP+pDpihdjVwBb76ZpfgH+6ii7U",
                 "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu0taB2YON7iSap3muhVOu06lWVvy-mEaV2wLy75tmVg1bxD2IchXUrIjhcpXm1weX05_68wSjlKEYrp2q4j6r1uFpcvI6Fi2dvNNSqOsgIUAz96WFHwyn1YDHv7DJ_73GmM_1M2iX2Z1YEBtPZx0TXqaGqH7ezf-IAYqGVxIbRGgR7xbDr1_KR8CN87k/s512/LaLiga%20Hypermotion%20V.png",
                 "type": "CLEARKEY",
                 "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwVYgXRfu5Ag/9yfXjACCDV2SkBdCrug7QPmaEKjnY85LNKlq0pWVo6/aI1cmPQUfyXdIliB3i2qhNCtN6g8tqBOC/6jcnNxw559k7lyr/78A=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "LA LIGA HYPERMOTION 4",
-                "url": "i/MNzosxDRAhfeVo5SxBjxmYp1KHlO78BYe39eL4r0SyIs4DGugoP8teYduDFHzYXJPGvwR30gpURutcPojycyRmm42bPKNn3+9fDzDL98Bam314X8aM5d09BfXIGTykiamaoAqBsTQFoPC0A/noZ8mCTmv8N31TzeYfUAvUi6E=",
-                "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu0taB2YON7iSap3muhVOu06lWVvy-mEaV2wLy75tmVg1bxD2IchXUrIjhcpXm1weX05_68wSjlKEYrp2q4j6r1uFpcvI6Fi2dvNNSqOsgIUAz96WFHwyn1YDHv7DJ_73GmM_1M2iX2Z1YEBtPZx0TXqaGqH7ezf-IAYqGVxIbRGgR7xbDr1_KR8CN87k/s512/LaLiga%20Hypermotion%20V.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwmlv+BDPCans4J54FxzBwk7IxpvcYDY9U0VTwibh4fCaxKOOypr0MJ6EePPSYv0hXuwz9XUZFhrzlvpkfmTWrKTgbnLM1imRC8CkQo3c/XyI=",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py",
@@ -2944,46 +2647,6 @@
                     "Referer": "https://portal.app.flow.com.py",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "LA 1",
-                "url": "RwKyEsEi3ptEu9Xc85Eay/eXm2PQE2lbYjzI2WJEYBErxdoZHlITnkIe0pcplaXefROg5qs48KQcT+45qy5zES8Du3bcHLHCZF7/llpOIAZQYCo3oDq5rG2zXc3AGRBZ6JXEDHz2DnE94gwezh/DaYkbN56ylTHCbm+ZMOUP73tihdjVwBb76ZpfgH+6ii7U",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/76/La_1_HD_TVE.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwUtYnck3pGjraHqwU8df24vATuVct3Zro3KkghEmWQQwtBvogF9BoEPpR0D3yTAXrvcwnp66cU5vfdKQQzPEw/oe2ZUbCZKgFYfF+EneL4is=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "DAZN COMBAT",
-                "url": "sCcK9Cztupin/gbM86S2eWhFMNhYUDSEjIW+X2LtFM/yBgrJbqN5uGm3tSQn7FIHflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://images.pluto.tv/channels/64df7a9a44fe100009b6ac5a/colorLogoPNG.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "DAZN 1 HD",
-                "url": "DhJO+iDHLbb/FH4mgvT7NCjHREYZnfD8EDq04ZdwDXRjiQ3OwjuvkUdInvcLBAhH",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/1/19/DAZN_1.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "ESPN DEPORTE",
-                "url": "TXmoBxKJwQy301X/lLEVccFBqpMEaDN7srtKvnovm1/ADKrV0KWD1A78AX70ZPkh",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/8/82/Espn_deportes.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "MOVISTAR DEPORTES",
-                "url": "njoBU58i/TgbATU08T+eNOCyhW9p+uAYRJiozQQ/HW12y6m814/91YQc4/USog71",
-                "icono": "https://i.postimg.cc/NMdjj911/ab6765630000ba8acc67bc1893d8ed545e8e949c.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": ""
             }
         ]
     },
@@ -3010,34 +2673,8 @@
         "name": "DEPORTE MOTOR🏎🏁",
         "samples": [
             {
-                "name": "DAZN F1",
-                "url": "nGvn37BBKBz+wDFFBac/WIC7GenFUUw/lL41mlmpeT+EiW2PF8FTwjFxIZHYEqjQ",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "SKY F1 ",
                 "url": "wyOaFjj6zwwk+VDobn9Gzc094crE//v2VQKIkOSj2oKCn9VRQydPNGGQSAFFIYejYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f2/New_era_F1_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "SKY SPORT F1 EVENTOS FHD",
-                "url": "XWELHvdiH6UYRZL3mgWsqEcGDg1YUyZnMAjWUaO5ILV78frft3RaioWMn5FvrDC0+z1b5I1hGcmDC9BQx1vD1lfMdC+uhkX3ZsGfdsXbW9M=",
-                "icono": "https://seekvectorlogo.com/wp-content/uploads/2021/12/sky-sports-f1-vector-logo-2021.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwue+09A/r0yu5mcoKvb5FnRGLmEkKMMsInLovWgMToW3Y0hJvW4+PWKGte1rRkR0hsg44sMIczhlK5pd4fu/91Q2sKxTxks9f8ZWeONasdAs=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "SKY F1 OPC2",
-                "url": "ZP3sRA/OoR4zadMvQ4Fhr+Ji0HeQd6jEKuU03lWvtRpv3v04RuzD3cEG0sSHIicqg9POblGxynXbEwUazuoIHg==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f2/New_era_F1_logo.png",
                 "type": "HLS",
                 "drm_license_uri": ""
@@ -3775,13 +3412,6 @@
     {
         "name": "🎬 CINES 24/7",
         "samples": [
-            {
-                "name": "ACCION MEXICANA",
-                "url": "/wPCft4dG2shMrcl+ABXkmDnt/mORu9FenTyObvcygPYs702X+k7le8zhD74eRQIsnWGSeQ5TElF8EsDFrkfXOTFyWclESWVv9VbIkz5g2iwcz92zu5BCQAqHBnlNEm9ynK5PdlnenorbBeiO5ZJSLB8d4KXzPHy1w1t0swGWUBonRqGu/lGm4M6WN6je3rROVcRieGdgCShsLan0eBM2rIBOB4ziupZYhml7dMG7d4=",
-                "icono": "https://i.postimg.cc/vBC1T5ts/1775146310895.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
             {
                 "name": "The Walking Dead ",
                 "url": "sCcK9Cztupin/gbM86S2eZBxbNDMuy4q4wdtPug8lHmUTxL6A6cICl4AJPtQvRErflgxnFFmNEH2w+7YqBvqHw==",
