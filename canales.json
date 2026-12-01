@@ -2230,13 +2230,6 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "RT NEWS",
-                "url": "8Jtjw8wvDQm0Q70eXpa6VBtVVibhCja5TbjTgV1xvhSrLX/9474UmY3eeq3twpGkMcjfqlBEaXEJg2KJriz3QQ==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/7/73/RT_Arabic.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "RT EN ESPAÑOL",
                 "url": "tvs7sm+THXVjdlxWj/4tXWDIyqYFn4oeGRqcBRSy/y262Q7h9Ur+jTx+hVNtUvK9JhT3030Mwsh/cMI3wxIwTQ==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/7/73/RT_Arabic.png",
@@ -2419,18 +2412,6 @@
                 "headers": {
                     "Origin": "www.primevideo.com",
                     "Referer": "www.primevideo.com/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "TUDN 2",
-                "url": "mkyeY3yanCJ7xyJh1Qdr35v6kFhwfj/42XPJ5KJhQ7rf68LtSJy7Mo5WYHskEEHf",
-                "icono": "https://play-lh.googleusercontent.com/_9Iz8w2Ke_iHRjlgyUCz2HDSlujDqu-L-eOjsRUnUCKDRhZ97SIQCI2R4A4nwJ-Cz_qde3-t004NG3aBRbQRAiw=w240-h480-rw",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
                 }
             },
@@ -2661,15 +2642,7 @@
     },
     {
         "name": "DEPORTE MOTOR🏎🏁",
-        "samples": [
-            {
-                "name": "SKY F1 ",
-                "url": "wyOaFjj6zwwk+VDobn9Gzc094crE//v2VQKIkOSj2oKCn9VRQydPNGGQSAFFIYejYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f2/New_era_F1_logo.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
+        "samples": []
     },
     {
         "name": "⚽ DEPORTES VARIADOS",
@@ -3401,15 +3374,7 @@
     },
     {
         "name": "🎬 CINES 24/7",
-        "samples": [
-            {
-                "name": "The Walking Dead ",
-                "url": "sCcK9Cztupin/gbM86S2eZBxbNDMuy4q4wdtPug8lHmUTxL6A6cICl4AJPtQvRErflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://i.postimg.cc/8kWdWCJW/1fb885058f28556f4c1e37feec21070e.jpg",
-                "type": "HLS",
-                "drm_license_uri": ""
-            }
-        ]
+        "samples": []
     },
     {
         "name": "📺CULTURA Y COCINA",
@@ -3653,13 +3618,6 @@
                     "Referer": "https://webclient.axsbolivia.com/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "HISTORIA",
-                "url": "sCcK9Cztupin/gbM86S2efW5XM8thqk4Jc32kOI6o+AfEqV9xcj3nAk/QoeQFS3EflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://i.postimg.cc/Bv9nytCm/4aaa3b3c0476aceafeecda500b65159d-logotipo-de-historia.png",
-                "type": "HLS",
-                "drm_license_uri": ""
             }
         ]
     },
@@ -3909,66 +3867,16 @@
                     "Referer": "https://portal.app.flow.com.py/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "LOS PITUFOS",
-                "url": "o2jjhciaQeK+TNbeLe8inph6AKkkmEyyysd+DW1f4ulPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3Xdb7Hwdm5iNlzejsbNnM/3FbZvcxGFqyh5JivagMiEIP7IBOB4ziupZYhml7dMG7d4=",
-                "icono": "https://i.postimg.cc/853vq5qL/Logo-Los-Pitufos-png-utm-source-es-wikipedia.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "BABY SHARK",
-                "url": "sCcK9Cztupin/gbM86S2eT5ogXJpegth4x5czSFYC56gnpDop6b/Y/UEFjDJIM4qflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://i.ibb.co/NVJJNnQ/Pinkfong-Baby-Shark.png",
-                "type": "HLS",
-                "drm_license_uri": ""
             }
         ]
     },
     {
         "name": "INFANTILES IZZI GO",
-        "samples": [
-            {
-                "name": "CARTOON NETWORK",
-                "url": "XWELHvdiH6UYRZL3mgWsqOsq6xxBR36HLmNdvRlqSd3Y/J5n6SOX7A4Xgf9bj+ieFqAHX+MsNjBl/ptuvpF7txEdrlrGPasF118MUJ7xzQA=",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/cartoon_8e11494636284b90aa4b493630235b49.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwxSs5vxPwQYPULgUGZJ58LKbg6qx8vcf/1UILnbJZ1rfBPck52EN9apF3MQ+9lLrKM4coVZWL59cWMS83H92OA69kLZGyL1MCKornElt6FAs="
-            },
-            {
-                "name": "DISCOVERY KIDS",
-                "url": "XWELHvdiH6UYRZL3mgWsqBWL21EJbT918Mez7H20MTuuwd1VxuGc0yas23uoFKyWnQqleobzwIwlgqp9mJv4swH8h1F6OQmtCZMKIeqvj3o=",
-                "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/discovery-kids_c1d0816e903c46719b89161d12637055.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwFPquc1tJU5Kw0hayL/LD18hJK0Q2TmL6rl+64eVlE8dRowXOadCQ/pn+FOSlFe+z/EzbjoxkKepK69guwOECM7tquXwd/Hkv2fd8HdsnF2A="
-            },
-            {
-                "name": "CARTOONITO",
-                "url": "XWELHvdiH6UYRZL3mgWsqBWL21EJbT918Mez7H20MTuVzoUM8EmsEGxCnejmjc5RkVGbtRbyN+GfBAhfavWW3c+NV9WWM6a7zd47s6KxvyA=",
-                "icono": "https://i.postimg.cc/g2XCXB0M/download-2026-05-01T213649-289.jpg",
-                "type": "CLEARKEY",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucw9PbVx4aUvuqSQpfQTemYprGUZV8skBMNZ8BtnzAYcH6ykAg3b8+4CwGNqujbBlLfIF43IuKWt3rfZcaOXoN27zs/hZmWcaIngRi2J6UHoY4="
-            }
-        ]
+        "samples": []
     },
     {
         "name": "MÚSICALES🎶",
         "samples": [
-            {
-                "name": "MTV Flow Latino",
-                "url": "sCcK9Cztupin/gbM86S2eSxwlgHHe3IgLs9ATY5xhMnfDfPUzjL6JGpumNLPKWOmflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "MTV Rocks",
-                "url": "sCcK9Cztupin/gbM86S2eXgJPQ0a8OKpwW4kp2Px94pZIqc/dWuCXpWngCmI/TqeflgxnFFmNEH2w+7YqBvqHw==",
-                "icono": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
             {
                 "name": "STINGRAY iCONCERTS",
                 "url": "o31oiK7DSLOruEpBAHLokDI5pPmr1LwXCxwzEpQwyb5yk4Bjtle7HUGNJ0Swob+SZG8BLihAsqMbt2B7uc4zqu9Sce5UuBsSQ8vqazl8sRA=",
@@ -3977,30 +3885,9 @@
                 "drm_license_uri": ""
             },
             {
-                "name": "XITE NUEVO LATINO",
-                "url": "KoqlE3hHBtsL7Oz+gsgRr1mWM/u/k/8G4rvCw3y5iCNPkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XfnouCsGUdJUYZhM6XUIW6gOYL5XU7LrHgn4Vr29N55vRRY/FdYPIMZr0bQkjf7ygdihdjVwBb76ZpfgH+6ii7U",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "XITE SIEMPRE LATINO",
-                "url": "LmT5PAfIuxzu61OfCi2Hjgw7098mZ9BqVAT3ZrfyrP1PkYEowt78spIEbZ4c8AbwigrKl5WS19lss1bSdbIQXzXxPbShoD1+aePDz05C3XdiLRuulaCFPBqmB1MUKcR0Q6vHwUHfRYaePglmkvK4Xt/C7EeF0lvXD59Pbv0yRIwehDiyTgAj4i897U39iFGQ",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/9/92/Logo_XITE_2017_zwart.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
                 "name": "MUSIC TOP",
                 "url": "j7nDCP2QB4cfN5WyLrrNObq8CR5foOV6JREOCBJhyQvUUc2AxbQ0WCvIG0qvrVoabseERUOfmirZt+xW3EU3cUM6vw45DHoIKXYPN/QbM6U=",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/d/de/Musictop_logo_2016.png",
-                "type": "HLS",
-                "drm_license_uri": ""
-            },
-            {
-                "name": "ROCK TV",
-                "url": "9boKwANPeJv0GREn8F+rlEG2UjOEE1DuH/0AlyQ1cwVy4SxEx6LabKjAzD6FRk8EZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp99g/2U7ZyFnSt9vN70WDA0056A24/iuAaiXoTc4U369eTuRG48oVoMjLM4Qb/mNRjuzkcwqjhclm4L1lX6/bnFHK1vF+BSPXgtH1PA9uM/8A==",
-                "icono": "https://i.ibb.co/myJgqVR/ROCK-TV.png",
                 "type": "HLS",
                 "drm_license_uri": ""
             }
