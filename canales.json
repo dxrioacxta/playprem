@@ -3508,6 +3508,13 @@
                 "icono": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2eeQ8H/pMabmU4LQS5zzdq0Sg0FALA4LE/glFi9CusssCflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "CSI",
+                "uri": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8",
+                "icono": "https://images.pluto.tv/channels/604928d54a4f730007ff76bc/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eby4Eez3f5fwGnRMFtOsMIDLdVAVjFAmA5J2AkQScHsfflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
