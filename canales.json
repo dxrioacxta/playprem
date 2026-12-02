@@ -3501,6 +3501,13 @@
                 "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2ee0Cf3wi71tm0XUFODcv4kPvOgxFOJ8Lq91X6YZAiePGflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "HEY ARNOLD!",
+                "uri": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
+                "icono": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eeQ8H/pMabmU4LQS5zzdq0Sg0FALA4LE/glFi9CusssCflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
