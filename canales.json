@@ -1061,7 +1061,20 @@
     },
     {
         "name": "ESPN URUGUAY",
-        "samples": []
+        "samples": [
+            {
+                "name": "ESPN 1 UY",
+                "url": "SJaDv3i2fR9rX4GKeeULbwu3O+Uo+2wUfVXgsuMvBfcDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ecXtffykWmn5pFpvnb+xJWwUjM62gqgzcLtSv8CXC/E1l+fwYgCLuc6btO3VkWhsrYphwZh3f4ylLNZVFA5UnyAUsD3nQXKavJGA8kaQrUNNcOQGi4EKj8SaNlmBscB4g6Sw4OWMDLfn5ci/o8DDgxrxH1lXINFG+Cbkj6FfSDulZfMXUX52vEEVIBS+V+awdrUdMBxs5aDu4vN/hqRFB5lhv+Zy23/JwVhLc5zJwpm4x46jgyNNeymiJaIn6QHS58ZyXpG5Vs3bfauBWQqVwGit8J0cF3VBvoAOv/egwnmg1q4UAl5hVBp3xURLHq4ym6u/TkRyooNNQy5Ri8YyZ7ngt1cNGZWh2iVmC8KIfrCKRk8LOdet5jVvpdCx2vl4oO2VpawX2NaAYYdxme06eab3nM4lFIQSsJtIF3VkuNoYITlD1IgcZQ4ASm3ZnCxku5+A5EkMqv3f8LImMrK8AZD5DKdEzINed5S9anSlWrf+6w/pCpB0qOxx3WDJnEdkswYGepHRsrDCZZcshjI3pHLT/GqihEhT53Eomta6KhUUNS1+zG0Gluxdf3fmTbYT0TsnPRvVvws+vsquoZsD7BKa9NTo0aGkD93STtgu71eIo/Bz16fk69bdTdDans8mp4X2WgW0nYNeqR9+zJJ5oXUgHp5ZuXyBnfZYjyP9JwEaPt3oRtN1GaOmIsg2hB6GVkTsxIiUgPEJjEQvx27vUP7sAaI7SK0VB36l7FBWXsdYbQEJbzG9kdBiWsJQNbyar1OYEibQ/N+/rEd9Itf5ok5Q9jpNcnEkIcCSbyUWG4Er6LFq5z0vQO6CDepqsTgvqREVIAe+V7mWNuuniMOl+p+NuQMyM/MDm9GLECXUOpMzA==",
+                "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/hX_A9FUehJQN6okvA8gX8Q?tags=CH_LOGO",
+                "type": "CLEARKEY",
+                "drm_license_uri": "Xv5k1u0gPL/or/yFeUqr/a7KH1/Ntqv8ngp2hNTW4fipZ6ZJufzRyt5KNn3LKwWyDRyp1eoEO1u5WzMk2RLPsbmrZVnZN7NRITu7QPKx4sddt+umQyXOCHL0Sl9mYHmfBRCHjzXokyiWePWl5aOU5nTCv9oF/3YiLBH0sU+ZdBE=",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            }
+        ]
     },
     {
         "name": "⚽LPF PLAY (ARGENTINA)",
