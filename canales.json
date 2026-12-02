@@ -3438,7 +3438,15 @@
     },
     {
         "name": "CINE 24/7",
-        "samples": []
+        "samples": [
+            {
+                "name": "EL CHAVO",
+                "uri": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8",
+                "icono": "https://gia.tv/streams/pptv/211465.png",
+                "url": "aTNbjKIaZufbn8axxI4li3U32EFVO69UFrc61XqhfwBDrBuTRZ31FiGdNY0bqKPXbWRx2ys74UVn0x58+RERu35YMZxRZjRB9sPu2Kgb6h8=",
+                "type": "HLS"
+            }
+        ]
     },
     {
         "name": "📺NOVELAS",
