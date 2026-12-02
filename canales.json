@@ -2178,11 +2178,10 @@
                 }
             },
             {
-                "name": "WIN SPORTS + HD",
-                "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYpbXcHw2Ylm76aZzX0U8aprF1p/jdJcLhLSIboR6HfY8w==",
+                "name": "WIN SPORTS +",
+                "url": "0KqoX4Z1pI/i1XCiwffiYMZPD67CjfeNMxUKM6+oBaeroo4pfDsNM92m+nSQrU3Dn4g2hsZkmYlqBbj1Wa13Qxb1maBSstDZ+btZxIH9UmA=",
                 "icono": "https://i.ibb.co/SDX3WH6k/Win-Sports2018.png",
-                "type": "HLS",
-                "drm_license_uri": ""
+                "type": "WEBVIEW"
             },
             {
                 "name": "Win Sports HD",
