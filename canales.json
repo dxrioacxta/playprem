@@ -3487,6 +3487,13 @@
                 "icono": "https://images.pluto.tv/channels/5f1acbed25948a0007ffbe65/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2eTBxBDdJrsWqP9PPhXwCXC1SBWX4tzbyQUmoYp+e+uzXflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "KENAN & KEL",
+                "uri": "https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8",
+                "icono": "https://images.pluto.tv/channels/5fcea93ffcf94500071c4b2f/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eWq9E/yrQ+anTa0vE/me4+j60nI7kfphnjxNTLTLG9sKflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
