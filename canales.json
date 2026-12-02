@@ -3459,6 +3459,13 @@
                 "icono": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2eaKqIe673dQwhn0lrPO7Xb4T6tu4x+GI2sgrfhIoyTDnflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "DEATH NOTE",
+                "uri": "https://jmp2.uk/plu-626c2ed933a2890007e91422.m3u8",
+                "icono": "https://images.pluto.tv/channels/626c2ed933a2890007e91422/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eYON7taLYDvSWe6jiGf0nkAaangSwF9oWa7PtwbV38lUflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
