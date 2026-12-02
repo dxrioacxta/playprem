@@ -3473,6 +3473,13 @@
                 "icono": "https://images.pluto.tv/channels/5ff4b9ccf938f8000779eb99/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2ecE7CO18gSf+oraP71xHX9mdOg66n+2K4P+D7jJ72i4wflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "LOS ASESINATOS DE MIDSOMER",
+                "uri": "https://jmp2.uk/plu-6764203df433320008836bc6.m3u8",
+                "icono": "https://images.pluto.tv/channels/6764203df433320008836bc6/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eWMLHARMl9qCkgrmKyMvxF4yZ5Es7HvEH7RCV5U05sMoflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
