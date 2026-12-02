@@ -3480,6 +3480,13 @@
                 "icono": "https://images.pluto.tv/channels/6764203df433320008836bc6/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2eWMLHARMl9qCkgrmKyMvxF4yZ5Es7HvEH7RCV5U05sMoflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "LOS ARCHIVOS DEL FBI",
+                "uri": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8",
+                "icono": "https://images.pluto.tv/channels/5f1acbed25948a0007ffbe65/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eTBxBDdJrsWqP9PPhXwCXC1SBWX4tzbyQUmoYp+e+uzXflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
