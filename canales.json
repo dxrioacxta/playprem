@@ -2185,13 +2185,10 @@
             },
             {
                 "name": "Win Sports HD",
-                "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYr5iSNOdNPjsbuzhGterdBpF1p/jdJcLhLSIboR6HfY8w==",
+                "url": "0KqoX4Z1pI/i1XCiwffiYMZPD67CjfeNMxUKM6+oBadjA1yhId5v39Qbj4AuKSw0UPQOBaxoJh6U6vg4UbzW7baGAL03aSXMH7GAUX1TS58=",
                 "icono": "https://i.ibb.co/SDX3WH6k/Win-Sports2018.png",
-                "type": "HLS",
-                "drm_license_uri": "",
+                "type": "WEBVIEW",
                 "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
                 }
             },
