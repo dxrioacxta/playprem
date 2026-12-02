@@ -3452,6 +3452,13 @@
                 "icono": "https://i.imgur.com/M8X3Kvc.png",
                 "url": "sCcK9Cztupin/gbM86S2eXcvgu3Xd8DMV5n63bsCG8tVDgMxozmEe5rnk4HaXjywflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "NARUTO SHIPPUDEN",
+                "uri": "https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8",
+                "icono": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2eaKqIe673dQwhn0lrPO7Xb4T6tu4x+GI2sgrfhIoyTDnflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
