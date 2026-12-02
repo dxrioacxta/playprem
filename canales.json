@@ -3494,6 +3494,13 @@
                 "icono": "https://images.pluto.tv/channels/5fcea93ffcf94500071c4b2f/colorLogoPNG.png?format=webp&trim=true",
                 "url": "sCcK9Cztupin/gbM86S2eWq9E/yrQ+anTa0vE/me4+j60nI7kfphnjxNTLTLG9sKflgxnFFmNEH2w+7YqBvqHw==",
                 "type": "HLS"
+            },
+            {
+                "name": "ICARLY",
+                "uri": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8",
+                "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true",
+                "url": "sCcK9Cztupin/gbM86S2ee0Cf3wi71tm0XUFODcv4kPvOgxFOJ8Lq91X6YZAiePGflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
