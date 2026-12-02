@@ -3445,6 +3445,13 @@
                 "icono": "https://gia.tv/streams/pptv/211465.png",
                 "url": "aTNbjKIaZufbn8axxI4li3U32EFVO69UFrc61XqhfwBDrBuTRZ31FiGdNY0bqKPXbWRx2ys74UVn0x58+RERu35YMZxRZjRB9sPu2Kgb6h8=",
                 "type": "HLS"
+            },
+            {
+                "name": "NARUTO",
+                "uri": "https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8",
+                "icono": "https://i.imgur.com/M8X3Kvc.png",
+                "url": "sCcK9Cztupin/gbM86S2eXcvgu3Xd8DMV5n63bsCG8tVDgMxozmEe5rnk4HaXjywflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
             }
         ]
     },
