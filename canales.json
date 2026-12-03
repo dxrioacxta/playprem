@@ -97,6 +97,15 @@
         "name": "⚽️DEPORTES FULL ARG",
         "samples": [
             {
+                "name": "TYC SPORTS RESPALDO",
+                "url": "GjJXUYB99DyKh2oQd4n2obl6Pq1C7ifFw7Qry282lIMezO/fJATrrd3aSRzf6GMdX5esu9EuM5uJZeCr7D8bkQ==",
+                "icono": "https://staticm11.app.flow.com.ar/images/content/60/40/zXdFuvQ81QDNusjWCS_LqA?tags=CH_LOGO",
+                "type": "HLS",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
+            {
                 "name": "ESPN 1",
                 "url": "SJaDv3i2fR9rX4GKeeULb7tmjpywb7wbQ6a2FJG9dw8Ds89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4eecNDX4pjxSBCa5ro5jdvzLpxUrKB07OeZv0oB/hkicKfydBeAYrXNY7VgHhx6Ed5krwg/hdSdJ0jhF+47nc9J2zMoYc4QWmuoK1Uy4do69N5UFYKm9Daz7cx8E3+4++BQa61JjMhxfNUQKkeRmSddKcXHg2JJIHNMCmdUcTuS4FluByKIKmuClDWC2zgcUkJIEsPzUA3sGyQJLLLEHc0PZ6Y7+JCeG9QkkojJiXzKGOWebzw3/hjZ6gCr7qwghrMubd/k1JnEwujZ8dCGIekArfnXWvJ0uQFGVq3RTZffN1k2jBfZC/N/RnedOte+8lAWKraQpt9peX6zN62IVAZe9/lEgcRNcYhjHYOiewXb6mJt5JZ3wJhHHURSJNknqn+13sOYQJvwB97pY+QVae0SfngaVoH7Pk7fJUveMzZ1BKq29SF87s4jBBzcTDX2IONq0FOEj45SszxpJCXOFYW7Qa5uuvRXL6kde5iLat2RxDHKRgP1ebxEHCA2a1IvboexugQKpzKcBR0Ff1mmESITQjIOEUM5swKRYnFqPImHGtKBJC05DulreOf383l3g58VZySti+gkMQM/f3folEhkKL6fKa34w9xtPAOxhMqSi0JR+tjHBjrmfSlaV3rQqBEXQVEfik+MErMLSrsOHItkDcmumcjJSJ0hQLr0/gTW54WwV7BP8wkWtAN9KUcY7e8THiER7feW9CM3GNkM6d905CQspdPiKrUwBV13zADTuU3WWB0Euva1WT6REyi9WUmS/B5KU6Y0ggXVQWU3k3Znml97IVfAUsiMiMr8z5ruIKJhS28TLyovFcZwOFNxBCiMTywqarWzIVh0mHWGAlEJ8cEqwJUUZsSYZ74OOSJr0BFfMdC+uhkX3ZsGfdsXbW9M=",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/YzyDW9aGxP2Ofdm9nXW3lA?tags=CH_LOGO",
@@ -258,18 +267,6 @@
                 "icono": "https://i.postimg.cc/zXj9wdCL/tnt-sports-chile-logo-png-seeklogo-400914.png",
                 "type": "CLEARKEY",
                 "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwrBHTUKdXZHlINYPWnrGTZJf9wYpzS8D9ZT+Rc71cDEFYM59DLYIGhsa/HniI+BdqB1O/MDdwABX8Msskbnr+W31FRYSdGQKirGtmVGYVvCU=",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
-                "name": "TYC SPORTS",
-                "url": "GjJXUYB99DyKh2oQd4n2obl6Pq1C7ifFw7Qry282lIMezO/fJATrrd3aSRzf6GMdX5esu9EuM5uJZeCr7D8bkQ==",
-                "icono": "https://staticm11.app.flow.com.ar/images/content/60/40/zXdFuvQ81QDNusjWCS_LqA?tags=CH_LOGO",
-                "type": "HLS",
-                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucw6pWiBwtMDTQBvwNkAvU46dnKCeuE310wxZVjU+VMexCM0rHqEnuE4TADWUcP00vAcDiBlhTZp3eP8c+ONzFD7Fwsc5BPX4cWLGNeYKxB0cQ=",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py/",
