@@ -250,6 +250,17 @@
                 }
             },
             {
+                "name": "FOX TUBI",
+                "icono": "https://foxone.asset.viewlift.com/images/2025/12/01/fox-tubi-logo-1764604643459.png",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9yEWqxtPQVhlAjBxhQXhKy09P5f/xekG7/hFM5QokIIT62r0mEvg+BKoI3Mp6wxP0tPtaPraCxdGQpgD2HHETaeic6ka1chXmW1Ems18OHnq7qPoeXVEI3DEPQFp02xYQs=",
+                "headers": {
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)",
+                    "Referer": "https://www.primevideo.com/"
+                },
+                "url": "RwKyEsEi3ptEu9Xc85Eay/eXm2PQE2lbYjzI2WJEYBGXcuGvRZr6uJ7sX2Dgs31PfROg5qs48KQcT+45qy5zEZ2QeunV4QCCPBnrEmztlv7DLwYSvYzIYgVaCZYPb6E1enf7LBAPqBcUpeb78wstLYjQVP0l6UkUmqDzif+XJZxihdjVwBb76ZpfgH+6ii7U",
+                "type": "CLEARKEY"
+            },
+            {
                 "name": "ESPN PREMIUM",
                 "url": "WL/MErnvQDyHMAlzftQoAvDfhOztdvmGSkn9SEZHcyPjwbLvxEVzi0AtXFVr5iED0QB86cI0cxQr/4rVJPUcc0kLPGUigM/lWGlRFEZZmLIhg41sf924gw58kicVVrQvnAkLdfCowq9pVryy1LxWd23B98rvD0pq7nu1WHiKJKOUgKf3Bb/E6jmI5J3eb99sXjrVUOKsDGIkHfE5c6i0Gjx+zqdlaYfJvvt7THiO/LZ/xmM3RDc195fkeDHofSZgv0Zof8lVY1IyyScUZGobZ02L/CH9mI4CjidZAQZv/8kBQmBqnbiOasXh6zr7+dZwaQQVOMlo2Estj33ESepwL+mUw/6VDyFnpecW1oR4Lt4ySLIiVsXJD8FMt99WWB3Qh3cFYF3efk4OpRGGwFUejfTBQR/c65vIGpjuKQvF3O1l1wpDpLMab08yher3QvjSxp43azA2fJjUP8hI/FPQDdCTcGL5+x3DC4JGpA7QhFtRd8v15U2eIEaCIHJAHoBwtq4N8Y5V1m8HpJBpjp7HG46FolCbMTHQ/hNu4v8CIU4YsvwEmehdIKW6sdfBQZkGgvY05n0dtb6ubhuduliKr+V6tZd5wTtsCP4S0i9hEGZMLDcH3vniuK2CTROFBDtNPCndpLSyNmmYaDt06HY4F7m9JPeqHGafIuf4GSvr1SDajy9DYmzQEFMUIo5/x2V3dGas7lBHlxuOIURdutGZfSKe5JL7O5rgxiKyXQKJTEnJN1CxidSWGjDxFK/u0LgDoFcJpYchpLw56YIcALM22z8fvDUJ7j6a0/JijN8akQlE93CizCUoGaad61WHIH+pDqurjV9kReI5GGzfGLKidg7DmB19t5ttHEtYOUV/ZSJohWCp6wg24A+Rd6fs+JkTZAWsPwBIKtyQRE/dFEJDdBA6O+zv8ZZ6LD+JggbKZSikVhLp/ik02pdehO/rwCo8QR7TqHH3znJce1I2srI24jnuetQcfZCHNlywQv5CIlk3RrAAfoZWXJiVT395ezZk",
                 "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
