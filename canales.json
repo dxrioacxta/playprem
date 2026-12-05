@@ -68,15 +68,6 @@
         "name": "🛜EVENTOS PY FLOW",
         "samples": [
             {
-                "name": "Leeds United vs Ipswich Town",
-                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
-                "icono": "https://i.ibb.co/p6vyPgnH/373.png",
-                "type": "HLS",
-                "headers": {
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
-            },
-            {
                 "name": "EVENTO 1",
                 "url": "SJaDv3i2fR9rX4GKeeULb2kD08QHBsfd2QNwzE8XqUADs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ee/X5XmKJTzYjAhh9HAbMo89naaQAbSI+BGsmPMsjIZZdB6p5A6A/v/bKhaxYFc7co66Zb9UViukVUUo54409w9C2mXeFp69UJA9IjTYJ0FwvGC8o/mkaJTKoZNYL3OA1chkGeL/lBtYyytbbgS+8v9C9hjthy72ju31tKWnWQygmcQ5Os6qPaysSGWjfNQfufUK0zIQAhsOZO58kUVY/Jv6XRNVTB3jX4PD+kHWn2VKytfYNodSbZUKW3SnBudt9DzKQA6bkN4u+U72a+m1YX70xwWC6W85uZxedzjBdSv3c5A+mnYPvn0FL14m44N7WboH46IClgUh4BRQk+JNeom/FBtOqMWxkWwxSocyreyUeufJRI/WEl3nae4GscC/Pwk10XfYoDkLQdza2ZR+VsDvOlqa3FuDvMw/gcTjZl7aHJnnJk5gv44vQAnAtWEVZPPbM+SzyJtW7yyTeo9M2W+miax9/z5VyNOd+2/oFJOqi4b0/aSK/9WyugvwQsmawnRlOVg6VtS2QLVPR9xsaEHXAWui0GGY+Cvo7fj1vLn45wPG5GrSCayITqgyGmpHtz/QZMRK+GEZIuqXacMpYr2DmwFyX5PQoXwUHvIZwJ5dhSCLOM6uxSLZ2lXjsay5Cbl6/ESTFGsmRyTNodICAWFvFHf33o4yxikL94D8WsFGjod4nlQYxmCoQUil4HmfGPV9eoJu4vHTPTX8z+/J5T/T+kcTQ4+3L8654kzkzhh/umkg1jYZ8kebBFPrad/fH7i+RdQDTMAi1ZMfRVIT+g6NYDgTSp0KvBBsLwXg2D1ZGy6l+k0tGEBLJte772f1xnl57eQH8/SsnqFVRYld9FaSGKH9CwQwcV66vzQScazuzQJyRCz2XEknK1Axbv2N64=",
                 "icono": "https://i.ibb.co/3WZtzG3/eventos-py.png",
@@ -4333,6 +4324,15 @@
     {
         "name": "🥊UFC EVENTO",
         "samples": [
+            {
+                "name": "Demo",
+                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
+                "icono": "https://i.ibb.co/p6vyPgnH/373.png",
+                "type": "HLS",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            },
             {
                 "name": "OPC 1 - ESPAÑOL",
                 "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYos7JBGZJ0a6JCgwRd4A+4RHoQ4sk4AI+IvPe1N/YhRkA==",
