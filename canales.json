@@ -408,7 +408,161 @@
     },
     {
         "name": "🏆DEPORTES FULL",
-        "samples": []
+        "samples": [
+            {
+                "name": "PLUTO DEPORTES",
+                "icono": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG.png?format=webp&trim=true",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+                    "Origin": "https://pluto.tv",
+                    "Referer": "https://pluto.tv/"
+                },
+                "url": "sCcK9Cztupin/gbM86S2eQcN8xr89DG7P02hAQL18Kjzg6AIR1VlarR/aOgxgvcUflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
+            },
+            {
+                "name": "PLUTO FUTBOL",
+                "icono": "https://images.pluto.tv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG.png?format=webp&trim=true",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
+                    "Origin": "https://pluto.tv",
+                    "Referer": "https://pluto.tv/"
+                },
+                "url": "sCcK9Cztupin/gbM86S2eZWZ4OPMFO7vq13g18MIqDaI1f8yUPELky5awfSnFbA4RJoCttS0lf049caqWHemJQ==",
+                "type": "HLS"
+            },
+            {
+                "name": "BEIN SPORTS Ñ CA",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9xJyVmUgEzhn2BkXl60YMgZX+PG2NT2IzsOeH8EO+497bibjhHeytDWrfNcUoQ1mO+d3AM5QwuZFSUlvS45lw42InJj540p6VNtqP8ZE8qlZ35YMZxRZjRB9sPu2Kgb6h8=",
+                "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-en-espanol-logo-main-copy-2.png",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
+                },
+                "url": "jW688/wKcrPL3BcfraR37iaRYpiVH7SxpfYvpxCzwZ0fqK6DGe5EGCG4tPRYdqjJ6T5hpp9CcaxwE14CGAYXzV65Mh/eTQ0lDQIatM5s3lx1Qipn9OSBoxCOEemNQuTwahnIqd7+mhSV8UYyV2jWSA==",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "BEIN SPORTS Ñ USA",
+                "type": "HLS",
+                "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-en-espanol-logo-main-copy-2.png",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/YV1+T19NeLSZGN3CivGSMtHXzLO7Z7WdZ0XWNxLp7kn"
+            },
+            {
+                "name": "BEIN SPORTS XTRA Ñ",
+                "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-xtra-en-espanol-main-copy.png",
+                "url": "wqUnHzApqkPBJjln2vkP1LhAG4p5UoU8C8/+MnYllHZy9Af0ilzsl4GddNSm+lP5",
+                "type": "HLS"
+            },
+            {
+                "name": "M+ LIGA DE CAMPEONES",
+                "type": "HLS",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI0gccEnJarwzMbI_ziQfHngfjR_OWAPfuPKJEuVRDhMwLAghPHQGvLIQ&s=10",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/fQiwClMjWjNQmc/P1sxTrTrj1WacqSG2foYyDft7z7M"
+            },
+            {
+                "name": "NACION DEPORTES",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9xDq0mYvTibgNClK1KE0a/jaQcxYlQajgOE7QruQekRg1o91nONlL7eXGmMgeH47Qc+egwIFcCwItb/r2sMIYr6hG7zRYFtN6d3zBlcmK5sWNJ73c+Hm9qLA+rcJvCU+LA=",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IrML8pQa70l0cnrc7RtryeftgXpxc--OpClm8uHSeA&s=10",
+                "url": "RwKyEsEi3ptEu9Xc85Eay/eXm2PQE2lbYjzI2WJEYBGXcuGvRZr6uJ7sX2Dgs31PfROg5qs48KQcT+45qy5zEaRRyY7QGL70jv/TwSNbWUkuAX1oiUR9EnKZXAs7elFu+rYKQfR8caC/VOrN8wiqk6CrWAwIqs33NA8yNmSFiFRihdjVwBb76ZpfgH+6ii7U",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "NACION DEPORTES 2",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9wIdoXg6dkGc4HxIIEDT8odfSCChOvakdegmrivG9xMlF+Pp0im+NiRdBfcM0TzEyqS7bX4m/Snf4DPb+OgxxmQ9t6BJPdXnucJ1UWybjczGKJ5Z/3aqFoY6hiTGLDJfco=",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IrML8pQa70l0cnrc7RtryeftgXpxc--OpClm8uHSeA&s=10",
+                "url": "RwKyEsEi3ptEu9Xc85Eay/eXm2PQE2lbYjzI2WJEYBGXcuGvRZr6uJ7sX2Dgs31PfROg5qs48KQcT+45qy5zEVpLbYW1FAIbE8cF1mKewzgDS+jv5arAGRp64Pb4TmAmbz9ZMK0m38fW594ryD3tT8occ2zLzxypQOIAUa8xz2xihdjVwBb76ZpfgH+6ii7U",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "NACION DEPORTES 3",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9wzPHwMxh5xqCVSGmZ7t9qNUB2/J2Cwq+8ruptM3mq0HvbON5b+KhTYQWiJpdBqD75VYPvn6myExu+d6osQL2S4uVC29ITx6TBTSG8j+aA+nvTRGZjqGymARfFea2vCP34=",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IrML8pQa70l0cnrc7RtryeftgXpxc--OpClm8uHSeA&s=10",
+                "url": "RwKyEsEi3ptEu9Xc85Eay/eXm2PQE2lbYjzI2WJEYBGXcuGvRZr6uJ7sX2Dgs31PfROg5qs48KQcT+45qy5zEaY+wDqf7ZmQHxB8eVf3At1POvqNxP5o66KhZ9uIK6zwsO9dK8clYqcEGsM0Ec7f4a/orfZ4Oqe98Vm+UcbrLulihdjVwBb76ZpfgH+6ii7U",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "ND PREMIUM",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9yWc6ePDHNkRkiFhBGM3Iji7i6FZXXHSvuJ1hCJDgMYCXQhV9xSjt7cSVWDjz0r2xXvIzJWjglmKOs36cMi2TFPXXt/SkjjfMbm+AoRZJSfPeJVJ6sxrBelyZiGv/0b2sQ=",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IrML8pQa70l0cnrc7RtryeftgXpxc--OpClm8uHSeA&s=10",
+                "url": "i/MNzosxDRAhfeVo5SxBjxmYp1KHlO78BYe39eL4r0SyIs4DGugoP8teYduDFHzYKI++lFnu5ZdELtVUZWIiNUgwY0906DKvh7EtRDALkRY3BghY48N+4Q7/XARFbZzw9QXU9EKnBgfmD7oXCMsHEcmCTmv8N31TzeYfUAvUi6E=",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "CLARO SPORTS",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj1wIab7Sn21u76TecNl3MN34Gs-dVlLkHlPv6GBu_yA&s=10",
+                "url": "8xjzvLynnvpz1+XOCF0721Af4ubWqoXjK3AsP13hpU4e0S1g++M2fNXYDS00k2nTJge3xvkSHB5yw32tjTHjqcY+8ATFumY9gf0IktXFE18PrFR3tj13j2TnMyeMOeAiQGEx5Rtq2o1t65cFVR3N8w==",
+                "type": "DASH"
+            },
+            {
+                "name": "CLARO SPORTS FAST",
+                "icono": "https://images.pluto.tv/channels/6320d2755e54db000783fd87/thumbnail.jpg",
+                "url": "sCcK9Cztupin/gbM86S2eWcqq9evfj9teMsqYDJmOEU5iWkyE7b50cBVw5vLYVKwflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
+            },
+            {
+                "name": "Red Bull TV",
+                "icono": "https://media.tvup.cloud/canales/color_lg_5c4352438c3e78047f57c408.png",
+                "headers": {
+                    "User-Agent": "NitroX/1.24.1-1 (Xiaomi 2510DRK44C; Android 16; mobile; release)"
+                },
+                "url": "AqNgE3WhGEgvMyuFRN6JYS4D5xxkB1Ag5GB779g4AxvXRGGxENDRlBP3RLQfCq+phCoWdxoaXt6mD/Zwv2cl79x8Xm4CplFj5qVyY0qSVp9rBDhXFOqG2YqBUf25GIOSd8oBcXr2cPFzZSUg2K0xwFj8flaqPkG/vQhg4a+8Kalb1hj0UUAuKtwqqhIYYD2wowujOfkSHU3+RaXpecw59aoS/mek9Z4FkwxwpdEEbDcV+9RzqF7SKZ9fjO2KHW3EOPVyO4VHn4Iji7WryHFK5ccQEwkJ+xa5IrJWxi7Fp1w1jfJeQVFjJ6nt9MYIFHb0aA8fO18ZgAUNmWGDseQ+6k7CtKxwBMhxnQpWn8sUeDZjuRcJlaqXF3R6m8ZINEiiL9VBzvpl6ANpWF9jvQvXkdMvjc/oWWNhUhiCy7CRkoRnPgo+jdNX0eROFEjXaCbC4LC4FZ7kqhToABb7n4o0Nh4WwFVzybJRAGi9517eETXcoU3XkAcK/T2JtD3SckB1Ut8XO2cUemuBB2iBXwWLJDBF1gHKZnsM51zewNs+u5g9OKoHK6I8Z8aHsgM/y3gOeAZni874tocLtHKxf/FGuhwzYeIsp1hrsa8bX8LmhmgzYnfuOEsMeUl4TyPLkZmf9jCXCQDM8iNN+JnRnt7uYpw+E4yg8Hd2ara/o72j40SI1nE27Ua9ml5icHfsYxKMyRrTwZkoKBBw5ntZCCiM1b6RvadRQflX6LAo023shAn/YcrdTZyNyCd/pTAnja9eyBW7z4HuSXTPvArMrdMOREGa6W4y8Q9ISWPTe0R1+o0=",
+                "type": "HLS"
+            },
+            {
+                "name": "TUDN",
+                "drm_license_uri": "OgTskBsQHPTrt1ZRu6AUqHe78OuwVVhzTrylE8Cf3fCkbMWlutAcQ6/+JiX+DUQOW3aK+nlm3+a9z8Rz+zu/n5pu9/aGpgUzA01Qq+EYvI7BmaYDwZNXSzOwQaeLXbSinl5XnvSadFqTeN6sXu1pQYUM02fcty6RflU3bdwNKopodAbQXJ5NH7wF/M2Squ/E",
+                "icono": "https://i.imgur.com/oT5CAvd.png",
+                "url": "ndaDL/GfgHXgEyZiknsWGNukLpD1IOPSqfdvoyr+MSd04wELE+5dMHZ1tYHSoccLqOt8jArGpOf5W0iEemy0CoxGtGYvNKbofipCDb+naoQSyODASg/XNRwZAl1awtPg1FLEbvk/MhHRO48e4OGD0BHpUr5vi3ZN2WFsNGQceFw=",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "TUDN USA",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9xMCr00vAweJ/Reuo+veLSoxHXwI+otVKrphSHgpz8ImZUTMSf1Y+rmA3l8vxE9W76mwJQANP+l+kb+JkID2GTR9R/HyuZPGi3HnIGEVshNKaJ5Z/3aqFoY6hiTGLDJfco=",
+                "icono": "https://i.imgur.com/oT5CAvd.png",
+                "url": "jAJME2WlFTTzy6/K92m9JJarFGBdwV7ljK4P3lnZZeJEmIZGy/o7ZtVDCjQBHj92fROg5qs48KQcT+45qy5zEckGPa/MPqNA6Ae6ztDL31RmxUbp/08zuY88F7SCjZobo4Q3EdKYIcis0iqHX8xeUhVVlQ3huzzMxXhui/+/GbBihdjVwBb76ZpfgH+6ii7U",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "ZONA TUDN",
+                "icono": "https://i.imgur.com/oT5CAvd.png",
+                "url": "Wl0l5TvkU16rR9H9xpStQoyBrX9V296QDh2SnA3FTa/3fsXctMt0yDWMc32ke9HYhCoWdxoaXt6mD/Zwv2cl79x8Xm4CplFj5qVyY0qSVp9rBDhXFOqG2YqBUf25GIOSd8oBcXr2cPFzZSUg2K0xwFj8flaqPkG/vQhg4a+8KamlX/SeGrCIIDr/YN7vAyqJksI9tTOlU75UVWl58+Qo8PrSgN0eOJQhkihIa//GBD9bZUrtPTaIgLZaI6B1+yYkflgxnFFmNEH2w+7YqBvqHw==",
+                "type": "HLS"
+            },
+            {
+                "name": "EUROSPORT",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9x+YPlWHufix3+AV1lP9slh1dxmyJFqICiWfpweb05q6SewPPjzAjJhnfUwNz58Z99OQAKpJiaFoTYBXglg1564XkHhh7L4qvNycXVpaT3InLqPoeXVEI3DEPQFp02xYQs=",
+                "icono": "https://i.imgur.com/olQJgm7.png",
+                "headers": {
+                    "Referer": "https://www.primevideo.com/",
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+                },
+                "url": "Y5L93yfMfp5yLjxZjbf3ngMmISBSsc4UySgCL6rZb6R4HCDDp+t+hSseNKlJknw5DaYA00OHF3RJ+3Wpcgdj3Y3sXbazvMVJpdbbU71AnLlkUubhvR4/mRMZhMv73KXP",
+                "type": "CLEARKEY"
+            },
+            {
+                "name": "EUROSPORT 2",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9xNCjFztzrxvIsuIKUpgTlijkWl+1OtLH/eLhcP4VnDVvpak/h//txSOletBnCF3e4vWKB56D3m37CRrv+6SyDy1yFM9ar/jw0jZB7ozdPsOq1Zw2btpV9cnPBwI6YptQc=",
+                "icono": "https://i.imgur.com/f56dHgR.png",
+                "headers": {
+                    "Referer": "https://www.primevideo.com/",
+                    "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
+                },
+                "url": "Y5L93yfMfp5yLjxZjbf3ngMmISBSsc4UySgCL6rZb6R4HCDDp+t+hSseNKlJknw5lX/zT0xDdR7XLJLqTfsnTQfW3Y/QaBMvw82SxFz+gwtkUubhvR4/mRMZhMv73KXP",
+                "type": "CLEARKEY"
+            }
+        ]
     },
     {
         "name": "📺ESPN PY",
