@@ -4433,15 +4433,6 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "BEIN SPORTS Ñ USA",
-                "type": "HLS",
-                "icono": "https://images.fubo.tv/channel-config-ui/station-logos/on-white/bein-sports-en-espanol-logo-main-copy-2.png",
-                "headers": {
-                    "User-Agent": "Magma Player/10"
-                },
-                "url": "K2epGMltpeduvtW5jRJ7/ZwuETegwbSFO7Uaw1lwN35HXzLO7Z7WdZ0XWNxLp7kn"
             }
         ]
     }
