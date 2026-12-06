@@ -2350,6 +2350,17 @@
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Logotipo_de_Telesur_%282011-2014%29.png",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "name": "🇪🇸 TVE",
+                "url": "SJaDv3i2fR9rX4GKeeULb7I18bMxVnXF7981AkNROXEDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4efPco/a5za7bxTQWpQDOn1iEYJ0NpZy0KOHrcOEiAvinMclKBOEyhvTadONgtmKY2yQ6dTXb4f2wHKSvJ0LVnUtAZkC6+gXvj77+pNG7wHqNr5aSTXm6JiIClkYvwjXkKAa61JjMhxfNUQKkeRmSddKcXHg2JJIHNMCmdUcTuS4FluByKIKmuClDWC2zgcUkJJTq890KtO/ItgGTzuP++Um+T0m0U8wkvhh5SqEs9ABpUYBgCL2SOXxXe4VIJCP0oMKivRFNkN68zR5hDMlsy+xHy9LpsLgHbtDlyKyVsIW1q6ir5CKp7oki7izYX23TpblWRSq753NPf05kJ8/Lu06/lEgcRNcYhjHYOiewXb6mKQjVKI8kNmpmkpSskeGxrmq2XEWT/jekaj9EiCCVDF5L4M94NdTMUPhZSvs30w9Z0xIDlLjNkfrIW7vaLskj6cUz9TP5y41a1PB4KdgqjMnTuPPGpvDZk3pA9szQiZOH9yEW7ssvlk427vrgqhsU7UKivRFNkN68zR5hDMlsy+xHy9LpsLgHbtDlyKyVsIW1ttHtArEJlJf7MHR4OdSqtQaP1cAZB5kt3pJ1DgTxdwinzusn6rceigvV6Kve5ASb9Fab8WVtcfncut4KWwCfGtOiUCaWzasgS2eGAtCu5DHx1j12/viAHF8qOPOZ75kDnl9bA7KxEtQHzqTtShunifeOIH8cDmdx6UTgeyxnOx2C4rv2GGe2e4vhuTp/ZgcZmhZ+LHyX2W5gjKAYq0xJVSas1of4mBtDnHPe8rwyyvhgbgbNw7fP5YzW9wH1/WnFwDlmKoKjF3e5WMUR82a9ZhgvSQDmVZxHvUzHUN4A6fH/fK/QXIfAJxEewJ1dftZn1HMjzSpYXvhFt+ZW+6qOuZB+MndrdZKKmm6IjEdk0mXPVWEQC/v1QTMB+tZoG0Hqo/ga+Br9HRPxeR5K+fVBpc=",
+                "license_key": "MnjIiYa99HEicPCrgXg9pNmxB/eSsiCIZjLF0IzIYDg/8tAopBjnL9ztJg7KkADamF7uQg/iLDrTTCeSNCeFxFFELJ9aeB6wmMXq1D9acJULltXpfcqaB9SC4+Df/Yw3qVLoGMQozM5u1jLiGhqVbQ==",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/"
+                },
+                "icono": "https://static.flow.com.ar/images/728/CH_LOGO/60/40/0/0/834899000759.png",
+                "type": "CLEARKEY"
             }
         ]
     },
