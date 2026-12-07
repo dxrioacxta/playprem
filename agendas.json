@@ -1,1 +1,44 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-07",
+        "category": "Serie A",
+        "title": "Fiorentina vs Cagliari",
+        "subtitle": "ITALIA",
+        "home_team": "Fiorentina",
+        "away_team": "Cagliari",
+        "time": "16:45",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 2",
+        "channel_name": "ESPN 2"
+    },
+    {
+        "id": "evento_002",
+        "date": "2026-12-07",
+        "category": "LaLiga",
+        "title": "Sevilla vs Málaga",
+        "subtitle": "ESPAÑA",
+        "home_team": "Sevilla",
+        "away_team": "Málaga",
+        "time": "17:00",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "Dsports",
+        "channel_name": "Dsports"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-07",
+        "category": "UEFA Champions League",
+        "title": "Villarreal vs Sabah",
+        "subtitle": "⚽ Futbol",
+        "home_team": "Villarreal",
+        "away_team": "Sabah",
+        "time": "18:45",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX Sports 1 AR",
+        "channel_name": "FOX Sports 1 AR"
+    }
+]
