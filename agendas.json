@@ -1,12 +1,17 @@
-{
-  "id": "evento_001",
-  "date": "2026-12-07",
-  "category": "Liga Argentina ⚽",
-  "title": "Palmeiras vs Independiente",
-  "home_team": "Palmeiras",
-  "away_team": "Independiente",
-  "time": "23:49",
-  "duration_minutes": 100,
-  "target_category": "⚽️DEPORTES FULL ARG",
-  "target_channel_name": "ESPN 2"
-}
+
+[
+  {
+    "id": "evento_001",
+    "date": "2026-12-07",
+    "category": "Liga Argentina ⚽",
+    "title": "Palmeiras vs Independiente",
+    "subtitle": "Amistoso internacional",
+    "home_team": "Palmeiras",
+    "away_team": "Independiente",
+    "time": "07:00",
+    "duration_minutes": 100,
+    "target_category": "⚽️DEPORTES FULL ARG",
+    "target_channel_name": "ESPN 2",
+    "channel_name": "ESPN 2"
+  }
+]
