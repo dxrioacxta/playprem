@@ -1,0 +1,18 @@
+[
+  {
+    "id": "evento_001",
+    "date": "2026-12-06",
+    "category": "Liga Argentina ⚽",
+    "title": "Palmeiras vs Independiente",
+    "subtitle": "Amistoso internacional",
+    "time": "20:00",
+    "home_team": "Palmeiras",
+    "away_team": "Independiente",
+    "home_team_id": "palmeiras",
+    "away_team_id": "independiente",
+    "channel_id": "espn2_ar",
+    "channel_name": "ESPN 2",
+    "channel_logo_url": "https://cdn.bo.flow.com.ar/images/content/60/40/xKnV97ikPChURV31DHG-QA?tags=CH_LOGO",
+    "target_channel_name": "ESPN 2"
+  }
+]
