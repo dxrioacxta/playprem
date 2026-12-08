@@ -561,6 +561,54 @@
                 },
                 "url": "Y5L93yfMfp5yLjxZjbf3ngMmISBSsc4UySgCL6rZb6R4HCDDp+t+hSseNKlJknw5lX/zT0xDdR7XLJLqTfsnTQfW3Y/QaBMvw82SxFz+gwtkUubhvR4/mRMZhMv73KXP",
                 "type": "CLEARKEY"
+            },
+            {
+                "name": "ESPN MX",
+                "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
+                "type": "HLS",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V9glqIhEvMi27xBC+GV8B2A"
+            },
+            {
+                "name": "ESPN 2 MX",
+                "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5256/5256WHORIZONTAL.jpg?size=290x163",
+                "type": "HLS",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/Y2SCVkz7QNT9KxgdHQtoyJudbCehcVQUWDQbk62pk6m"
+            },
+            {
+                "name": "ESPN 3 MX",
+                "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5252/5252WHORIZONTAL.jpg?size=290x163",
+                "type": "HLS",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/ZwuETegwbSFO7Uaw1lwN37miUpK8qO5YseySWdG22hu"
+            },
+            {
+                "name": "ESPN 4 MX",
+                "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/1132/1132WHORIZONTAL.jpg?size=290x163",
+                "type": "HLS",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V8geyuPlcluDDK03c2GSlC5"
             }
         ]
     },
