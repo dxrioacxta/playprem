@@ -92,10 +92,13 @@
                 }
             },
             {
-                "name": "EVENTO 1",
+                "name": "EVENTO 3",
                 "url": "0KqoX4Z1pI/i1XCiwffiYJz3ms9rVe22Oq5LJaP5b5zlQdyLeXb2zdlCPHBle3WCPCaBRuyF9saTMqxleViOzA1o+ijyyYeinrf0Ffneq+Q=",
                 "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "WEBVIEW"
+                "type": "WEBVIEW",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
             }
         ]
     },
