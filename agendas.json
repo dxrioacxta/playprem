@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
-        "title": "Viking vs Feyenoord",
-        "subtitle": "⚽ Football",
-        "home_team": "Viking",
-        "away_team": "Feyenoord",
-        "time": "14:45",
-        "duration_minutes": 110,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-08",
-        "category": "UEFA Champions League",
         "title": "Barcelona vs Manchester City",
         "subtitle": "⚽ Football",
         "home_team": "Barcelona",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Manchester United vs RB Leipzig",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Bayern Munich vs Slavia Praga",
@@ -56,7 +42,7 @@
         "channel_name": "FOX SPORTS 2"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Aston Villa vs PSG",
@@ -70,7 +56,7 @@
         "channel_name": "FOX SPORTS"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-08",
         "category": "Torneo BetPlay",
         "title": "Real Cartagena vs Envigado",
@@ -84,7 +70,7 @@
         "channel_name": "WIN SPORTS +"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-08",
         "category": "Liga Colombia",
         "title": "Millonarios vs Deportivo Cali",
@@ -98,7 +84,7 @@
         "channel_name": "WIN SPORTS +"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-08",
         "category": "Liga Colombia",
         "title": "América de Cali vs Atlético Bucaramanga",
