@@ -1,6 +1,6 @@
 {
-  "versionName": "8.5",
-  "apkUrl": "https://play-fulltv.com.ar/release/Play-TV-Max-8.5.apk",
-  "mandatory": false,
+  "versionName": "8.6",
+  "apkUrl": "https://play-fulltv.com.ar/release/Play-TV-Max-8.6.apk",
+  "mandatory": true,
   "changes": "Nueva actualización, interfaz optimizado, Nuevas funciones disponibles"
 }
