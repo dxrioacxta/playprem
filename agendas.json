@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-08",
-        "category": "Torneo BetPlay",
-        "title": "Real Cartagena vs Envigado",
-        "subtitle": "🇨🇴 COLOMBIA",
-        "home_team": "Real Cartagena",
-        "away_team": "Envigado",
-        "time": "19:45",
-        "duration_minutes": 110,
-        "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
-        "target_channel_name": "WIN SPORTS +",
-        "channel_name": "WIN SPORTS +"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-08",
         "category": "Liga Colombia",
         "title": "Millonarios vs Deportivo Cali",
         "subtitle": "🇨🇴 COLOMBIA",
