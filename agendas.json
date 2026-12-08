@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
-        "title": "Bayern Munich vs Slavia Praga",
-        "subtitle": "⚽ Football",
-        "home_team": "Bayern Munich",
-        "away_team": "Slavia Praga",
-        "time": "17:00",
-        "duration_minutes": 110,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS 2",
-        "channel_name": "FOX SPORTS 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-08",
-        "category": "UEFA Champions League",
         "title": "Aston Villa vs PSG",
         "subtitle": "⚽ Football",
         "home_team": "Aston Villa",
@@ -28,7 +14,7 @@
         "channel_name": "FOX SPORTS"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-08",
         "category": "Torneo BetPlay",
         "title": "Real Cartagena vs Envigado",
@@ -42,7 +28,7 @@
         "channel_name": "WIN SPORTS +"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-08",
         "category": "Liga Colombia",
         "title": "Millonarios vs Deportivo Cali",
