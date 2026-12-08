@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-08",
-        "category": "UEFA Champions League",
-        "title": "Aston Villa vs PSG",
-        "subtitle": "⚽ Football",
-        "home_team": "Aston Villa",
-        "away_team": "PSG",
-        "time": "17:00",
-        "duration_minutes": 110,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-08",
         "category": "Torneo BetPlay",
         "title": "Real Cartagena vs Envigado",
         "subtitle": "🇨🇴 COLOMBIA",
@@ -28,7 +14,7 @@
         "channel_name": "WIN SPORTS +"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-08",
         "category": "Liga Colombia",
         "title": "Millonarios vs Deportivo Cali",
