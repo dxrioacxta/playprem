@@ -61,6 +61,12 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
                 }
+            },
+            {
+                "name": "prueba",
+                "url": "91OgeOW+LEs8gki3qJaTjLEcheKyFEoVFFRqBe3d11j4V11sGoHaogpb92HvC7ALfcAiQxeT8uRPjoYsHHzA/Q==",
+                "icono": "https://la18hd.su/vivo/canales.php?stream=espndeportes",
+                "type": "WEBVIEW"
             }
         ]
     },
