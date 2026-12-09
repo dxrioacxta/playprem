@@ -4509,14 +4509,6 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
-            },
-            {
-                "name": "ESPN Deportes",
-                "url": "91OgeOW+LEs8gki3qJaTjLEcheKyFEoVFFRqBe3d11j4V11sGoHaogpb92HvC7ALfcAiQxeT8uRPjoYsHHzA/Q==",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "WEBVIEW",
-                "dx_temporary": true,
-                "dx_temporary_id": "temp_da61436da6134e8f8fa5fbe0c0deca17"
             }
         ]
     }
