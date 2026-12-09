@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-09",
-        "category": "Copa Intercontinental",
-        "title": "Palmeiras vs Toluca",
-        "subtitle": "⚽ Football",
-        "home_team": "Palmeiras",
-        "away_team": "Toluca",
-        "time": "14:00",
-        "duration_minutes": 100,
-        "target_category": "🏆DEPORTES FULL",
-        "target_channel_name": "TUDN",
-        "channel_name": "TUDN"
-    }
-]
+[]
