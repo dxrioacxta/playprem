@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-08",
-        "category": "AFC Champions League Elite",
-        "title": "Al-Gharafa vs Al-Nassr",
-        "subtitle": "⚽ Football",
-        "home_team": "Al-Gharafa",
-        "away_team": "Al-Nassr",
-        "time": "13:00",
-        "duration_minutes": 110,
-        "target_category": "🏆DEPORTES FULL",
-        "target_channel_name": "ESPN MX",
-        "channel_name": "ESPN MX"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Villarreal vs Sabah",
         "subtitle": "⚽ Football",
@@ -28,7 +14,7 @@
         "channel_name": "FOX SPORTS"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Viking vs Feyenoord",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Barcelona vs Manchester City",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Manchester United vs RB Leipzig",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Bayern Munich vs Slavia Praga",
@@ -84,7 +70,7 @@
         "channel_name": "FOX SPORTS 2"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-08",
         "category": "UEFA Champions League",
         "title": "Aston Villa vs PSG",
