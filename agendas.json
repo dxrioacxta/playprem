@@ -12,21 +12,5 @@
         "target_category": "🏆DEPORTES FULL",
         "target_channel_name": "TUDN",
         "channel_name": "TUDN"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-09",
-        "category": "LaLiga",
-        "title": "Rayo Vallecano vs Athletic Club",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Rayo Vallecano",
-        "away_team": "Athletic Club",
-        "time": "16:00",
-        "duration_minutes": 100,
-        "target_category": "🥊UFC EVENTO",
-        "target_channel_name": "ESPN Deportes",
-        "channel_name": "ESPN Deportes",
-        "channel_source": "temporary",
-        "temporary_channel_id": "temp_da61436da6134e8f8fa5fbe0c0deca17"
     }
 ]
