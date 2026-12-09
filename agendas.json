@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-08",
-        "category": "UEFA Champions League",
-        "title": "Aston Villa vs PSG",
-        "subtitle": "⚽ Football",
-        "home_team": "Aston Villa",
-        "away_team": "PSG",
-        "time": "17:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    }
-]
+[]
