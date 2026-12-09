@@ -612,6 +612,12 @@
                 "url": "JvQ13f7I5qkM0qr7u4eLNpGKal8sonHxysEQVDSOuxoz28ec3nOWeIIjT1limshp",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/6/61/Liga1max.png",
                 "type": "HLS"
+            },
+            {
+                "name": "L1",
+                "url": "JvQ13f7I5qkM0qr7u4eLNpGKal8sonHxysEQVDSOuxo8HkhUCcQiO1SH87wM0e6M",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/2/23/Liga_1.png",
+                "type": "HLS"
             }
         ]
     },
