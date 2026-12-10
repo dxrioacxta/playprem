@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-09",
         "category": "Champions League",
-        "title": "Arsenal vs Real Madrid",
-        "subtitle": "⚽ Football",
-        "home_team": "Arsenal",
-        "away_team": "Real Madrid",
-        "time": "17:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-09",
-        "category": "Champions League",
         "title": "Borussia Dortmund vs Inter de Milán",
         "subtitle": "⚽ Football",
         "home_team": "Borussia Dortmund",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "Liverpool vs Porto",
@@ -42,7 +28,7 @@
         "channel_name": "FOX SPORTS 2"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "PSV Eindhoven vs Atlético Madrid",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "LASK vs Fenerbahçe",
@@ -72,7 +58,7 @@
         "temporary_channel_id": "temp_e3327cd09e3f4f33bbad53d7c02432e8"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "Stuttgart vs Lille",
@@ -88,7 +74,7 @@
         "temporary_channel_id": "temp_65dfb4d29a9c41a68f9dca4671bc3a80"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "Lens vs Bodø/Glimt",
@@ -104,7 +90,7 @@
         "temporary_channel_id": "temp_900db27480954ac0ae62c19a07a8f811"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-09",
         "category": "LaLiga Hypermotion",
         "title": "Granada vs Tenerife",
