@@ -4516,14 +4516,6 @@
         "name": "EVENTOS MAX",
         "samples": [
             {
-                "name": "ESPN Deportes",
-                "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNeZ4KKcwbJJ3REQAtjlUcL8",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "WEBVIEW",
-                "dx_temporary": true,
-                "dx_temporary_id": "temp_c636006ad9a84271902d3ef7523c8926"
-            },
-            {
                 "name": "Disney 11",
                 "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNf6FkCLZ6bw0oeiQwBRH7r2YoXY1cAW++maX4B/uoou1A==",
                 "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
