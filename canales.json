@@ -4516,14 +4516,6 @@
         "name": "EVENTOS MAX",
         "samples": [
             {
-                "name": "Disney 8",
-                "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNfLslSax3A/GpWhTx3o6TVu",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "WEBVIEW",
-                "dx_temporary": true,
-                "dx_temporary_id": "temp_e3327cd09e3f4f33bbad53d7c02432e8"
-            },
-            {
                 "name": "Disney 9",
                 "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNd8m9cnw5DYAZKK8n2XAbik",
                 "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
