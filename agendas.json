@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-09",
         "category": "Champions League",
-        "title": "PSV Eindhoven vs Atlético Madrid",
-        "subtitle": "⚽ Football",
-        "home_team": "PSV Eindhoven",
-        "away_team": "Atlético Madrid",
-        "time": "17:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-09",
-        "category": "Champions League",
         "title": "LASK vs Fenerbahçe",
         "subtitle": "⚽ Football",
         "home_team": "LASK",
@@ -30,7 +16,7 @@
         "temporary_channel_id": "temp_e3327cd09e3f4f33bbad53d7c02432e8"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "Stuttgart vs Lille",
@@ -46,7 +32,7 @@
         "temporary_channel_id": "temp_65dfb4d29a9c41a68f9dca4671bc3a80"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-09",
         "category": "Champions League",
         "title": "Lens vs Bodø/Glimt",
@@ -62,7 +48,7 @@
         "temporary_channel_id": "temp_900db27480954ac0ae62c19a07a8f811"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-09",
         "category": "LaLiga Hypermotion",
         "title": "Granada vs Tenerife",
