@@ -4514,15 +4514,6 @@
     },
     {
         "name": "EVENTOS MAX",
-        "samples": [
-            {
-                "name": "Disney 10",
-                "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNfXKfvoDosiaUcemQWLWvHHYoXY1cAW++maX4B/uoou1A==",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "WEBVIEW",
-                "dx_temporary": true,
-                "dx_temporary_id": "temp_900db27480954ac0ae62c19a07a8f811"
-            }
-        ]
+        "samples": []
     }
 ]
