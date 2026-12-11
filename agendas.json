@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-10",
         "category": "Europa League",
-        "title": "Anderlecht vs Hoffenheim",
-        "subtitle": "⚽ Football",
-        "home_team": "Anderlecht",
-        "away_team": "Hoffenheim",
-        "time": "17:45",
-        "duration_minutes": 100,
-        "target_category": "🛜EVENTOS PY FLOW",
-        "target_channel_name": "EVENTO 2",
-        "channel_name": "EVENTO 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-10",
-        "category": "Europa League",
         "title": "AZ Alkmaar vs Sturm Graz",
         "subtitle": "⚽ Football",
         "home_team": "AZ Alkmaar",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 4"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Olympique Marsella vs Celta de Vigo",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "AC Milan vs Sunderland",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Olympique Lyon vs Union Saint-Gilloise",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Real Sociedad vs Torreense",
@@ -84,7 +70,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Benfica vs OFI Creta",
@@ -98,7 +84,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Bayer Leverkusen vs Beşiktaş",
