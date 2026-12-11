@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-11",
-        "category": "Boxeo",
-        "title": "Erik Miloc vs Samuel Avendaño",
-        "subtitle": "🥊 Boxing",
-        "home_team": "Erik Miloc",
-        "away_team": "Samuel Avendaño",
-        "time": "22:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    }
-]
+[]
