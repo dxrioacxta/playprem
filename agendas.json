@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-10",
         "category": "Europa League",
-        "title": "AC Milan vs Sunderland",
-        "subtitle": "⚽ Football",
-        "home_team": "AC Milan",
-        "away_team": "Sunderland",
-        "time": "20:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-10",
-        "category": "Europa League",
         "title": "Olympique Lyon vs Union Saint-Gilloise",
         "subtitle": "⚽ Football",
         "home_team": "Olympique Lyon",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Real Sociedad vs Torreense",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Benfica vs OFI Creta",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Bayer Leverkusen vs Beşiktaş",
