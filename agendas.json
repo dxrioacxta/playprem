@@ -12,19 +12,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "ESPN 2",
         "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-11",
-        "category": "Championship",
-        "title": "Bolton Wanderers vs Wrexham",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Bolton Wanderers",
-        "away_team": "Wrexham",
-        "time": "17:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 7",
-        "channel_name": "ESPN 7"
     }
 ]
