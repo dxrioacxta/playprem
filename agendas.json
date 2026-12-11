@@ -1,1 +1,16 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-11",
+        "category": "Bundesliga",
+        "title": "Magdeburgo vs Núremberg",
+        "subtitle": "⚽ Football",
+        "home_team": "Magdeburgo",
+        "away_team": "Núremberg",
+        "time": "14:30",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX SPORTS 3",
+        "channel_name": "FOX SPORTS 3"
+    }
+]
