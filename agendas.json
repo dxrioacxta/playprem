@@ -26,5 +26,19 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "ESPN 5",
         "channel_name": "ESPN 5"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-11",
+        "category": "LaLiga Hypermotion",
+        "title": "Almería vs Albacete",
+        "subtitle": "🇪🇸 ESPAÑA",
+        "home_team": "Almería",
+        "away_team": "Albacete",
+        "time": "16:30",
+        "duration_minutes": 100,
+        "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
+        "target_channel_name": "LaLiga Hypermotion",
+        "channel_name": "LaLiga Hypermotion"
     }
 ]
