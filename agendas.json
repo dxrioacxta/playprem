@@ -54,5 +54,19 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "Universo",
         "channel_name": "Universo"
+    },
+    {
+        "id": "evento_005",
+        "date": "2026-12-11",
+        "category": "LaLiga",
+        "title": "Elche vs Sevilla",
+        "subtitle": "🇪🇸 ESPAÑA",
+        "home_team": "Elche",
+        "away_team": "Sevilla",
+        "time": "17:00",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 2",
+        "channel_name": "ESPN 2"
     }
 ]
