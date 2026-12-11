@@ -40,5 +40,19 @@
         "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
         "target_channel_name": "LaLiga Hypermotion",
         "channel_name": "LaLiga Hypermotion"
+    },
+    {
+        "id": "evento_004",
+        "date": "2026-12-11",
+        "category": "Serie A",
+        "title": "Udinese vs Frosinone",
+        "subtitle": "🇮🇹 ITALIA",
+        "home_team": "Udinese",
+        "away_team": "Frosinone",
+        "time": "16:45",
+        "duration_minutes": 100,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "Universo",
+        "channel_name": "Universo"
     }
 ]
