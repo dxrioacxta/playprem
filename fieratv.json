@@ -27,6 +27,18 @@
         }
       },
       {
+        "name": "VS SPORTS",
+        "url": "SJaDv3i2fR9rX4GKeeULbwq4iQOgTdfg29zu+NKRLKYDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4edrX8099DG85Q7ONnhdz435yCvFZ7rBVu+tX09uoctHXeDPzjc5E/XwXMRlNEunu5JevvVkgj+rVyNqvPRhOnqiJAfVCW4iD/iiMu+jloWyO6DhxHpITdnaxTvN6ig5kBiBHpDyWgnorG4RxHK5jvQQzRr0BXWn0kXSYUKr3MpBw/e+MenT1fmzOS8SyYdWhqZJXDjFFeldD6wASE3jjQAPnkSIQ2BdUT9J++GNStYlj/uGaBhTmVeo6tUTA+mxnlIIkPFITbU/C9kmbAfUjuMb1xFq0wPtLh5no/74d3iKkCcrD2htpqLJWfJQJoBut0HyYh1IH1+mhMYXrjpT1wnDicHvAmh4C6+do37NqLWgmBBTBokAdaGKQ18T5Xf30G5/tKRGBCE3GYgkV9o2O7TTz2RCNBb0O/0+dzcmh5qVHtRNcpUEEC01BIG4CpKl5oiTnDxv8ZQcZJpVUAimb6FXhppx4P6yYIaDivBxr3fRj06HAj+PE9GuO4JoTkB2BE0StPH9Xq0CAJwTR83Un6Kg5CqU1GoAHioIZYFUiqfGYAmPyPMvj3EBNmS7AIPGGw3FVy5D4IRYm/WE4oHRCLJdCioULXvxH5ctcKU+8UI8Gdr+swECTZFjjfmHXCyCGZUX2WgW0nYNeqR9+zJJ5oXUgHp5ZuXyBnfZYjyP9JwEaFEnBUIe74JmrybJ10i9Sv1goso92prp7W59tglqc+/8hU1A11JKD/eUAaY65/SzGcrhi0eJC4Tygp30f7vee74YH03rsgITdtyxlsFwKEVK8ievfSFKdmvaBf2Bbrsr+8NjQW0pEbK7SrHG8JIh+uMrsvpIAhDWEGtId23YVTAKFwkl1Hu8h+fs+gSGa/jpr1fMdC+uhkX3ZsGfdsXbW9M=",
+        "icono": "https://i.postimg.cc/8kyp9mm2/vs-sports.png",
+        "type": "CLEARKEY",
+        "drm_license_uri": "OgTskBsQHPTrt1ZRu6AUqHe78OuwVVhzTrylE8Cf3fCkbMWlutAcQ6/+JiX+DUQOO7AYSovjg+4CczQuy8rBhexRfn/jueH4XmZRfjrRI2bWAdoTFTeJOC3SNSD5oDwwPFv6MThzscg6bg2w4T19Yt7IE1b1AcD86+nwx5FqX9ueM5dcA/4Tmm+n2sLLKT6V",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
+        }
+      },
+      {
         "name": "EVENTOS 1",
         "url": "/j9mdr839tOe6OSl2q7OHVY1O2ABYm0mBPG2sYkGqhZMS7mqTN6lLg8B8swU1FuP5fIUOEObpCk/Y1JaU8GFj/xy1PkDKO5TI3oC2R1V72QsyeV97JKvIGIVOtka3IDm4DGR+jn0rKvmfSGMJQzWYQ==",
         "icono": "https://i.ibb.co/j9mk4qYj/LOGO-APP.png",
@@ -614,18 +626,6 @@
         "icono": "https://imagizer.imageshack.com/img923/3126/kpsWhM.png",
         "type": "HLS",
         "drm_license_uri": ""
-      },
-      {
-        "name": "VS SPORTS",
-        "url": "SJaDv3i2fR9rX4GKeeULbwq4iQOgTdfg29zu+NKRLKYDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4edrX8099DG85Q7ONnhdz435yCvFZ7rBVu+tX09uoctHXeDPzjc5E/XwXMRlNEunu5JevvVkgj+rVyNqvPRhOnqiJAfVCW4iD/iiMu+jloWyO6DhxHpITdnaxTvN6ig5kBiBHpDyWgnorG4RxHK5jvQQzRr0BXWn0kXSYUKr3MpBw/e+MenT1fmzOS8SyYdWhqZJXDjFFeldD6wASE3jjQAPnkSIQ2BdUT9J++GNStYlj/uGaBhTmVeo6tUTA+mxnlIIkPFITbU/C9kmbAfUjuMb1xFq0wPtLh5no/74d3iKkCcrD2htpqLJWfJQJoBut0HyYh1IH1+mhMYXrjpT1wnDicHvAmh4C6+do37NqLWgmBBTBokAdaGKQ18T5Xf30G5/tKRGBCE3GYgkV9o2O7TTz2RCNBb0O/0+dzcmh5qVHtRNcpUEEC01BIG4CpKl5oiTnDxv8ZQcZJpVUAimb6FXhppx4P6yYIaDivBxr3fRj06HAj+PE9GuO4JoTkB2BE0StPH9Xq0CAJwTR83Un6Kg5CqU1GoAHioIZYFUiqfGYAmPyPMvj3EBNmS7AIPGGw3FVy5D4IRYm/WE4oHRCLJdCioULXvxH5ctcKU+8UI8Gdr+swECTZFjjfmHXCyCGZUX2WgW0nYNeqR9+zJJ5oXUgHp5ZuXyBnfZYjyP9JwEaFEnBUIe74JmrybJ10i9Sv1goso92prp7W59tglqc+/8hU1A11JKD/eUAaY65/SzGcrhi0eJC4Tygp30f7vee74YH03rsgITdtyxlsFwKEVK8ievfSFKdmvaBf2Bbrsr+8NjQW0pEbK7SrHG8JIh+uMrsvpIAhDWEGtId23YVTAKFwkl1Hu8h+fs+gSGa/jpr1fMdC+uhkX3ZsGfdsXbW9M=",
-        "icono": "https://i.postimg.cc/8kyp9mm2/vs-sports.png",
-        "type": "CLEARKEY",
-        "drm_license_uri": "OgTskBsQHPTrt1ZRu6AUqHe78OuwVVhzTrylE8Cf3fCkbMWlutAcQ6/+JiX+DUQOO7AYSovjg+4CczQuy8rBhexRfn/jueH4XmZRfjrRI2bWAdoTFTeJOC3SNSD5oDwwPFv6MThzscg6bg2w4T19Yt7IE1b1AcD86+nwx5FqX9ueM5dcA/4Tmm+n2sLLKT6V",
-        "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
-        }
       }
     ]
   },
