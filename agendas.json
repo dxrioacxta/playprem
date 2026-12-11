@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-10",
         "category": "Mundial Sub-17",
-        "title": "España vs Senegal",
-        "subtitle": "⚽ Football",
-        "home_team": "España",
-        "away_team": "Senegal",
-        "time": "10:30",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS 1",
-        "channel_name": "DSPORTS 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-10",
-        "category": "Mundial Sub-17",
         "title": "Francia vs Italia | Semifinal",
         "subtitle": "⚽ Football",
         "home_team": "Francia",
@@ -28,7 +14,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-10",
         "category": "Euroliga",
         "title": "Fenerbahçe vs Anadolu Efes",
@@ -42,7 +28,7 @@
         "channel_name": "DSPORTS PLUS"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Beer Sheva vs Juvetus",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Jagiellonia vs Crystal Palace",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Anderlecht vs Hoffenheim",
@@ -84,7 +70,7 @@
         "channel_name": "EVENTO 2"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "AZ Alkmaar vs Sturm Graz",
@@ -98,7 +84,7 @@
         "channel_name": "ESPN 4"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Olympique Marsella vs Celta de Vigo",
@@ -112,7 +98,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "AC Milan vs Sunderland",
@@ -126,7 +112,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_010",
+        "id": "evento_009",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Olympique Lyon vs Union Saint-Gilloise",
@@ -140,7 +126,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_011",
+        "id": "evento_010",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Real Sociedad vs Torreense",
@@ -154,7 +140,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_012",
+        "id": "evento_011",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Benfica vs OFI Creta",
@@ -168,7 +154,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_013",
+        "id": "evento_012",
         "date": "2026-12-10",
         "category": "Europa League",
         "title": "Bayer Leverkusen vs Beşiktaş",
