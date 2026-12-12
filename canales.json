@@ -71,7 +71,7 @@
                 "name": "OPC 1 - ESPAÑOL",
                 "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png",
-                "type": "WEBVIEW",
+                "type": "HLS",
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
