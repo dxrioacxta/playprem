@@ -65,6 +65,23 @@
         ]
     },
     {
+        "name": "🥊UFC EVENTO",
+        "samples": [
+            {
+                "name": "OPC 1 - ESPAÑOL",
+                "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYos7JBGZJ0a6JCgwRd4A+4RHoQ4sk4AI+IvPe1N/YhRkA==",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png",
+                "type": "HLS",
+                "drm_license_uri": "",
+                "headers": {
+                    "Origin": "",
+                    "Referer": "",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
+            }
+        ]
+    },
+    {
         "name": "🛜EVENTOS PY FLOW",
         "samples": [
             {
@@ -4358,23 +4375,6 @@
                 "icono": "https://i.postimg.cc/xjk3pVXt/download-85.jpg",
                 "type": "HLS",
                 "drm_license_uri": ""
-            }
-        ]
-    },
-    {
-        "name": "🥊UFC EVENTO",
-        "samples": [
-            {
-                "name": "OPC 1 - ESPAÑOL",
-                "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYos7JBGZJ0a6JCgwRd4A+4RHoQ4sk4AI+IvPe1N/YhRkA==",
-                "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png",
-                "type": "HLS",
-                "drm_license_uri": "",
-                "headers": {
-                    "Origin": "",
-                    "Referer": "",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
             }
         ]
     },
