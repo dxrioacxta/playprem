@@ -6,6 +6,17 @@
     "mandatory": true,
     "changes": "Corregimos errores y fallas para una reproducción más estable, mejoramos la velocidad de carga y agregamos nuevas funciones para una mejor experiencia. ¡Gracias por elegir Play TV Max!, Downloader: 2400939",
     "diasAvisoVencimiento": 5,
-    "avisos": [],
+    "avisos": [
+        {
+            "id": "ultima-version-code-13",
+            "activo": true,
+            "tipo": "novedad",
+            "titulo": "Última versión (Code=13)",
+            "mensaje": "Errores corregidos, nuevas opciones agregado, pueden borrar cache entrando en configuración\n¡Gracias por elegir Play TV Max!",
+            "desde": "12/12/2026 13:26",
+            "hasta": "14/12/2026 23:59",
+            "cerrable": true
+        }
+    ],
     "destacados": []
 }
