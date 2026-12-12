@@ -8,12 +8,13 @@
     "diasAvisoVencimiento": 5,
     "avisos": [
         {
-            "id": "reparado",
-            "activo": true,
+            "id": "rosario-central-vs-river-plate",
+            "activo": false,
             "tipo": "info",
-            "titulo": "Reparado!!",
-            "mensaje": "Canales Reparado\nTodo ON\nActualizar Canales y empezá a disfrutar el mejor entretenimiento o eventos deportivos\nPlay TV Max",
-            "desde": "12/12/2026 14:50",
+            "titulo": "Rosario Central vs River Plate",
+            "mensaje": "Por Fox Deportes (Respaldo)\nCarpeta DEPORTES FULL ARG",
+            "desde": "12/12/2026 19:17",
+            "hasta": "13/12/2026 23:59",
             "cerrable": true
         }
     ],
