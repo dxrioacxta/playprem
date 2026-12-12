@@ -177,9 +177,9 @@
         "away_team": "Mamelodi Sundowns",
         "time": "14:00",
         "duration_minutes": 100,
-        "target_category": "🇧🇷BRASIL DEPORTE",
-        "target_channel_name": "SPORTV 1",
-        "channel_name": "SPORTV 1"
+        "target_category": "🏆DEPORTES FULL",
+        "target_channel_name": "TUDN",
+        "channel_name": "TUDN"
     },
     {
         "id": "evento_014",
