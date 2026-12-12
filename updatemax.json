@@ -8,13 +8,12 @@
     "diasAvisoVencimiento": 5,
     "avisos": [
         {
-            "id": "ultima-version-code-13",
+            "id": "reparado",
             "activo": true,
-            "tipo": "novedad",
-            "titulo": "Última versión (Code=13)",
-            "mensaje": "Errores corregidos, nuevas opciones agregado, pueden borrar cache entrando en configuración\n¡Gracias por elegir Play TV Max!",
-            "desde": "12/12/2026 13:26",
-            "hasta": "14/12/2026 23:59",
+            "tipo": "info",
+            "titulo": "Reparado!!",
+            "mensaje": "Canales Reparado\nTodo ON",
+            "desde": "12/12/2026 14:50",
             "cerrable": true
         }
     ],
