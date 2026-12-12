@@ -9,7 +9,7 @@
     "avisos": [
         {
             "id": "rosario-central-vs-river-plate",
-            "activo": false,
+            "activo": true,
             "tipo": "info",
             "titulo": "Rosario Central vs River Plate",
             "mensaje": "Por Fox Deportes (Respaldo)\nCarpeta DEPORTES FULL ARG",
