@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-11",
-        "category": "LaLiga Hypermotion",
-        "title": "Almería vs Albacete",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Almería",
-        "away_team": "Albacete",
-        "time": "16:30",
-        "duration_minutes": 100,
-        "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
-        "target_channel_name": "LaLiga Hypermotion",
-        "channel_name": "LaLiga Hypermotion"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-11",
         "category": "Serie A",
         "title": "Udinese vs Frosinone",
         "subtitle": "🇮🇹 ITALIA",
@@ -28,7 +14,7 @@
         "channel_name": "Universo"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-11",
         "category": "Boxeo",
         "title": "Erik Miloc vs Samuel Avendaño",
