@@ -72,20 +72,6 @@
     {
         "id": "evento_006",
         "date": "2026-12-11",
-        "category": "Championship",
-        "title": "Bolton Wanderers vs Wrexham",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Bolton Wanderers",
-        "away_team": "Wrexham",
-        "time": "17:00",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 7",
-        "channel_name": "ESPN 7"
-    },
-    {
-        "id": "evento_007",
-        "date": "2026-12-11",
         "category": "Boxeo",
         "title": "Erik Miloc vs Samuel Avendaño",
         "subtitle": "🥊 Boxing",
