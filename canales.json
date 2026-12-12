@@ -4400,7 +4400,10 @@
                 "name": "ESPN PREMIUM (RESPALDO)",
                 "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V/oczjR2lfL+dvg/t4z0Q2W",
                 "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmrojjvvtDE6CEn5tfBhPpFO6OEeWT8MeT4mvuhqB71Wq9wsJ_uhllR2c&s=10",
-                "type": "HLS"
+                "type": "HLS",
+                "headers": {
+                    "User-Agent": "Magma Player/10"
+                }
             }
         ]
     }
