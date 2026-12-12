@@ -69,13 +69,10 @@
         "samples": [
             {
                 "name": "OPC 1 - ESPAÑOL",
-                "url": "OgTskBsQHPTrt1ZRu6AUqK34wgLJogM9962QZuJesYos7JBGZJ0a6JCgwRd4A+4RHoQ4sk4AI+IvPe1N/YhRkA==",
+                "url": "shJgCY1YZ6kFxU3yQmT+MU1EwzST4EEC3gjl1lFXh9zEmDSbT4VJQ8goKDYeJN+w6dPHKc5gRoHXiXxl46+ZLw==",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png",
-                "type": "HLS",
-                "drm_license_uri": "",
+                "type": "WEBVIEW",
                 "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
             }
