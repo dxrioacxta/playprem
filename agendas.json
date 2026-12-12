@@ -3,20 +3,6 @@
         "id": "evento_001",
         "date": "2026-12-11",
         "category": "Bundesliga",
-        "title": "Magdeburgo vs Núremberg",
-        "subtitle": "⚽ Football",
-        "home_team": "Magdeburgo",
-        "away_team": "Núremberg",
-        "time": "14:30",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS 3",
-        "channel_name": "FOX SPORTS 3"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-11",
-        "category": "Bundesliga",
         "title": "Hamburgo vs Schalke 04",
         "subtitle": "⚽ Football",
         "home_team": "Hamburgo",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-11",
         "category": "LaLiga Hypermotion",
         "title": "Almería vs Albacete",
@@ -42,7 +28,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-11",
         "category": "Serie A",
         "title": "Udinese vs Frosinone",
@@ -56,7 +42,7 @@
         "channel_name": "Universo"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-11",
         "category": "Boxeo",
         "title": "Erik Miloc vs Samuel Avendaño",
