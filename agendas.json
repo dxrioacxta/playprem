@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-11",
-        "category": "Serie A",
-        "title": "Udinese vs Frosinone",
-        "subtitle": "🇮🇹 ITALIA",
-        "home_team": "Udinese",
-        "away_team": "Frosinone",
-        "time": "16:45",
-        "duration_minutes": 100,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Universo",
-        "channel_name": "Universo"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-11",
         "category": "Boxeo",
         "title": "Erik Miloc vs Samuel Avendaño",
         "subtitle": "🥊 Boxing",
