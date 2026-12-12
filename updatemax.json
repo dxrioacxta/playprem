@@ -1,6 +1,8 @@
 {
-  "versionName": "8.6",
-  "apkUrl": "https://play-fulltv.com.ar/release/Play-TV-Max-8.6.apk",
-  "mandatory": true,
-  "changes": "Nueva Funciones disponible, actualizar para que no tengas problema, está versión pronto dejara de funcionar, SI NO PODÉS ACTUALIZAR USAR ESTE CÓDIGO DOWNLOADER: 1467307"
+  "versionName": "9.0",
+  "versionCode": 13,
+  "minVersionCode": 13,
+  "apkUrl": "https://play-fulltv.com.ar/release/PlayTVMax-9.5.apk",
+  "mandatory": false,
+  "changes": "Corregimos errores y fallas para una reproducción más estable, mejoramos la velocidad de carga y agregamos nuevas funciones para una mejor experiencia. ¡Gracias por elegir Play TV Max!, Downloader: 2400939"
 }
