@@ -93,9 +93,9 @@
         "away_team": "Leeds United",
         "time": "12:00",
         "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS FLOW 1",
-        "channel_name": "DSPORTS FLOW 1"
+        "target_category": "EVENTOS MAX",
+        "target_channel_name": "TELEMUNDO",
+        "channel_name": "TELEMUNDO"
     },
     {
         "id": "evento_008",
