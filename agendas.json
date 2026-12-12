@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-11",
-        "category": "Bundesliga",
-        "title": "Hamburgo vs Schalke 04",
-        "subtitle": "⚽ Football",
-        "home_team": "Hamburgo",
-        "away_team": "Schalke 04",
-        "time": "16:30",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 5",
-        "channel_name": "ESPN 5"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-11",
         "category": "LaLiga Hypermotion",
         "title": "Almería vs Albacete",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -28,7 +14,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-11",
         "category": "Serie A",
         "title": "Udinese vs Frosinone",
@@ -42,7 +28,7 @@
         "channel_name": "Universo"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-11",
         "category": "Boxeo",
         "title": "Erik Miloc vs Samuel Avendaño",
