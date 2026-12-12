@@ -17,5 +17,19 @@
             "cerrable": true
         }
     ],
-    "destacados": []
+    "destacados": [
+        {
+            "activo": true,
+            "etiqueta": "🏆 UFC 335 · HOY",
+            "titulo": "Oliveira vs Lopes",
+            "texto": "Combate por el título BMF · Peso ligero",
+            "imagen": "https://i.ibb.co/5gZhCyJc/image.jpg",
+            "detalle": "Sábado 12 de diciembre · en vivo",
+            "desde": "12/12/2026 18:00",
+            "abrir": "tv",
+            "boton": "VER AGENDA",
+            "canal": "OPC 1 - ESPAÑOL",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png"
+        }
+    ]
 }
