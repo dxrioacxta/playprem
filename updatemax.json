@@ -9,7 +9,7 @@
     "avisos": [
         {
             "id": "canales-reparado",
-            "activo": true,
+            "activo": false,
             "tipo": "alerta",
             "titulo": "Canales Reparado",
             "mensaje": "Todo de vuelta, lamentamos por el corte\n¡Gracias por elegir Play TV Max!",
