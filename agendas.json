@@ -16,20 +16,6 @@
     {
         "id": "evento_002",
         "date": "2026-12-12",
-        "category": "Premier League",
-        "title": "Ipswich Town vs Newcastle United",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Ipswich Town",
-        "away_team": "Newcastle United",
-        "time": "12:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_003",
-        "date": "2026-12-12",
         "category": "LaLiga Hypermotion",
         "title": "Cádiz vs Sabadell",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -42,7 +28,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-12",
         "category": "LaLiga",
         "title": "Villarreal vs Rayo Vallecano",
@@ -56,7 +42,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-12",
         "category": "Ligue 1",
         "title": "PSG vs Paris FC",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-12",
         "category": "Serie A Femenina",
         "title": "Juventus vs Como",
@@ -84,7 +70,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-12",
         "category": "Copa Intercontinental",
         "title": "Palmeiras vs Mamelodi Sundowns",
@@ -98,7 +84,7 @@
         "channel_name": "TUDN"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-12",
         "category": "Liga Arabia Saudita",
         "title": "Al Nassr vs Al Shabab",
@@ -112,7 +98,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-12",
         "category": "LaLiga Hypermotion",
         "title": "Real Oviedo vs Real Sociedad B",
@@ -126,7 +112,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_010",
+        "id": "evento_009",
         "date": "2026-12-12",
         "category": "LaLiga",
         "title": "Málaga vs Barcelona",
@@ -140,7 +126,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_011",
+        "id": "evento_010",
         "date": "2026-12-12",
         "category": "Premier League",
         "title": "Manchester City vs Chelsea",
@@ -154,7 +140,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_012",
+        "id": "evento_011",
         "date": "2026-12-12",
         "category": "LaLiga Hypermotion",
         "title": "Las Palmas vs Celta Fortuna",
@@ -168,7 +154,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_013",
+        "id": "evento_012",
         "date": "2026-12-12",
         "category": "LaLiga",
         "title": "Real Betis vs Racing de Santander",
@@ -182,7 +168,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_014",
+        "id": "evento_013",
         "date": "2026-12-12",
         "category": "Liga Portugal",
         "title": "Gil Vicente vs Sporting Lisboa",
@@ -196,7 +182,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_015",
+        "id": "evento_014",
         "date": "2026-12-12",
         "category": "Liga Argentina",
         "title": "Rosario Central vs River Plate",
@@ -210,7 +196,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_016",
+        "id": "evento_015",
         "date": "2026-12-12",
         "category": "Liga Argentina",
         "title": "Rosario Central vs River Plate",
@@ -224,7 +210,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_017",
+        "id": "evento_016",
         "date": "2026-12-12",
         "category": "NBA",
         "title": "New York Knicks vs Miami Heat",
