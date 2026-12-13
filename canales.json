@@ -84,7 +84,6 @@
                     "sec-ch-ua-platform": "\"Windows\"",
                     "Sec-Fetch-Dest": "empty",
                     "Sec-Fetch-Mode": "cors",
-                    "Sec-Fetch-Site": "cross-site",
                     "Cache-Control": "no-cache, no-store, must-revalidate",
                     "Connection": "Keep-Alive"
                 }
