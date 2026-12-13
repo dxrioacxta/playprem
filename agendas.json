@@ -310,5 +310,19 @@
         "target_category": "🏆DEPORTES FULL",
         "target_channel_name": "L1 MAX",
         "channel_name": "L1 MAX"
+    },
+    {
+        "id": "evento_023",
+        "date": "2026-12-13",
+        "category": "Premier League",
+        "title": "Brighton vs Everton",
+        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
+        "home_team": "Brighton",
+        "away_team": "Everton",
+        "time": "11:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX TUBI",
+        "channel_name": "FOX TUBI"
     }
 ]
