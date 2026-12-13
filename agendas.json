@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-12",
-        "category": "LaLiga",
-        "title": "Málaga vs Barcelona",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Málaga",
-        "away_team": "Barcelona",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-12",
         "category": "Premier League",
         "title": "Manchester City vs Chelsea",
         "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-12",
         "category": "Liga Portugal",
         "title": "Gil Vicente vs Sporting Lisboa",
