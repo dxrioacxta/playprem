@@ -69,14 +69,24 @@
         "samples": [
             {
                 "name": "EVENTO 1",
-                "url": "SJaDv3i2fR9rX4GKeeULb7I18bMxVnXF7981AkNROXEDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4eex/Bq+Z1eDqKBb2TKGXJiXvcv4k/ty25rVuKhhr5cFY8clKBOEyhvTadONgtmKY2yQ6dTXb4f2wHKSvJ0LVnUtAZkC6+gXvj77+pNG7wHqNr5aSTXm6JiIClkYvwjXkKAa61JjMhxfNUQKkeRmSddKcXHg2JJIHNMCmdUcTuS4FluByKIKmuClDWC2zgcUkJK90uvoacQzYoyaDKCBnHawp+rwn5gAx/oWfxp6DExtGqveK8mSeowVaPMHbNgzG4+yReJu2QByn7Rwary1IWIgzU3wvOMb2xUJHVyHr8CoM0Q1eXjZFfStV0tN+ExhaYwo5fYs7iKpZjAydDCsksTs/lEgcRNcYhjHYOiewXb6mFN5mSdsuIp9uHkkDXTav5YGo0uYS5qYUIGGOLd9cX+JNKLxbK427oUUheQiDKuEHxir5sCv3H8XootMNZRRufcjkXwxmx+Gr5VqtwdQnd5Qiqz78EPgiUKdUu84JXYiny5LA3aW3cM5Sszbi3GC3RhugQKpzKcBR0Ff1mmESITQjIOEUM5swKRYnFqPImHGtKBJC05DulreOf383l3g58VZySti+gkMQM/f3folEhkKL6fKa34w9xtPAOxhMqSi0DaXF2mSJcNEw1I00pzUA73QVEfik+MErMLSrsOHItkDHlyrxnH+Q5Z89yGaXTo41m8jxot6KSdD+DoUZx/iKnZHHnQ1LxeBMqLRSH5ZFZWPztaW6H5pDmKBaGKTzfqdtdYWm0wGZ1XKFhB3FjteLT29faas8lyDu7tTRiuhvhX0fPPRZsajfiXpcL/1opYlFhVci+0pO+sUyIUUoE1qB9Nka2/Y0c/Tdx7k6sePBMocfEbm0ONUEbdXHRVzlKGjsoiZoIxh6ojR6gVyrcmBy3Y=",
+                "url": "SJaDv3i2fR9rX4GKeeULbwdH8EXsEA5aM8fCDP4wEYcDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ecjbc2cSLICMEKAZL+xKPUvEyWehhQGd/m/1g7zBreno+DPzjc5E/XwXMRlNEunu5KXqgYXazIeZnq8vUiDXhke8XE16UVxsPOqCkl2DYHugaQ7y/xA171xgQeQjJ34KubRGan++Li34rgQUI69OFyAQ3C6aKtv1ozfEXYp4I5I066dPLMqwMrujFZMRKQNkn0IPk4Rualhjn31FjBKbgp5XmrK/kRLFygQiLRkTLwi+3hgxyGQU3lfjqn5n4DQqullYjYxeLZWgrbjSL2NsWzZgljRwOSdjt5OkRBUBarGrxds1gw/SKLn73b3mH3tDs669gCqMZqK8YpjKx22gjuL2bao3yu0xViWnrYeBS2q69arHvphMJgw6kBA4jl8GOcRnRYUlZmth/PIPwpsB8OC/SPK1molJt9Goms2NJogTpTdGTqG7Ck+MX/XxjCInNGgCikcx8niO6xGGWi3JlLWMf/3t7nMECNRDbFA0FZ3qIHGBcZpnPi55LrPQ8AcSB33ohZNH9mm648kWXFTNz0s2CeHZ3ytkZXax/E9BIU62V7LtoG8lC67FD8KVOpq82n9UQQBJW3sSZrL8DW8E4kw2xqi3xgz1z8IH6qgeLPF0uZMxbFKkZDiZleKmSgqhzeTw14KzNVrAEIac5xKUTS4TpUlShepM91/XmKywnFhOUsbiMHEAVrQIGq8RGpOtS3EN0bFdFaUskORUh3UL9FOgjSlj7teMDyGMPezkyGCjlvXD0IGwmLYe2gkh5pBWk/aEM51rIl7Pn6BAyN7ApphURQUFiGM2Oko72gt8iLDiGz18d9/ce8KgTLcMMPdUbcJiFcqoum7/2odwVaUZjpPcv13Gw6RYKC1uzOvFUbv3WrSB3zjhQpLQ3SaoIK7I/VihdjVwBb76ZpfgH+6ii7U",
                 "icono": "https://portal.app.flow.com.py/assets/loader-CdbRMuF2.gif",
                 "type": "CLEARKEY",
                 "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jxw5DutCaokeCNuPPZQmD3GLcBIw7BcJE83Ibi3SxmQ1apFLr1ivxSKrT3D+P51X1/LLH7itmztHW03JSoflQrAVP7NCCpSgIXmNhaQ8v79MA==",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
+                    "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+                    "Accept-Encoding": "identity",
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+                    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not-A.Brand\";v=\"24\", \"Brave\";v=\"131\"",
+                    "sec-ch-ua-mobile": "?0",
+                    "sec-ch-ua-platform": "\"Windows\"",
+                    "Sec-Fetch-Dest": "empty",
+                    "Sec-Fetch-Mode": "cors",
+                    "Sec-Fetch-Site": "cross-site",
+                    "Cache-Control": "no-cache, no-store, must-revalidate",
+                    "Connection": "Keep-Alive"
                 }
             },
             {
