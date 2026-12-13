@@ -44,20 +44,6 @@
     {
         "id": "evento_004",
         "date": "2026-12-12",
-        "category": "LaLiga Hypermotion",
-        "title": "Las Palmas vs Celta Fortuna",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Las Palmas",
-        "away_team": "Celta Fortuna",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
-        "target_channel_name": "LaLiga Hypermotion",
-        "channel_name": "LaLiga Hypermotion"
-    },
-    {
-        "id": "evento_005",
-        "date": "2026-12-12",
         "category": "LaLiga",
         "title": "Real Betis vs Racing de Santander",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-12",
         "category": "Liga Portugal",
         "title": "Gil Vicente vs Sporting Lisboa",
@@ -84,7 +70,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-12",
         "category": "Liga Argentina",
         "title": "Rosario Central vs River Plate",
@@ -98,7 +84,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-12",
         "category": "Liga Argentina",
         "title": "Rosario Central vs River Plate",
@@ -112,7 +98,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-12",
         "category": "NBA",
         "title": "New York Knicks vs Miami Heat",
