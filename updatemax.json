@@ -9,7 +9,7 @@
     "avisos": [
         {
             "id": "canales-reparado",
-            "activo": false,
+            "activo": true,
             "tipo": "alerta",
             "titulo": "Canales Reparado",
             "mensaje": "Todo de vuelta, lamentamos por el corte\n¡Gracias por elegir Play TV Max!",
@@ -18,20 +18,5 @@
             "cerrable": true
         }
     ],
-    "destacados": [
-        {
-            "activo": true,
-            "etiqueta": "🏆 UFC 335 · HOY",
-            "titulo": "Oliveira vs Lopes",
-            "texto": "Combate por el título BMF · Peso ligero",
-            "imagen": "https://i.ibb.co/5gZhCyJc/image.jpg",
-            "detalle": "Sábado 12 de diciembre · en vivo",
-            "desde": "12/12/2026 00:00",
-            "hasta": "13/12/2026 04:00",
-            "abrir": "tv",
-            "boton": "VER CANAL",
-            "canal": "OPC 1 - ESPAÑOL",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d7/UFC_Logo.png"
-        }
-    ]
+    "destacados": []
 }
