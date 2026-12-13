@@ -100,22 +100,6 @@
     {
         "id": "evento_008",
         "date": "2026-12-13",
-        "category": "Premier League",
-        "title": "Sunderland vs Nottingham Forest",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Sunderland",
-        "away_team": "Nottingham Forest",
-        "time": "11:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Disney 7",
-        "channel_name": "Disney 7",
-        "channel_source": "temporary",
-        "temporary_channel_id": "temp_65d459d3ac8943c6b0aea23d60f94c75"
-    },
-    {
-        "id": "evento_009",
-        "date": "2026-12-13",
         "category": "LaLiga",
         "title": "Deportivo La Coruña vs Athletic Bilbao",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -128,7 +112,7 @@
         "channel_name": "ESPN 4"
     },
     {
-        "id": "evento_010",
+        "id": "evento_009",
         "date": "2026-12-13",
         "category": "LaLiga Hypermotion",
         "title": "Granada vs Girona",
@@ -142,7 +126,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_011",
+        "id": "evento_010",
         "date": "2026-12-13",
         "category": "Mundial Sub-17",
         "title": "España vs Italia",
@@ -156,7 +140,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_012",
+        "id": "evento_011",
         "date": "2026-12-13",
         "category": "Premier League",
         "title": "Coventry City vs Aston Villa",
@@ -170,7 +154,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_013",
+        "id": "evento_012",
         "date": "2026-12-13",
         "category": "Bundesliga",
         "title": "Hoffenheim vs Bayern Múnich",
@@ -184,7 +168,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_014",
+        "id": "evento_013",
         "date": "2026-12-13",
         "category": "LaLiga",
         "title": "Real Sociedad vs Getafe",
@@ -198,7 +182,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_015",
+        "id": "evento_014",
         "date": "2026-12-13",
         "category": "LaLiga Hypermotion",
         "title": "Córdoba vs Castellón",
@@ -212,7 +196,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_016",
+        "id": "evento_015",
         "date": "2026-12-13",
         "category": "Premier League",
         "title": "Crystal Palace vs Manchester United",
@@ -228,7 +212,7 @@
         "temporary_channel_id": "temp_cabb9d01b58740a0a467ad5ff14b31fb"
     },
     {
-        "id": "evento_017",
+        "id": "evento_016",
         "date": "2026-12-13",
         "category": "Serie A",
         "title": "Napoli vs AC Milan",
@@ -242,7 +226,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_018",
+        "id": "evento_017",
         "date": "2026-12-13",
         "category": "Legue 1",
         "title": "Olympique Lyon vs Olympique Marsella",
@@ -256,7 +240,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_019",
+        "id": "evento_018",
         "date": "2026-12-13",
         "category": "Laliga",
         "title": "Real Madrid vs Osasuna",
@@ -270,7 +254,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_020",
+        "id": "evento_019",
         "date": "2026-12-13",
         "category": "LaLiga Hypermotion",
         "title": "Valladolid vs Tenerife",
@@ -284,7 +268,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_021",
+        "id": "evento_020",
         "date": "2026-12-13",
         "category": "Liga Portugal",
         "title": "Porto vs Estrela Amadora",
@@ -298,7 +282,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_022",
+        "id": "evento_021",
         "date": "2026-12-13",
         "category": "Liga 1",
         "title": "Alianza Lima vs Universitario",
@@ -312,7 +296,7 @@
         "channel_name": "L1 MAX"
     },
     {
-        "id": "evento_023",
+        "id": "evento_022",
         "date": "2026-12-13",
         "category": "Premier League",
         "title": "Brighton vs Everton",
