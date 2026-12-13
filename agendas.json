@@ -96,19 +96,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "FOX DEPORTES",
         "channel_name": "FOX DEPORTES"
-    },
-    {
-        "id": "evento_008",
-        "date": "2026-12-12",
-        "category": "NBA",
-        "title": "New York Knicks vs Miami Heat",
-        "subtitle": "🏀 Basketball",
-        "home_team": "New York Knicks",
-        "away_team": "Miami Heat",
-        "time": "22:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
     }
 ]
