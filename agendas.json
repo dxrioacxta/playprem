@@ -305,8 +305,8 @@
         "away_team": "Everton",
         "time": "11:00",
         "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX TUBI",
-        "channel_name": "FOX TUBI"
+        "target_category": "EVENTOS MAX",
+        "target_channel_name": "Evento 1",
+        "channel_name": "Evento 1"
     }
 ]
