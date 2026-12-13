@@ -4399,7 +4399,7 @@
                 "name": "Disney 7",
                 "url": "PR6U9ku2wu9kMcFTfuVDUKyNky+0eRNi/wfvSvOfmNdXs/LLr/tU07YnhZ2kMiXh",
                 "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "HLS",
+                "type": "WEBVIEW",
                 "dx_temporary": true,
                 "dx_temporary_id": "temp_65d459d3ac8943c6b0aea23d60f94c75"
             },
