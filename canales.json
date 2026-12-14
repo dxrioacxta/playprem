@@ -272,9 +272,9 @@
             },
             {
                 "name": "ESPN 7",
-                "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHqqIQV+JMgYwMjF+69LOtUEh6EOLJOACPiLz3tTf2IUZA=",
+                "url": "SJaDv3i2fR9rX4GKeeULbwBXQ+NJ9MZvRTzsUIeGOYsDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4eeqVCLyaD18sjOT5hJreyNByL2GAPLbzWG6AXssM007n8clKBOEyhvTadONgtmKY2yQ6dTXb4f2wHKSvJ0LVnUtkGnv6x/syLFE/Iw/hNFUBxYVwaCPI9l5ldtBNoGKXrGSw4OWMDLfn5ci/o8DDgxrxH1lXINFG+Cbkj6FfSDulcJ3m2x28ED9212ypk+KoDE5P8asCfjpnHNiq18yIoCherj8enc9QDTdXJGmIJykH+NpiRHL622GIOEfbOrT/OECBztu4BRRcT4bXaT3Lv/exWRl+xIWmAUmeJY/T2Re+ZDE1j9Y7s1sTd7197GmmcLg/8JlS3WJyikWmlTXcCDOgt1cNGZWh2iVmC8KIfrCKRE5rLH8iqnhs3NTyrFEPguqdVd51S3n9insTFkHSMUF/M60dbWYT5pyv/B0bTjRz1+09AJQyBldut+nttPJJ3CPQXyE556mwWwfJG+2MnyxV1XQrgV2K3UqbmruetnpncWJWw5U1H3gkujS784Igf5Kgjb3Qkdds0hOV8S+ypHnvAeKxLkYT2qPwhnWoJIHsA8h+bjWy573IFLVIMdUS5RnpPwywGhmsF5t8UXBvPZpHJ/dr4DCIT2orF3QdkVo+X+cCVz6tMSgn1jekziPFQEd9chalaEx233XtSzAZ4D+0FRH4pPjBKzC0q7DhyLZA3JrpnIyUidIUC69P4E1ueFRRqDcbcjrV+l5p0Ikt/KSQAeSCax3fClmZ03JVAi8sEcPHAFYpC74ip9Nh17mSobpJ9aH5MqYQ2Q9RdQZ113E8MlcCkJ32ahb1RuvnoZISlEveIZts8x4v0XzAMidtHTZjOqShxCydDkX0WmiiRnuZzyAf4vFj/ndqFkVTIhI6FKFVYTZ/qnIMK+nNznYpcWXnr3BogZa5K/DUtefjKCJ",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/zBcxv9_i-yRUV5K_KUVvmQ?tags=CH_LOGO",
-                "type": "HLS",
+                "type": "DASH",
                 "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyhUKIdJL/CgjO7N7h/Kip8rpQ82u3bvOIvLhtzOlt3Y/lX407XRsWTm6/E7AWREyduD8sLzWZbK9GKHUIHQrprxCCsJPcVGHeV37Q8oTbIBg==",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
