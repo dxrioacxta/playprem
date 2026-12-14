@@ -5582,6 +5582,14 @@
         "name": "📺NOVELAS",
         "samples": [
             {
+                "name": "Telemundo Novelas Clasicas",
+                "url": "sCcK9Cztupin/gbM86S2eV4K784xYQEcnA3QQ2GEMM2aY8WpZwSvp2Azh1bsDGXjflgxnFFmNEH2w+7YqBvqHw==",
+                "logo": "https://i.imgur.com/9bPcYIN.png",
+                "group": "Series",
+                "icono": "https://i.imgur.com/9bPcYIN.png",
+                "type": "HLS"
+            },
+            {
                 "name": "Pluto TV Novelas Mexico",
                 "url": "sCcK9Cztupin/gbM86S2eXXyTGlCiY4tu7AsJQVWwHDJivKuh4MXmsGQftrqthraflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png",
