@@ -5582,6 +5582,14 @@
         "name": "📺NOVELAS",
         "samples": [
             {
+                "name": "Pluto TV Novelas Mexico",
+                "url": "sCcK9Cztupin/gbM86S2eXXyTGlCiY4tu7AsJQVWwHDJivKuh4MXmsGQftrqthraflgxnFFmNEH2w+7YqBvqHw==",
+                "logo": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png",
+                "group": "Series",
+                "icono": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png",
+                "type": "HLS"
+            },
+            {
                 "name": "Pluto TV Novelas",
                 "url": "sCcK9Cztupin/gbM86S2edEsBUhrVUlKCPYWPKjG6+8J9HPDTyib4wd7nKyHk1GiflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png",
