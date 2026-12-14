@@ -894,6 +894,14 @@
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
                 }
+            },
+            {
+                "name": "DAZN Darts x Pluto TV",
+                "url": "sCcK9Cztupin/gbM86S2eciZ5WM4bBJtfUs664Jp3GDvB9mL8kRlPHn4rmJSkhjLflgxnFFmNEH2w+7YqBvqHw==",
+                "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
+                "group": "Sports",
+                "icono": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
+                "type": "HLS"
             }
         ]
     },
