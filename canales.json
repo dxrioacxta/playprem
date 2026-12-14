@@ -1591,6 +1591,14 @@
                 "drm_license_uri": ""
             },
             {
+                "name": "ABC-TV",
+                "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHqL62jLqfarZ9P4mVkjBbVcH5YMZxRZjRB9sPu2Kgb6h8=",
+                "logo": "https://i.imgur.com/OqfBMGy.png",
+                "group": "News",
+                "icono": "https://i.imgur.com/OqfBMGy.png",
+                "type": "HLS"
+            },
+            {
                 "name": "SNT",
                 "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHqZ7/rHmYgagV6BTeW1sxlURdaf43SXC4S0iG6Eeh32PM=",
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/snt_7bc364b8e1b049f495af62b271aa81fe.png",
