@@ -3049,7 +3049,7 @@
                 "type": "HLS"
             },
             {
-                "name": "RTP Noticias (720p) [Not 24/7]",
+                "name": "RTP Noticias",
                 "url": "HhvCBTf6gfguaDkC3XGxMRIs9ObEfiZ2pW0GuNJGtVFaWTBVWxH4o3YRTwLEo/+FwIwuhQMg9jYVIgWZdBAO0NSwxfgu4RC7VtvY/H6MSwI=",
                 "group": "News",
                 "headers": {
