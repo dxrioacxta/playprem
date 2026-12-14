@@ -2967,7 +2967,132 @@
     },
     {
         "name": "🗞️ NOTICIAS",
-        "samples": []
+        "samples": [
+            {
+                "name": "24/7 Canal de Noticias (360p)",
+                "url": "RhXhvzlB4vMRw2RNlPETpl1CdEAmZlXiaeyDRBilUx3KIjZwteLbvbxSYDsjozBz9O/9GdfsUu9tO84r4zW3dw==",
+                "group": "News",
+                "icono": "https://i.imgur.com/4hDCB1M.png",
+                "type": "HLS"
+            },
+            {
+                "name": "AMX Noticias (720p) [Not 24/7]",
+                "url": "IrVpdJkWhpLopaS8CxHoW4gQLC6rXtww/CyFAD5e7rjYz6flpJbxZCscp/0jqsnaAfO2s5uJr7z5OqFMXa2gmp40BIELSlisVgsaHFvxuWQ=",
+                "group": "News",
+                "icono": "https://i.imgur.com/snIU1UA.jpg",
+                "type": "HLS"
+            },
+            {
+                "name": "Atacama Noticias (720p) [Not 24/7]",
+                "url": "p9NkePCqylQeGJFwyKMlrEyBYDT7YxNHVQ8sOE+trrcLrHyZtPRgRGqdH/9KAKm6sgE4HjOK6lliGaXt0wbt3g==",
+                "group": "News",
+                "icono": "https://i.imgur.com/Avx4Ecf.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Cablenoticias (1080p)",
+                "url": "ZNg6NQepXgh/7fZu0PuDfc8W7Yy++odHOwW6ec8ovfwOoLjkwBdMWONtMjqyfB4X",
+                "group": "News",
+                "icono": "https://i.imgur.com/FfhOGR9.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Canal Metropolitano de Noticias",
+                "url": "K8O/KMtnQge9rNiHFrliZG0eJDjnm6ctnm79MMtHsCRgeYrxrJA5X0Fg3QoqZhVhdHUSRZJohzpCYwmewBjtOB6EOLJOACPiLz3tTf2IUZA=",
+                "group": "News",
+                "icono": "https://i.imgur.com/G0x4xqa.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Canal Sur Noticias",
+                "url": "B1qfnGYSF4Br+GrrTDeRZqgtUIWZ8xLouiHD4GtCgvm/NUKMNqckn/j1mhd6h72jcIu4868AowoRQpDz+z4tB/88pmEpAmIMFpgcURfEkrg=",
+                "group": "News",
+                "icono": "https://i.imgur.com/A3JscwS.png",
+                "type": "HLS"
+            },
+            {
+                "name": "CNM Noticias (720p)",
+                "url": "qZmSX0fc3G5yQCxSL1wcyjjCCa7UpbHmLvGWUMmPuSNCMQ42SCygpAIR25e9aiESiea86wQIZGDNEBYcdd4ohQ==",
+                "group": "News",
+                "headers": {
+                    "Referer": "https://www.centraldenoticiasmadariaga.com"
+                },
+                "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipOfjOsgYjfzWaarTq3FyCax0aSsjE5ThltqqmLcb3Li79VQB_5BMcuUFuW9hebT1B2ikiMuaoZ_Q-bGYY-bTxmRd_ArkfNbSz5PvfKtD4qBVJz5Ty5YrRCotTiEKP4KMR9R8KJJFc1mcwtQ3KToS6CdBz5bqz44rEqkMR6it-pfAM3ghJvT1Y_lISvom-/s1600/Sin%20t%C3%ADtulo-1.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Latina Noticias 24/7 (1080p)",
+                "url": "R+wjsjCrzn2rXRhK0jvT4e9d4rWgPixXKpL59hmlyLOXrGrlXJRC87W3lhqJwivadu/TRR/FARxlnLwMgssCx+yJ1L3INBK8ehd6t6o52dk=",
+                "group": "News",
+                "icono": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Mas Noticias Television (720p)",
+                "url": "9RVdvxva6MA/MJJZScD1s11iuBxj1zGQc34Db5KXfBepBvfk92luGYfO2C1UM60S",
+                "group": "News",
+                "icono": "https://i.imgur.com/FG4nfRX.jpg",
+                "type": "HLS"
+            },
+            {
+                "name": "Meganoticias Ahora (1080p)",
+                "url": "rnsAp+DluU0tJ77LoPMjRqGgop5fj5B7/WsLR2Dbb7NtkMq5/3NUACezRrYxw8x6MKSlACgzci6T0rEHVQtz1akXn4+yqFv9tGf4Kj3niyE=",
+                "group": "News",
+                "icono": "https://i.imgur.com/JCVEqTc.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Mercurio Noticias",
+                "url": "2nl5x4lbRgSacQvzxeObq+BXw27PsglDr3QtBVsrlsNZH8QRuZKJKGjk2xPEXcG2g4hSQZfYUhYev5sEmCRKMLIBOB4ziupZYhml7dMG7d4=",
+                "group": "News",
+                "icono": "https://i.imgur.com/sfd87LX.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Noticias 16 (720p) [Not 24/7]",
+                "url": "TmwqC0VtyiFCKKC7QzOTBPdsN0i2t++qL/pztZUUcMNMna74WIwd2iZHG28YoAVFsgE4HjOK6lliGaXt0wbt3g==",
+                "group": "News",
+                "type": "HLS"
+            },
+            {
+                "name": "Noticias RCN (720p)",
+                "url": "sCcK9Cztupin/gbM86S2edP2oDYtBv7YTGnJlMV/jqrAjVSs7m0uHr1TKHVsGFjWflgxnFFmNEH2w+7YqBvqHw==",
+                "group": "News",
+                "icono": "https://i.imgur.com/FMX4QCM.png",
+                "type": "HLS"
+            },
+            {
+                "name": "RTP Noticias (720p) [Not 24/7]",
+                "url": "HhvCBTf6gfguaDkC3XGxMRIs9ObEfiZ2pW0GuNJGtVFaWTBVWxH4o3YRTwLEo/+FwIwuhQMg9jYVIgWZdBAO0NSwxfgu4RC7VtvY/H6MSwI=",
+                "group": "News",
+                "headers": {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0"
+                },
+                "icono": "https://cdn-images.rtp.pt/common/img/channels/logos/color/horizontal/rtpnoticias_2026.png",
+                "type": "HLS"
+            },
+            {
+                "name": "TV Peru Noticias (1080p)",
+                "url": "xygo/c59IWqZwjPGAUM8uvsNCOepeldliFHbcA5NLakw1jGzMhRK8bbPG1R8IXNhYoXY1cAW++maX4B/uoou1A==",
+                "group": "News",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
+                "type": "HLS"
+            },
+            {
+                "name": "VNP",
+                "url": "dTqOeQsQe1/EDkOympA8q9Zn9JoGvUFLnZ6KJLHHGGZOxegGtACMa+zKBedhPcFJvEz7/lpc/9aKYqD9szvsMLrowYBsED8WljqwAmZ5Bfo=",
+                "group": "News",
+                "icono": "https://i.imgur.com/TOnknEW.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Canal Sur Noticias",
+                "url": "B1qfnGYSF4Br+GrrTDeRZqgtUIWZ8xLouiHD4GtCgvm/NUKMNqckn/j1mhd6h72jcIu4868AowoRQpDz+z4tB/88pmEpAmIMFpgcURfEkrg=",
+                "group": "Public",
+                "icono": "https://i.imgur.com/A3JscwS.png",
+                "type": "HLS"
+            }
+        ]
     },
     {
         "name": "🇧🇷BRASIL",
