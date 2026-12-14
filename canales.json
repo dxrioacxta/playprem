@@ -5681,6 +5681,12 @@
         "name": "📺NOVELAS",
         "samples": [
             {
+                "name": "Televisa Telenovelas",
+                "url": "yPenGs1PmtOgO1lLJKm26rvo0gEMI81WFoz/NQ733HNe9d3fUJCefC55fneW59C2cvQH9Ipc7JeBnXTUpvpT+Q==",
+                "icono": "https://i.imgur.com/GaJIRN3.jpg",
+                "type": "HLS"
+            },
+            {
                 "name": "Telemundo Novelas Clasicas",
                 "url": "sCcK9Cztupin/gbM86S2eV4K784xYQEcnA3QQ2GEMM2aY8WpZwSvp2Azh1bsDGXjflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://i.imgur.com/9bPcYIN.png",
