@@ -3035,10 +3035,11 @@
                 "type": "HLS"
             },
             {
-                "name": "Noticias 16 (720p) [Not 24/7]",
+                "name": "Noticias 16",
                 "url": "TmwqC0VtyiFCKKC7QzOTBPdsN0i2t++qL/pztZUUcMNMna74WIwd2iZHG28YoAVFsgE4HjOK6lliGaXt0wbt3g==",
                 "group": "News",
-                "type": "HLS"
+                "type": "HLS",
+                "icono": ""
             },
             {
                 "name": "Noticias RCN (720p)",
