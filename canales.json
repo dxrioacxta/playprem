@@ -5642,6 +5642,14 @@
                 "icono": "https://i.postimg.cc/XYfXgRt5/MJzu-RAN.png",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "name": "Telemundo Internacional",
+                "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHq3zaZgrc7JLTTZC+S72wwTx6EOLJOACPiLz3tTf2IUZA=",
+                "logo": "https://i.imgur.com/j2O4ndp.png",
+                "group": "General",
+                "icono": "https://i.imgur.com/j2O4ndp.png",
+                "type": "HLS"
             }
         ]
     },
