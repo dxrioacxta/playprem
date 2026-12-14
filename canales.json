@@ -898,7 +898,6 @@
                 "name": "DAZN Darts x Pluto TV",
                 "url": "sCcK9Cztupin/gbM86S2eciZ5WM4bBJtfUs664Jp3GDvB9mL8kRlPHn4rmJSkhjLflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
-                "group": "Sports",
                 "icono": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
                 "type": "HLS"
             }
@@ -1601,7 +1600,6 @@
                 "name": "ABC-TV",
                 "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHqL62jLqfarZ9P4mVkjBbVcH5YMZxRZjRB9sPu2Kgb6h8=",
                 "logo": "https://i.imgur.com/OqfBMGy.png",
-                "group": "News",
                 "icono": "https://i.imgur.com/OqfBMGy.png",
                 "type": "HLS"
             },
@@ -2971,49 +2969,42 @@
             {
                 "name": "24/7 Canal de Noticias",
                 "url": "RhXhvzlB4vMRw2RNlPETpl1CdEAmZlXiaeyDRBilUx3KIjZwteLbvbxSYDsjozBz9O/9GdfsUu9tO84r4zW3dw==",
-                "group": "News",
                 "icono": "https://i.imgur.com/4hDCB1M.png",
                 "type": "HLS"
             },
             {
                 "name": "AMX Noticias",
                 "url": "IrVpdJkWhpLopaS8CxHoW4gQLC6rXtww/CyFAD5e7rjYz6flpJbxZCscp/0jqsnaAfO2s5uJr7z5OqFMXa2gmp40BIELSlisVgsaHFvxuWQ=",
-                "group": "News",
                 "icono": "https://i.imgur.com/snIU1UA.jpg",
                 "type": "HLS"
             },
             {
                 "name": "Atacama Noticias",
                 "url": "p9NkePCqylQeGJFwyKMlrEyBYDT7YxNHVQ8sOE+trrcLrHyZtPRgRGqdH/9KAKm6sgE4HjOK6lliGaXt0wbt3g==",
-                "group": "News",
                 "icono": "https://i.imgur.com/Avx4Ecf.png",
                 "type": "HLS"
             },
             {
                 "name": "Cablenoticias",
                 "url": "ZNg6NQepXgh/7fZu0PuDfc8W7Yy++odHOwW6ec8ovfwOoLjkwBdMWONtMjqyfB4X",
-                "group": "News",
                 "icono": "https://i.imgur.com/FfhOGR9.png",
                 "type": "HLS"
             },
             {
                 "name": "Canal Metropolitano de Noticias",
                 "url": "K8O/KMtnQge9rNiHFrliZG0eJDjnm6ctnm79MMtHsCRgeYrxrJA5X0Fg3QoqZhVhdHUSRZJohzpCYwmewBjtOB6EOLJOACPiLz3tTf2IUZA=",
-                "group": "News",
                 "icono": "https://i.imgur.com/G0x4xqa.png",
                 "type": "HLS"
             },
             {
                 "name": "Canal Sur Noticias",
                 "url": "B1qfnGYSF4Br+GrrTDeRZqgtUIWZ8xLouiHD4GtCgvm/NUKMNqckn/j1mhd6h72jcIu4868AowoRQpDz+z4tB/88pmEpAmIMFpgcURfEkrg=",
-                "group": "News",
                 "icono": "https://i.imgur.com/A3JscwS.png",
                 "type": "HLS"
             },
             {
                 "name": "CNM Noticias",
                 "url": "qZmSX0fc3G5yQCxSL1wcyjjCCa7UpbHmLvGWUMmPuSNCMQ42SCygpAIR25e9aiESiea86wQIZGDNEBYcdd4ohQ==",
-                "group": "News",
                 "headers": {
                     "Referer": "https://www.centraldenoticiasmadariaga.com"
                 },
@@ -3023,35 +3014,30 @@
             {
                 "name": "Latina Noticias",
                 "url": "R+wjsjCrzn2rXRhK0jvT4e9d4rWgPixXKpL59hmlyLOXrGrlXJRC87W3lhqJwivadu/TRR/FARxlnLwMgssCx+yJ1L3INBK8ehd6t6o52dk=",
-                "group": "News",
                 "icono": "https://assets.rudo.video/assets/latina/live/logoApi_4b43aad719f5bbf7aa2813c2199e6e3e1755620584.png",
                 "type": "HLS"
             },
             {
                 "name": "Mercurio Noticias",
                 "url": "2nl5x4lbRgSacQvzxeObq+BXw27PsglDr3QtBVsrlsNZH8QRuZKJKGjk2xPEXcG2g4hSQZfYUhYev5sEmCRKMLIBOB4ziupZYhml7dMG7d4=",
-                "group": "News",
                 "icono": "https://i.imgur.com/sfd87LX.png",
                 "type": "HLS"
             },
             {
                 "name": "Noticias 16",
                 "url": "TmwqC0VtyiFCKKC7QzOTBPdsN0i2t++qL/pztZUUcMNMna74WIwd2iZHG28YoAVFsgE4HjOK6lliGaXt0wbt3g==",
-                "group": "News",
                 "type": "HLS",
                 "icono": ""
             },
             {
                 "name": "Noticias RCN",
                 "url": "sCcK9Cztupin/gbM86S2edP2oDYtBv7YTGnJlMV/jqrAjVSs7m0uHr1TKHVsGFjWflgxnFFmNEH2w+7YqBvqHw==",
-                "group": "News",
                 "icono": "https://i.imgur.com/FMX4QCM.png",
                 "type": "HLS"
             },
             {
                 "name": "RTP Noticias",
                 "url": "HhvCBTf6gfguaDkC3XGxMRIs9ObEfiZ2pW0GuNJGtVFaWTBVWxH4o3YRTwLEo/+FwIwuhQMg9jYVIgWZdBAO0NSwxfgu4RC7VtvY/H6MSwI=",
-                "group": "News",
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:93.0) Gecko/20100101 Firefox/93.0"
                 },
@@ -3061,21 +3047,18 @@
             {
                 "name": "TV Peru Noticias",
                 "url": "xygo/c59IWqZwjPGAUM8uvsNCOepeldliFHbcA5NLakw1jGzMhRK8bbPG1R8IXNhYoXY1cAW++maX4B/uoou1A==",
-                "group": "News",
                 "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
                 "type": "HLS"
             },
             {
                 "name": "VNP",
                 "url": "dTqOeQsQe1/EDkOympA8q9Zn9JoGvUFLnZ6KJLHHGGZOxegGtACMa+zKBedhPcFJvEz7/lpc/9aKYqD9szvsMLrowYBsED8WljqwAmZ5Bfo=",
-                "group": "News",
                 "icono": "https://i.imgur.com/TOnknEW.png",
                 "type": "HLS"
             },
             {
                 "name": "Canal Sur Noticias",
                 "url": "B1qfnGYSF4Br+GrrTDeRZqgtUIWZ8xLouiHD4GtCgvm/NUKMNqckn/j1mhd6h72jcIu4868AowoRQpDz+z4tB/88pmEpAmIMFpgcURfEkrg=",
-                "group": "Public",
                 "icono": "https://i.imgur.com/A3JscwS.png",
                 "type": "HLS"
             }
@@ -5701,7 +5684,6 @@
                 "name": "Telemundo Novelas Clasicas",
                 "url": "sCcK9Cztupin/gbM86S2eV4K784xYQEcnA3QQ2GEMM2aY8WpZwSvp2Azh1bsDGXjflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://i.imgur.com/9bPcYIN.png",
-                "group": "Series",
                 "icono": "https://i.imgur.com/9bPcYIN.png",
                 "type": "HLS"
             },
@@ -5709,7 +5691,6 @@
                 "name": "Pluto TV Novelas Mexico",
                 "url": "sCcK9Cztupin/gbM86S2eXXyTGlCiY4tu7AsJQVWwHDJivKuh4MXmsGQftrqthraflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png",
-                "group": "Series",
                 "icono": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png",
                 "type": "HLS"
             },
@@ -5717,7 +5698,6 @@
                 "name": "Pluto TV Novelas",
                 "url": "sCcK9Cztupin/gbM86S2edEsBUhrVUlKCPYWPKjG6+8J9HPDTyib4wd7nKyHk1GiflgxnFFmNEH2w+7YqBvqHw==",
                 "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png",
-                "group": "Series",
                 "icono": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png",
                 "type": "HLS"
             },
@@ -5787,7 +5767,6 @@
                 "name": "Telemundo Internacional",
                 "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHq3zaZgrc7JLTTZC+S72wwTx6EOLJOACPiLz3tTf2IUZA=",
                 "logo": "https://i.imgur.com/j2O4ndp.png",
-                "group": "General",
                 "icono": "https://i.imgur.com/j2O4ndp.png",
                 "type": "HLS"
             }
