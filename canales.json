@@ -75,17 +75,7 @@
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-                    "Accept-Encoding": "identity",
-                    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not-A.Brand\";v=\"24\", \"Brave\";v=\"131\"",
-                    "sec-ch-ua-mobile": "?0",
-                    "sec-ch-ua-platform": "\"Windows\"",
-                    "Sec-Fetch-Dest": "empty",
-                    "Sec-Fetch-Mode": "cors",
-                    "Sec-Fetch-Site": "cross-site",
-                    "Cache-Control": "no-cache, no-store, must-revalidate",
-                    "Connection": "Keep-Alive",
-                    "Accept": "*/*"
+                    "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
                 }
             },
             {
