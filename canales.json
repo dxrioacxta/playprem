@@ -3028,13 +3028,6 @@
                 "type": "HLS"
             },
             {
-                "name": "Meganoticias Ahora (1080p)",
-                "url": "rnsAp+DluU0tJ77LoPMjRqGgop5fj5B7/WsLR2Dbb7NtkMq5/3NUACezRrYxw8x6MKSlACgzci6T0rEHVQtz1akXn4+yqFv9tGf4Kj3niyE=",
-                "group": "News",
-                "icono": "https://i.imgur.com/JCVEqTc.png",
-                "type": "HLS"
-            },
-            {
                 "name": "Mercurio Noticias",
                 "url": "2nl5x4lbRgSacQvzxeObq+BXw27PsglDr3QtBVsrlsNZH8QRuZKJKGjk2xPEXcG2g4hSQZfYUhYev5sEmCRKMLIBOB4ziupZYhml7dMG7d4=",
                 "group": "News",
