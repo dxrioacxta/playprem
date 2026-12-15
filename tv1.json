@@ -2880,7 +2880,12 @@
         "url": "kbKUfHlqw0+KPo3KIuKBjPeqzrXp9XEsy0Ipk+Yle7FsPzmca4CpnelbUCllVkHqX3m1bNWDTBOMGGKTITBbgx6EOLJOACPiLz3tTf2IUZA=",
         "icono": "https://i.postimg.cc/mrzbRGxb/sbt-e6219203821b4280bc16716488b78be2.png",
         "type": "HLS",
-        "drm_license_uri": ""
+        "drm_license_uri": "",
+        "headers": {
+          "Origin": "",
+          "Referer": "",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "BAND ",
