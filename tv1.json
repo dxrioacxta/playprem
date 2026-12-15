@@ -325,6 +325,18 @@
           "Referer": "",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
+      },
+      {
+        "name": "MONUMENTAL TV",
+        "url": "+aOWDBtjIREubRjehpbhAazB9iq6EGIgnLgT9tS5v8UDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ef2+wGclCCigaCpM7iTsKvMOgEppDy4u0Urn/Q+x1Y7/VOXHJR75gD5J/CobKfSXxwNfrGzSZfI2RfDNvpdhqcC8XE16UVxsPOqCkl2DYHugblo/EL1ynbFyC6JxhzxGPh6WG4/qeRlhqcI8OfVFfNHQ3C6aKtv1ozfEXYp4I5I066dPLMqwMrujFZMRKQNkn1do5zSfHFEE9L9ZxfUA6ZMUE/hNMU6sxjLam3v8G1LanhgxyGQU3lfjqn5n4DQqulVHB3iqAUQ5o1j06KLH18hxfzusU0U07SSeuATjhmWnY/cL+fexntcarYpR0EnMqps6olOtZbTnh6YJNbkimh8YBSkMEhQIVuOT6R8WTa2sEv+F2Nd4OEjxO/9NtnxDqFkhqm0t+rLqwo+mENgREuILSgdEsHAMrSkaQQmszXGoBpg1lStkxrq2ZdPOUvO8GB1vzYJ1OaAuHLcXG5NWaxE4ISyOa8HdjmjSc58YtJywQ+P7e1BLpnphdjxWRqqqLD3ohZNH9mm648kWXFTNz0s2CeHZ3ytkZXax/E9BIU62V7LtoG8lC67FD8KVOpq82n9UQQBJW3sSZrL8DW8E4kw2xqi3xgz1z8IH6qgeLPF0gzeSl3CkvmBTUme3b9Y+/hqXAgGCVkKPrv6weJGdO0iTpUlShepM91/XmKywnFhOXN2FGMKUQMs6M2YOOxgq7Q/OSEHm/1XVkHgWzlSa19JISE7lUylZQFaAjpcKzksuGksaGyhXmnwp/I8WNqlt6ynDKNZInCQuNNELm1ABhMArF4InDQb3KFgLB+arggHkO+LtxvyCITjpC2JfC0In8vS0jkkChIOfZnPjVFO+7IvnGCyrx3Lf/yFcLKGFC6BM1c3HF29J0W+vAH2h974Qs5XzHQvroZF92bBn3bF21vT",
+        "icono": "https://i.postimg.cc/YSxYSGK5/64SL0Syf-NOa-Tk2g-J1Sel-Dw-tags-CH-LOGO.png",
+        "type": "CLEARKEY",
+        "drm_license_uri": "OgTskBsQHPTrt1ZRu6AUqHe78OuwVVhzTrylE8Cf3fCkbMWlutAcQ6/+JiX+DUQOcYRp/AZgU1DGzgDisqpWULviMTvRJn4lLc5ySYUUMSgLaugPYPtyHG+RNYpNzh56WyDyMeRqHGDSiw+B7B2jiyFmcOCrZzt4a/tLcyPaYgy2Ocve/xqblK1H3HgO8oHr",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       }
     ]
   },
