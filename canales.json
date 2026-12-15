@@ -900,6 +900,48 @@
                 "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
                 "icono": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
                 "type": "HLS"
+            },
+            {
+                "name": "Fox Sports News (1080p)",
+                "url": "v43czM8KHlrctXyXEmU7nAZSq7S/Hi9f4UdG+j7ZM2Xk/gXaT2EinFS9GtsffrnUG13Vm8t94nHGTShIrSkB4QDl1mlsq0EW9reojBFYNR7bPbuuWATh2+8O1tfObwYV",
+                "icono": "https://i.imgur.com/FhMQrJk.png",
+                "type": "HLS"
+            },
+            {
+                "name": "MLB (720p)",
+                "url": "sCcK9Cztupin/gbM86S2eW18u/Xz6uKU/wp+RKnoQX9rY/n77bdfZYsfbOufUztUflgxnFFmNEH2w+7YqBvqHw==",
+                "icono": "https://i.imgur.com/ym3su2J.png",
+                "type": "HLS"
+            },
+            {
+                "name": "NBA AntenaPlay (576p)",
+                "url": "5dtvt8AdAGmSOjlYG3ZAN87/Z0y2FQlDjEinuqlVz1502aFmkvLyxuwaOFqs16nalcFBei2kg7Pi5bwMZwItFw==",
+                "icono": "https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png",
+                "type": "HLS"
+            },
+            {
+                "name": "NBA TV (720p)",
+                "url": "50+QLTHK3lMAh7KZAwiuGlKxI+TPVBpTMsrHu5tx+PEWx/sGsLWwSRqVph6Xuuw9",
+                "icono": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
+                "type": "HLS"
+            },
+            {
+                "name": "NFL Channel (720p)",
+                "url": "sCcK9Cztupin/gbM86S2eWx9c99Bd/3yq0b1TbLN+KzPiSW1XLE0Ns4uXgPJh+06flgxnFFmNEH2w+7YqBvqHw==",
+                "icono": "https://i.imgur.com/mPGtwAP.png",
+                "type": "HLS"
+            },
+            {
+                "name": "NHL Network (1080p)",
+                "url": "ZI4nNjrsTW9ecs7N7cf44juLYZOEvwVCFT8py5AUZw8Zaau7OcOpbnmEq8QMnoD/",
+                "icono": "https://i.imgur.com/UNZ8bef.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Sky Racing 1 (720p)",
+                "url": "NduOh5oBPUT5oLDKKwd2U9UCcAqBzt9+KuexZ6l4UOabeH9A5WJQC8uiWHWQOpSxNy6yCNF3dN404LUrXo/LaAWZ9j/tZV4BYR/RDdtDzEk=",
+                "icono": "https://i.imgur.com/Hf0EiaW.png",
+                "type": "HLS"
             }
         ]
     },
