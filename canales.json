@@ -3157,6 +3157,18 @@
                 "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/band-sp_164506c8561547d49b9557724f86bab0.png",
                 "type": "HLS",
                 "drm_license_uri": ""
+            },
+            {
+                "name": "COM Brasil",
+                "url": "9Qx5OMv4UTU8K9UR+saSocsqHz/sGyo6jrFKuurYOEMkyN7TLVEaN/kS9MzdbgAqcvQH9Ipc7JeBnXTUpvpT+Q==",
+                "icono": "https://i.imgur.com/c8ztQnF.png",
+                "type": "HLS"
+            },
+            {
+                "name": "Rede Brasil",
+                "url": "FBkxrd85+SkHp52mJJv2OtvnIAykuOJVV5xC6AoE/Bbfda6ClRH69ycY8LUUhTKR8d3s1Ul3AQEMXOug0oy7JXU4Bc9HR6cz8NtaNiG8HwEXWn+N0lwuEtIhuhHod9jz",
+                "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Marca_rede_brasil_rgb-color.png",
+                "type": "HLS"
             }
         ]
     },
