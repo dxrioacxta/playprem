@@ -2940,7 +2940,12 @@
         "url": "5tNEDCE0I45l+RHhvZvKyh8JB3/5ugQrzjS2fTpi6NZ8reQbImXcwma/xDfqOKug3nuaZZP/cH900lexCmUkD2El400GSwflkYhR88YF4isrXOkWenpcYSYUiEABW+el",
         "icono": "https://i.postimg.cc/cHMXVJvb/rede-minas-logo-png-seeklogo-516107.png",
         "type": "HLS",
-        "drm_license_uri": ""
+        "drm_license_uri": "",
+        "headers": {
+          "Origin": "",
+          "Referer": "",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "REDE BRASIL",
