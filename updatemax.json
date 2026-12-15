@@ -16,6 +16,16 @@
             "desde": "12/12/2026 00:00",
             "hasta": "13/12/2026 23:59",
             "cerrable": true
+        },
+        {
+            "id": "play-tv-max",
+            "activo": true,
+            "tipo": "info",
+            "titulo": "Play TV Max",
+            "mensaje": "Pedimos disculpas por las molestias del corte; el servicio ya está activo y sumamos nuevos canales. Renová tu cuenta a tiempo contactando a tu vendedor. ¡Gracias por elegirnos!",
+            "desde": "15/12/2026 00:00",
+            "hasta": "31/12/2026 23:59",
+            "cerrable": true
         }
     ],
     "destacados": []
