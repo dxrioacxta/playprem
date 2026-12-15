@@ -2952,7 +2952,12 @@
         "url": "FBkxrd85+SkHp52mJJv2OtvnIAykuOJVV5xC6AoE/Bbfda6ClRH69ycY8LUUhTKR8d3s1Ul3AQEMXOug0oy7JWmWDDxjfBFLiZL1JlbVzdnjY9CjPoX9evKb7SYO80V8YoXY1cAW++maX4B/uoou1A==",
         "icono": "https://i.postimg.cc/8kv6kYwz/Marca-rede-brasil-rgb-color.png",
         "type": "HLS",
-        "drm_license_uri": ""
+        "drm_license_uri": "",
+        "headers": {
+          "Origin": "",
+          "Referer": "",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "RECORD NEWS",
