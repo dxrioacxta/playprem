@@ -8,16 +8,6 @@
     "diasAvisoVencimiento": 5,
     "avisos": [
         {
-            "id": "canales-reparado",
-            "activo": false,
-            "tipo": "alerta",
-            "titulo": "Canales Reparado",
-            "mensaje": "Todo de vuelta, lamentamos por el corte\n¡Gracias por elegir Play TV Max!",
-            "desde": "12/12/2026 00:00",
-            "hasta": "13/12/2026 23:59",
-            "cerrable": true
-        },
-        {
             "id": "play-tv-max",
             "activo": true,
             "tipo": "info",
