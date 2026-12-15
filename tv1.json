@@ -3012,7 +3012,12 @@
         "url": "WCCi1iAiUC7Y1YvW5txfKa2SZM5yafoMxtQirmxyDS5L5x0l2oEv+CcD/pfKqIX9ZWGnJ85sFhAvuLqxsph/YLIBOB4ziupZYhml7dMG7d4=",
         "icono": "https://i.postimg.cc/wMNZZz2W/D9IZ0DUi-BAH3kw1HEs-HVn3x-Bo-Usw-QLWa20YWo0eb931Lhihv-tw6MFZn30i1w-u-WJB15P-30PGCYmxr97Jo2A.png",
         "type": "HLS",
-        "drm_license_uri": ""
+        "drm_license_uri": "",
+        "headers": {
+          "Origin": "",
+          "Referer": "",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       }
     ]
   },
