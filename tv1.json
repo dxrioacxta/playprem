@@ -2888,11 +2888,16 @@
         }
       },
       {
-        "name": "BAND ",
+        "name": "BAND",
         "url": "H075GSqR3GlG67TSA6n3w9VabGe9gJZndaNYAR10m6JiGZzj29cZiEYCR6XXXHDDv92mAfHHm/NJ5KoXMeQLK5F/OuuMGEKErPLuGJt/Srh+WDGcUWY0QfbD7tioG+of",
         "icono": "https://solparaguay.qvixprimary.com/assets/resources/img/channels/band-sp_164506c8561547d49b9557724f86bab0.png",
         "type": "HLS",
-        "drm_license_uri": ""
+        "drm_license_uri": "",
+        "headers": {
+          "Origin": "",
+          "Referer": "",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "BAND NEW",
