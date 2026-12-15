@@ -1,1 +1,86 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-15",
+        "category": "Liga Arabia Saudita",
+        "title": "Al Hazem vs Al Qadisiya",
+        "subtitle": "⚽ Football",
+        "home_team": "Al Hazem",
+        "away_team": "Al Qadisiya",
+        "time": "11:50",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX DEPORTES",
+        "channel_name": "FOX DEPORTES"
+    },
+    {
+        "id": "evento_002",
+        "date": "2026-12-15",
+        "category": "Liga Arabia Saudita",
+        "title": "Al Ahli vs Al Ettifaq",
+        "subtitle": "⚽ Football",
+        "home_team": "Al Ahli",
+        "away_team": "Al Ettifaq",
+        "time": "14:30",
+        "duration_minutes": 120,
+        "target_category": "🇧🇷BRASIL DEPORTE",
+        "target_channel_name": "SPORTV 1",
+        "channel_name": "SPORTV 1"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-15",
+        "category": "Copa Del Rey",
+        "title": "Real Zaragoza vs Barcelona",
+        "subtitle": "🇪🇸 ESPAÑA",
+        "home_team": "Real Zaragoza",
+        "away_team": "Barcelona",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 2",
+        "channel_name": "ESPN 2"
+    },
+    {
+        "id": "evento_004",
+        "date": "2026-12-15",
+        "category": "Carabao Cup",
+        "title": "Manchester City vs Bradford City",
+        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
+        "home_team": "Manchester City",
+        "away_team": "Bradford City",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN",
+        "channel_name": "ESPN"
+    },
+    {
+        "id": "evento_005",
+        "date": "2026-12-15",
+        "category": "Copa Italia",
+        "title": "Bologna vs Palermo",
+        "subtitle": "🇮🇹 ITALIA",
+        "home_team": "Bologna",
+        "away_team": "Palermo",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "DSPORTS 1",
+        "channel_name": "DSPORTS 1"
+    },
+    {
+        "id": "evento_006",
+        "date": "2026-12-15",
+        "category": "Supercopa Brasil Sub-17",
+        "title": "Corinthians vs Athletico Paranaense",
+        "subtitle": "🇧🇷 BRASIL",
+        "home_team": "Corinthians",
+        "away_team": "Athletico Paranaense",
+        "time": "20:00",
+        "duration_minutes": 120,
+        "target_category": "🇧🇷BRASIL DEPORTE",
+        "target_channel_name": "SPORTV 1",
+        "channel_name": "SPORTV 1"
+    }
+]
