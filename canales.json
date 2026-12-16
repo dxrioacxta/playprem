@@ -6314,6 +6314,22 @@
                 "url": "t0GGp8Ia3D5WMezrR2HU+s58olg65cdZb/hIBEPeIbOBu/FP68K4v5SdxTpH1hTGYoXY1cAW++maX4B/uoou1A==",
                 "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
                 "type": "HLS"
+            },
+            {
+                "name": "ESPN PLUS 1",
+                "url": "t0GGp8Ia3D5WMezrR2HU+s58olg65cdZb/hIBEPeIbOBu/FP68K4v5SdxTpH1hTGYoXY1cAW++maX4B/uoou1A==",
+                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
+                "type": "HLS",
+                "dx_temporary": true,
+                "dx_temporary_id": "temp_1faeaa534424473aaf4a6677d55af85d"
+            },
+            {
+                "name": "ESPN PLUS 2",
+                "url": "t0GGp8Ia3D5WMezrR2HU+s58olg65cdZb/hIBEPeIbOBu/FP68K4v5SdxTpH1hTGYoXY1cAW++maX4B/uoou1A==",
+                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
+                "type": "HLS",
+                "dx_temporary": true,
+                "dx_temporary_id": "temp_1cbb04197d114e60ae766ac7b3f8b262"
             }
         ]
     }
