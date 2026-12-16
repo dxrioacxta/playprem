@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-15",
-        "category": "Liga Arabia Saudita",
-        "title": "Al Ahli vs Al Ettifaq",
-        "subtitle": "⚽ Football",
-        "home_team": "Al Ahli",
-        "away_team": "Al Ettifaq",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "🇧🇷BRASIL DEPORTE",
-        "target_channel_name": "SPORTV 1",
-        "channel_name": "SPORTV 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-15",
         "category": "Copa Del Rey",
         "title": "Real Zaragoza vs Barcelona",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-15",
         "category": "Carabao Cup",
         "title": "Manchester City vs Bradford City",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-15",
         "category": "Copa Italia",
         "title": "Bologna vs Palermo",
@@ -56,7 +42,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-15",
         "category": "Supercopa Brasil Sub-17",
         "title": "Corinthians vs Athletico Paranaense",
@@ -70,7 +56,7 @@
         "channel_name": "SPORTV 1"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-15",
         "category": "Copa Colombia",
         "title": "América de Cali vs Once Caldas",
