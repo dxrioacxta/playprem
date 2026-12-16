@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-15",
-        "category": "Copa Del Rey",
-        "title": "Real Zaragoza vs Barcelona",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Real Zaragoza",
-        "away_team": "Barcelona",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-15",
         "category": "Copa Colombia",
         "title": "América de Cali vs Once Caldas",
         "subtitle": "🇨🇴 COLOMBIA",
