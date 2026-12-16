@@ -30,20 +30,6 @@
     {
         "id": "evento_003",
         "date": "2026-12-15",
-        "category": "Supercopa Brasil Sub-17",
-        "title": "Corinthians vs Athletico Paranaense",
-        "subtitle": "🇧🇷 BRASIL",
-        "home_team": "Corinthians",
-        "away_team": "Athletico Paranaense",
-        "time": "20:00",
-        "duration_minutes": 120,
-        "target_category": "🇧🇷BRASIL DEPORTE",
-        "target_channel_name": "SPORTV 1",
-        "channel_name": "SPORTV 1"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-15",
         "category": "Copa Colombia",
         "title": "América de Cali vs Once Caldas",
         "subtitle": "🇨🇴 COLOMBIA",
