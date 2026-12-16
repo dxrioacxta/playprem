@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-15",
-        "category": "Copa Colombia",
-        "title": "América de Cali vs Once Caldas",
-        "subtitle": "🇨🇴 COLOMBIA",
-        "home_team": "América de Cali",
-        "away_team": "Once Caldas",
-        "time": "21:30",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Win Sports Plus",
-        "channel_name": "Win Sports Plus"
-    }
-]
+[]
