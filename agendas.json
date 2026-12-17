@@ -16,20 +16,6 @@
     {
         "id": "evento_002",
         "date": "2026-12-16",
-        "category": "Copa Intercontinental",
-        "title": "PSG vs Mamelodi Sundowns",
-        "subtitle": "⚽ Football",
-        "home_team": "PSG",
-        "away_team": "Mamelodi Sundowns",
-        "time": "13:00",
-        "duration_minutes": 120,
-        "target_category": "🏆DEPORTES FULL",
-        "target_channel_name": "TUDN",
-        "channel_name": "TUDN"
-    },
-    {
-        "id": "evento_003",
-        "date": "2026-12-16",
         "category": "Copa Italia",
         "title": "Napoli vs Fiorentina",
         "subtitle": "🇮🇹 ITALIA",
@@ -42,7 +28,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-16",
         "category": "Copa Holanda",
         "title": "PSV vs Vitesse",
@@ -56,7 +42,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
