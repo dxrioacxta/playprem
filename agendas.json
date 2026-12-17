@@ -170,19 +170,5 @@
         "target_category": "EVENTOS MAX",
         "target_channel_name": "Win Sports Plus",
         "channel_name": "Win Sports Plus"
-    },
-    {
-        "id": "evento_013",
-        "date": "2026-12-16",
-        "category": "NBA",
-        "title": "Los Angeles Lakers vs Minnesota Timberwolves",
-        "subtitle": "🏀 Basketball",
-        "home_team": "Los Angeles Lakers",
-        "away_team": "Minnesota Timberwolves",
-        "time": "23:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
     }
 ]
