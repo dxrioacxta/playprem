@@ -1,0 +1,72 @@
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-17",
+        "category": "Liga Arabia Saudita",
+        "title": "Al Hilal vs Abha",
+        "subtitle": "⚽ Football",
+        "home_team": "Al Hilal",
+        "away_team": "Abha",
+        "time": "13:00",
+        "duration_minutes": 120,
+        "target_category": "📺DEPORTES ARG",
+        "target_channel_name": "FOX DEPORTES",
+        "channel_name": "FOX DEPORTES"
+    },
+    {
+        "id": "evento_002",
+        "date": "2026-12-17",
+        "category": "Copa del Rey",
+        "title": "Real Ávila vs Real Madrid",
+        "subtitle": "🇪🇸 ESPAÑA",
+        "home_team": "Real Ávila",
+        "away_team": "Real Madrid",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "📺DEPORTES ARG",
+        "target_channel_name": "ESPN 1",
+        "channel_name": "ESPN 1"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-17",
+        "category": "Carabao Cup",
+        "title": "Fleetwood Town vs Everton",
+        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
+        "home_team": "Fleetwood Town",
+        "away_team": "Everton",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "📺DEPORTES ARG",
+        "target_channel_name": "ESPN 4",
+        "channel_name": "ESPN 4"
+    },
+    {
+        "id": "evento_004",
+        "date": "2026-12-17",
+        "category": "Conference League",
+        "title": "Panathinaikos vs Brighton",
+        "subtitle": "⚽ Football",
+        "home_team": "Panathinaikos",
+        "away_team": "Brighton",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "📺DEPORTES ARG",
+        "target_channel_name": "ESPN 3",
+        "channel_name": "ESPN 3"
+    },
+    {
+        "id": "evento_005",
+        "date": "2026-12-17",
+        "category": "Conference League",
+        "title": "Atalanta vs Mjällby",
+        "subtitle": "⚽ Football",
+        "home_team": "Atalanta",
+        "away_team": "Mjällby",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "EVENTOS MAX",
+        "target_channel_name": "TELEMUNDO",
+        "channel_name": "TELEMUNDO"
+    }
+]
