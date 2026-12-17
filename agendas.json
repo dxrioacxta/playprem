@@ -146,20 +146,6 @@
     {
         "id": "evento_011",
         "date": "2026-12-16",
-        "category": "NBA",
-        "title": "Washington Wizards vs Boston Celtics",
-        "subtitle": "🏀 Basketball",
-        "home_team": "Washington Wizards",
-        "away_team": "Boston Celtics",
-        "time": "21:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_012",
-        "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
         "subtitle": "🇨🇴 COLOMBIA",
