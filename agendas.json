@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-16",
-        "category": "Copa Italia",
-        "title": "Napoli vs Fiorentina",
-        "subtitle": "🇮🇹 ITALIA",
-        "home_team": "Napoli",
-        "away_team": "Fiorentina",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS 1",
-        "channel_name": "DSPORTS 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
         "subtitle": "🇨🇴 COLOMBIA",
