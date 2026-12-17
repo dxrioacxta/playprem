@@ -76,20 +76,6 @@
     {
         "id": "evento_006",
         "date": "2026-12-16",
-        "category": "Carabao Cup",
-        "title": "Crystal Palace vs Sunderland",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Crystal Palace",
-        "away_team": "Sunderland",
-        "time": "16:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 5",
-        "channel_name": "ESPN 5"
-    },
-    {
-        "id": "evento_007",
-        "date": "2026-12-16",
         "category": "Copa Italia",
         "title": "Napoli vs Fiorentina",
         "subtitle": "🇮🇹 ITALIA",
@@ -102,7 +88,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-16",
         "category": "Copa Holanda",
         "title": "PSV vs Vitesse",
@@ -116,7 +102,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
