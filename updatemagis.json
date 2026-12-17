@@ -1,0 +1,20 @@
+{
+    "versionName": "9.0",
+    "apkUrl": "https://play-fulltv.com.ar/release/PlayTVMax-9.5.apk",
+    "mandatory": true,
+    "changes": "Corregimos errores y fallas para una reproducción más estable, mejoramos la velocidad de carga y agregamos nuevas funciones para una mejor experiencia. ¡Gracias por elegir Play TV Max!, Downloader: 2400939",
+    "diasAvisoVencimiento": 5,
+    "avisos": [
+        {
+            "id": "play-tv-max",
+            "activo": true,
+            "tipo": "info",
+            "titulo": "Play TV Max",
+            "mensaje": "Pedimos disculpas por las molestias del corte; el servicio ya está activo y sumamos nuevos canales. Renová tu cuenta a tiempo contactando a tu vendedor. ¡Gracias por elegirnos!",
+            "desde": "15/12/2026 00:00",
+            "hasta": "31/12/2026 23:59",
+            "cerrable": true
+        }
+    ],
+    "destacados": []
+}
