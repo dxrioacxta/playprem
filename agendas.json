@@ -90,20 +90,6 @@
     {
         "id": "evento_007",
         "date": "2026-12-16",
-        "category": "Copa del rey",
-        "title": "Arosa vs Atlético de Madrid",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Arosa",
-        "away_team": "Atlético de Madrid",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_008",
-        "date": "2026-12-16",
         "category": "Copa Italia",
         "title": "Napoli vs Fiorentina",
         "subtitle": "🇮🇹 ITALIA",
@@ -116,7 +102,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-16",
         "category": "Copa Holanda",
         "title": "PSV vs Vitesse",
@@ -130,7 +116,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_010",
+        "id": "evento_009",
         "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
