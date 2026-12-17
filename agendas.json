@@ -60,22 +60,6 @@
     {
         "id": "evento_005",
         "date": "2026-12-16",
-        "category": "Copa del Rey",
-        "title": "Girona vs Deportivo Alavés",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Girona",
-        "away_team": "Deportivo Alavés",
-        "time": "15:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "ESPN PLUS 2",
-        "channel_name": "ESPN PLUS 2",
-        "channel_source": "temporary",
-        "temporary_channel_id": "temp_1cbb04197d114e60ae766ac7b3f8b262"
-    },
-    {
-        "id": "evento_006",
-        "date": "2026-12-16",
         "category": "Copa Italia",
         "title": "Napoli vs Fiorentina",
         "subtitle": "🇮🇹 ITALIA",
@@ -88,7 +72,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-16",
         "category": "Copa Holanda",
         "title": "PSV vs Vitesse",
@@ -102,7 +86,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
