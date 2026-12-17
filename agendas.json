@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-16",
-        "category": "Liga Colombia",
-        "title": "Atlético Bucaramanga vs Independiente Santa Fe",
-        "subtitle": "🇨🇴 COLOMBIA",
-        "home_team": "Atlético Bucaramanga",
-        "away_team": "Independiente Santa Fe",
-        "time": "21:30",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Win Sports Plus",
-        "channel_name": "Win Sports Plus"
-    }
-]
+[]
