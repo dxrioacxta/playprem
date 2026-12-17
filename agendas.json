@@ -44,22 +44,6 @@
     {
         "id": "evento_004",
         "date": "2026-12-16",
-        "category": "Copa del rey",
-        "title": "Reus FC Reddis vs Real Sociedad",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Reus FC Reddis",
-        "away_team": "Real Sociedad",
-        "time": "15:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "ESPN PLUS 1",
-        "channel_name": "ESPN PLUS 1",
-        "channel_source": "temporary",
-        "temporary_channel_id": "temp_1faeaa534424473aaf4a6677d55af85d"
-    },
-    {
-        "id": "evento_005",
-        "date": "2026-12-16",
         "category": "Copa Italia",
         "title": "Napoli vs Fiorentina",
         "subtitle": "🇮🇹 ITALIA",
@@ -72,7 +56,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-16",
         "category": "Copa Holanda",
         "title": "PSV vs Vitesse",
@@ -86,7 +70,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-16",
         "category": "Liga Colombia",
         "title": "Atlético Bucaramanga vs Independiente Santa Fe",
