@@ -605,8 +605,8 @@
         "type": "CLEARKEY",
         "drm_license_uri": "Xv5k1u0gPL/or/yFeUqr/a7KH1/Ntqv8ngp2hNTW4fipZ6ZJufzRyt5KNn3LKwWyUqAsuEtdNrHmgBqZkZ0lVVkYQNq+dwh4RgvdxoJg3AEFLkMTLoNuCiy6TvFSD+LsALKSleekCr35EI7aZTpEPXOwWIm4XmUIJknzXbk49MM=",
         "headers": {
-          "Origin": "https://portal.app.flow.com.ar",
-          "Referer": "https://portal.app.flow.com.ar/",
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
       },
