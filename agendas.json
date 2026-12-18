@@ -40,19 +40,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "FOX SPORTS 2",
         "channel_name": "FOX SPORTS 2"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-17",
-        "category": "Copa de Portugal",
-        "title": "Benfica vs Tondela",
-        "subtitle": "🇵🇹 Portugal",
-        "home_team": "Benfica",
-        "away_team": "Tondela",
-        "time": "17:45",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
     }
 ]
