@@ -30,20 +30,6 @@
     {
         "id": "evento_003",
         "date": "2026-12-17",
-        "category": "Conference League",
-        "title": "Atalanta vs Mjällby",
-        "subtitle": "⚽ Football",
-        "home_team": "Atalanta",
-        "away_team": "Mjällby",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Disney",
-        "channel_name": "Disney"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-17",
         "category": "Copa de Portugal",
         "title": "União de Leiria vs Porto",
         "subtitle": "🇵🇹 Portugal",
@@ -56,7 +42,7 @@
         "channel_name": "FOX SPORTS 2"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-17",
         "category": "Copa de Portugal",
         "title": "Benfica vs Tondela",
