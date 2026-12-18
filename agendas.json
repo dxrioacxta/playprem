@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-18",
-        "category": "Championship",
-        "title": "West Bromwich Albion vs Sheffield United",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "West Bromwich Albion",
-        "away_team": "Sheffield United",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 5",
-        "channel_name": "ESPN 5"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-18",
         "category": "MLS",
         "title": "Vancouver Whitecaps vs New England Revolution",
         "subtitle": "⚽ Football",
@@ -28,7 +14,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-18",
         "category": "Liga MX Femenil",
         "title": "Monterrey vs América",
