@@ -1,1 +1,86 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-18",
+        "category": "Serie A",
+        "title": "Frosinone vs Lazio",
+        "subtitle": "🇮🇹 ITALIA",
+        "home_team": "Frosinone",
+        "away_team": "Lazio",
+        "time": "14:30",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 2",
+        "channel_name": "ESPN 2"
+    },
+    {
+        "id": "evento_002",
+        "date": "2026-12-18",
+        "category": "Bundesliga",
+        "title": "Bayern Múnich vs Werder Bremen",
+        "subtitle": "⚽ Football",
+        "home_team": "Bayern Múnich",
+        "away_team": "Werder Bremen",
+        "time": "16:30",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 2",
+        "channel_name": "ESPN 2"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-18",
+        "category": "Seria A",
+        "title": "Lecce vs Inter de Milán",
+        "subtitle": "🇮🇹 ITALIA",
+        "home_team": "Lecce",
+        "away_team": "Inter de Milán",
+        "time": "16:45",
+        "duration_minutes": 120,
+        "target_category": "EVENTOS MAX",
+        "target_channel_name": "Disney",
+        "channel_name": "Disney"
+    },
+    {
+        "id": "evento_004",
+        "date": "2026-12-18",
+        "category": "Championship",
+        "title": "West Bromwich Albion vs Sheffield United",
+        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
+        "home_team": "West Bromwich Albion",
+        "away_team": "Sheffield United",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX SPORTS",
+        "channel_name": "FOX SPORTS"
+    },
+    {
+        "id": "evento_005",
+        "date": "2026-12-18",
+        "category": "MLS",
+        "title": "Vancouver Whitecaps vs New England Revolution",
+        "subtitle": "⚽ Football",
+        "home_team": "Vancouver Whitecaps",
+        "away_team": "New England Revolution",
+        "time": "23:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX DEPORTES",
+        "channel_name": "FOX DEPORTES"
+    },
+    {
+        "id": "evento_006",
+        "date": "2026-12-18",
+        "category": "Liga MX Femenil",
+        "title": "Monterrey vs América",
+        "subtitle": "⚽ Football",
+        "home_team": "Monterrey",
+        "away_team": "América",
+        "time": "23:00",
+        "duration_minutes": 120,
+        "target_category": "INTERNACIONALES🌎📺",
+        "target_channel_name": "Canal 5 (MÉXICO)",
+        "channel_name": "Canal 5 (MÉXICO)"
+    }
+]
