@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-18",
-        "category": "Seria A",
-        "title": "Lecce vs Inter de Milán",
-        "subtitle": "🇮🇹 ITALIA",
-        "home_team": "Lecce",
-        "away_team": "Inter de Milán",
-        "time": "16:45",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "Disney",
-        "channel_name": "Disney"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-18",
         "category": "Championship",
         "title": "West Bromwich Albion vs Sheffield United",
         "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-18",
         "category": "MLS",
         "title": "Vancouver Whitecaps vs New England Revolution",
@@ -42,7 +28,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-18",
         "category": "Liga MX Femenil",
         "title": "Monterrey vs América",
