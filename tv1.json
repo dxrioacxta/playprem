@@ -2960,18 +2960,6 @@
         }
       },
       {
-        "name": "FUTURA",
-        "url": "oUPKeM27VHnbpX8CzRARydxpN5hvVjPS5EQycDKwxR5Kxv5mUxyANQ8oWyz4eXU0",
-        "icono": "https://i.postimg.cc/8CGBDSH5/960px-Canal-Futura.png",
-        "type": "HLS",
-        "drm_license_uri": "",
-        "headers": {
-          "Origin": "",
-          "Referer": "",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-        }
-      },
-      {
         "name": "TV CULTURA",
         "url": "Y1tEObStZ93DylfN6GtnHoZ4TYIV8mwu9m/pfCWBLmeIM6fnDc9YRB4NldwnvFa7duiLVETFNZYC+ZDpeodLxg==",
         "icono": "https://i.postimg.cc/QxLqS1TR/51y-Xxz-QXi1L.png",
