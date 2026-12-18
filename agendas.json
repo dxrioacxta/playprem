@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-18",
-        "category": "Serie A",
-        "title": "Frosinone vs Lazio",
-        "subtitle": "🇮🇹 ITALIA",
-        "home_team": "Frosinone",
-        "away_team": "Lazio",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-18",
         "category": "Bundesliga",
         "title": "Bayern Múnich vs Werder Bremen",
         "subtitle": "⚽ Football",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-18",
         "category": "Seria A",
         "title": "Lecce vs Inter de Milán",
@@ -42,7 +28,7 @@
         "channel_name": "Disney"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-18",
         "category": "Championship",
         "title": "West Bromwich Albion vs Sheffield United",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 5"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-18",
         "category": "MLS",
         "title": "Vancouver Whitecaps vs New England Revolution",
@@ -70,7 +56,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-18",
         "category": "Liga MX Femenil",
         "title": "Monterrey vs América",
