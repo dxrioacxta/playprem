@@ -59,18 +59,6 @@
                     "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
                 }
-            },
-            {
-                "name": "ESPN PREMIUM FLOW",
-                "url": "SJaDv3i2fR9rX4GKeeULbxieJhKqnIZGKIBRNX9iBfoDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4edhKQcxsGHWoOM0XViphLLHy2JfHIKA/DxZsK0phT3sXLaSai13SrHNfeDOSPo+9E164WZ19XZnPgzpymzxhQ4U85TpYEZ7g35jGZh1DXMD8iIiBN4twiqfKTAtpGd1wF94S6exExpDeQUHGss6UulWJtw2p1zsFweajbPaDhxqAvt3mPrOehIoEIP3y9iKaoYLPL+Q4HQaTketgk94iW4SGfVYBFuw2TcwaOefCSmuurYTu/+NVsevAbWPWaQH0EO1K6Of7KOPoS4CRLpr6yu1Wucbn80cJLmRm+fk26PxIIi6YXv5dugEv6Z5pwjlZ8pyfFAEm5Cnno/vOcbQFIDvhlmTMjoLGVFyQcbIRHn0kgY3ahR/MxthCnHOREWOVoszkNRx2jcJSI4/hwO8dI96rWF+khC4xK0p97+VqyH98ONbPHLWIk5/pzxNEXuTOP64nxu1KnJBwlDf/jNX/tE/5pUbBuAq3aUC3gMKZu6fCY5hUo5AakW8YEHdLvly7BySLH9vZ0S0JiN+0/9UXAcwGj9XAGQeZLd6SdQ4E8XcIp87rJ+q3HooL1eir3uQEm/RWm/FlbXH53LreClsAnxrTolAmls2rIEtnhgLQruQx8dY9dv74gBxfKjjzme+ZA55fWwOysRLUB86k7Uobp4nLt2QJj8tzGT4nh/8OoHcXMumPvItyVkqfTgMXfqZih1Erasvx8NsqW18tDw94TsftZWrkww2ms/NccqxwBDH3Xi7PVhgEfYD2iTrvhQJGNmU/b1dk/tX7lsmpcWuREX/1HICLADRELURTuJzFLIulxTV0y16hHxICSRXb6roIw1K8F3heqG3oDKV/gF8vU0pWl7/8Zx75AhIUdMuUc9iqxeeMsaToQ8be9Q9CA6Ip4VeF0TIoN+6Dox7nj8B7EW34J8haO215dtRKu6Dy5wNylfMdC+uhkX3ZsGfdsXbW9M=",
-                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
-                "type": "HLS",
-                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyVE/waF1qfZqBfp4dZECNZAqACceAWEzvh3yhwa5+0cAGPXZsYNbN43NWLuVniMJjNtKhQlegawaTiOVRPl0CjH3RSFldNpIgCUqDHmMSPPw==",
-                "headers": {
-                    "Origin": "https://portal.app.flow.com.py",
-                    "Referer": "https://portal.app.flow.com.py",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-                }
             }
         ]
     },
@@ -388,6 +376,18 @@
                     "Sec-Fetch-Site": "cross-site",
                     "Cache-Control": "no-cache, no-store, must-revalidate",
                     "Connection": "Keep-Alive"
+                }
+            },
+            {
+                "name": "ESPN PREMIUM FLOW",
+                "url": "SJaDv3i2fR9rX4GKeeULbxieJhKqnIZGKIBRNX9iBfoDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4edhKQcxsGHWoOM0XViphLLHy2JfHIKA/DxZsK0phT3sXLaSai13SrHNfeDOSPo+9E164WZ19XZnPgzpymzxhQ4U85TpYEZ7g35jGZh1DXMD8iIiBN4twiqfKTAtpGd1wF94S6exExpDeQUHGss6UulWJtw2p1zsFweajbPaDhxqAvt3mPrOehIoEIP3y9iKaoYLPL+Q4HQaTketgk94iW4SGfVYBFuw2TcwaOefCSmuurYTu/+NVsevAbWPWaQH0EO1K6Of7KOPoS4CRLpr6yu1Wucbn80cJLmRm+fk26PxIIi6YXv5dugEv6Z5pwjlZ8pyfFAEm5Cnno/vOcbQFIDvhlmTMjoLGVFyQcbIRHn0kgY3ahR/MxthCnHOREWOVoszkNRx2jcJSI4/hwO8dI96rWF+khC4xK0p97+VqyH98ONbPHLWIk5/pzxNEXuTOP64nxu1KnJBwlDf/jNX/tE/5pUbBuAq3aUC3gMKZu6fCY5hUo5AakW8YEHdLvly7BySLH9vZ0S0JiN+0/9UXAcwGj9XAGQeZLd6SdQ4E8XcIp87rJ+q3HooL1eir3uQEm/RWm/FlbXH53LreClsAnxrTolAmls2rIEtnhgLQruQx8dY9dv74gBxfKjjzme+ZA55fWwOysRLUB86k7Uobp4nLt2QJj8tzGT4nh/8OoHcXMumPvItyVkqfTgMXfqZih1Erasvx8NsqW18tDw94TsftZWrkww2ms/NccqxwBDH3Xi7PVhgEfYD2iTrvhQJGNmU/b1dk/tX7lsmpcWuREX/1HICLADRELURTuJzFLIulxTV0y16hHxICSRXb6roIw1K8F3heqG3oDKV/gF8vU0pWl7/8Zx75AhIUdMuUc9iqxeeMsaToQ8be9Q9CA6Ip4VeF0TIoN+6Dox7nj8B7EW34J8haO215dtRKu6Dy5wNylfMdC+uhkX3ZsGfdsXbW9M=",
+                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+                "type": "CLEARKEY",
+                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyVE/waF1qfZqBfp4dZECNZAqACceAWEzvh3yhwa5+0cAGPXZsYNbN43NWLuVniMJjNtKhQlegawaTiOVRPl0CjH3RSFldNpIgCUqDHmMSPPw==",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
             },
             {
