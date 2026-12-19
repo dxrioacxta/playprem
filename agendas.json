@@ -26,19 +26,5 @@
         "target_category": "INTERNACIONALES🌎📺",
         "target_channel_name": "Canal 5 (MÉXICO)",
         "channel_name": "Canal 5 (MÉXICO)"
-    },
-    {
-        "id": "evento_003",
-        "date": "2026-12-18",
-        "category": "MLS",
-        "title": "Vancouver Whitecaps vs New England Revolution",
-        "subtitle": "⚽ Football",
-        "home_team": "Vancouver Whitecaps",
-        "away_team": "New England Revolution",
-        "time": "23:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "MLS 1",
-        "channel_name": "MLS 1"
     }
 ]
