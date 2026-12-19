@@ -422,18 +422,6 @@
                 }
             },
             {
-                "name": "ESPN PREMIUM OPC 2",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmrojjvvtDE6CEn5tfBhPpFO6OEeWT8MeT4mvuhqB71Wq9wsJ_uhllR2c&s=10",
-                "type": "HLS",
-                "headers": {
-                    "User-Agent": "Magma Player/10",
-                    "X-App": "ps",
-                    "X-Version": "10/1.0.9",
-                    "X-Did": "3db485a932e81c10"
-                },
-                "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V/oczjR2lfL+dvg/t4z0Q2W"
-            },
-            {
                 "name": "TNT SPORT",
                 "url": "SJaDv3i2fR9rX4GKeeULbxieJhKqnIZGKIBRNX9iBfoDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4edhKQcxsGHWoOM0XViphLLHy2JfHIKA/DxZsK0phT3sXLaSai13SrHNfeDOSPo+9E164WZ19XZnPgzpymzxhQ4U85TpYEZ7g35jGZh1DXMD8iIiBN4twiqfKTAtpGd1wF94S6exExpDeQUHGss6UulWJtw2p1zsFweajbPaDhxqAvt3mPrOehIoEIP3y9iKaoYLPL+Q4HQaTketgk94iW4SGfVYBFuw2TcwaOefCSmuurYTu/+NVsevAbWPWaQH0EO1K6Of7KOPoS4CRLpr6yu1Wucbn80cJLmRm+fk26PxIIi6YXv5dugEv6Z5pwjlZ8pyfFAEm5Cnno/vOcbQFIDvhlmTMjoLGVFyQcbIRHn0kgY3ahR/MxthCnHOREWOVoszkNRx2jcJSI4/hwO8dI96rWF+khC4xK0p97+VqyH98ONbPHLWIk5/pzxNEXuTOP64nxu1KnJBwlDf/jNX/tE/5pUbBuAq3aUC3gMKZu6fCY5hUo5AakW8YEHdLvly7BySLH9vZ0S0JiN+0/9UXAcwGj9XAGQeZLd6SdQ4E8XcIp87rJ+q3HooL1eir3uQEm/RWm/FlbXH53LreClsAnxrTolAmls2rIEtnhgLQruQx8dY9dv74gBxfKjjzme+ZA55fWwOysRLUB86k7Uobp4nLt2QJj8tzGT4nh/8OoHcXMumPvItyVkqfTgMXfqZih1Erasvx8NsqW18tDw94TsftZWrkww2ms/NccqxwBDH3Xi7PVhgEfYD2iTrvhQJGNmU/b1dk/tX7lsmpcWuREX/1HICLADRELURTuJzFLIulxTV0y16hHxICSRXb6roIw2JkVnr/j9QD80j3vNAiLJA/VvbjBws6zOjvWwS4b+JpZxgsq8dy3/8hXCyhhQugTNC+stoV9TscO6OGyjA5iEXV8x0L66GRfdmwZ92xdtb0w==",
                 "icono": "https://i.postimg.cc/zXj9wdCL/tnt-sports-chile-logo-png-seeklogo-400914.png",
