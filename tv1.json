@@ -337,6 +337,13 @@
           "Referer": "",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
+      },
+      {
+        "name": "MI TV",
+        "url": "dWENIRS7FLmcG9t5Ts0EsquI1I9H7xKMF3crocBhUVbeQUqgZXf+QdvwGCckKhrCkNtVIciBWU6YO5PIvcHH2g==",
+        "icono": "https://i.postimg.cc/7YM5zdCL/mi-tv-2fbedc2b66b540a6a8070fe9f50137c6.png",
+        "type": "HLS",
+        "drm_license_uri": ""
       }
     ]
   },
