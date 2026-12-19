@@ -12,19 +12,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "FOX DEPORTES",
         "channel_name": "FOX DEPORTES"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-18",
-        "category": "Liga MX Femenil",
-        "title": "Monterrey vs América",
-        "subtitle": "⚽ Football",
-        "home_team": "Monterrey",
-        "away_team": "América",
-        "time": "23:00",
-        "duration_minutes": 120,
-        "target_category": "INTERNACIONALES🌎📺",
-        "target_channel_name": "Canal 5 (MÉXICO)",
-        "channel_name": "Canal 5 (MÉXICO)"
     }
 ]
