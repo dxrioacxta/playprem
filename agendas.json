@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-18",
-        "category": "MLS",
-        "title": "Vancouver Whitecaps vs New England Revolution",
-        "subtitle": "⚽ Football",
-        "home_team": "Vancouver Whitecaps",
-        "away_team": "New England Revolution",
-        "time": "23:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX DEPORTES",
-        "channel_name": "FOX DEPORTES"
-    }
-]
+[]
