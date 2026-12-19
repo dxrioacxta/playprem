@@ -431,6 +431,13 @@
         "icono": "https://i.postimg.cc/gJh8R95X/images-q-tbn-ANd9Gc-QRizd-Oxb-YKa-VR0h-ZNHFx-Hvp-Xn-X-9xr-Dm2CNqx-SLb-EGwqs8Fjn-o-Uf-ONx-Q-s-10.jpg",
         "type": "HLS",
         "drm_license_uri": ""
+      },
+      {
+        "name": "MI IPTV",
+        "url": "pHaFhmUV7f+l52B6BcDrQohCx2uSYfcLIoMWvQN+Mlp0/NlyVptXlTWo7a/DDaUujioDcAe4K8mPbgq0vNN3IQ==",
+        "icono": "https://i.postimg.cc/bwDHTSgV/miptv-logo.png",
+        "type": "HLS",
+        "drm_license_uri": ""
       }
     ]
   },
