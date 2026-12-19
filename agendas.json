@@ -248,8 +248,8 @@
         "time": "17:00",
         "duration_minutes": 120,
         "target_category": "EVENTOS MAX",
-        "target_channel_name": "MLS 1",
-        "channel_name": "MLS 1"
+        "target_channel_name": "EVENTO 1",
+        "channel_name": "EVENTO 1"
     },
     {
         "id": "evento_019",
