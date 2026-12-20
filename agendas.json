@@ -30,20 +30,6 @@
     {
         "id": "evento_003",
         "date": "2026-12-19",
-        "category": "LaLiga",
-        "title": "Osasuna vs Villarreal",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Osasuna",
-        "away_team": "Villarreal",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS FLOW 1",
-        "channel_name": "DSPORTS FLOW 1"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-19",
         "category": "2.Bundesliga",
         "title": "Bochum vs Magdeburg",
         "subtitle": "⚽ Football",
@@ -56,7 +42,7 @@
         "channel_name": "FOX SPORTS"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-19",
         "category": "LaLiga",
         "title": "Barcelona vs Real Sociedad",
@@ -70,7 +56,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-19",
         "category": "Copa de Francia",
         "title": "Saint-Pierre Milizac vs PSG",
@@ -84,7 +70,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
@@ -98,7 +84,7 @@
         "channel_name": "ESPN PREMIUM FLOW"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
@@ -112,7 +98,7 @@
         "channel_name": "EVENTO 2"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-19",
         "category": "Copa Colombia",
         "title": "Once Caldas vs América de Cali",
