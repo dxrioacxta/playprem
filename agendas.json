@@ -16,20 +16,6 @@
     {
         "id": "evento_002",
         "date": "2026-12-19",
-        "category": "2.Bundesliga",
-        "title": "Bochum vs Magdeburg",
-        "subtitle": "⚽ Football",
-        "home_team": "Bochum",
-        "away_team": "Magdeburg",
-        "time": "16:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    },
-    {
-        "id": "evento_003",
-        "date": "2026-12-19",
         "category": "Copa de Francia",
         "title": "Saint-Pierre Milizac vs PSG",
         "subtitle": "🇫🇷 FRANCIA",
@@ -42,7 +28,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
