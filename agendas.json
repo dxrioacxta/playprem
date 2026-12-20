@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-19",
-        "category": "Copa de Francia",
-        "title": "Saint-Pierre Milizac vs PSG",
-        "subtitle": "🇫🇷 FRANCIA",
-        "home_team": "Saint-Pierre Milizac",
-        "away_team": "PSG",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "EVENTO 1",
-        "channel_name": "EVENTO 1"
-    }
-]
+[]
