@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-19",
-        "category": "Championship",
-        "title": "Southampton vs Blackburn Rovers",
-        "subtitle": "⚽ Football",
-        "home_team": "Southampton",
-        "away_team": "Blackburn Rovers",
-        "time": "12:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-19",
         "category": "Premier League",
         "title": "Manchester City vs Hull City",
         "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-19",
         "category": "Premier League",
         "title": "Bournemouth vs Coventry City",
@@ -42,7 +28,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-19",
         "category": "LaLiga",
         "title": "Valencia vs Espanyol",
@@ -56,7 +42,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_005",
+        "id": "evento_004",
         "date": "2026-12-19",
         "category": "Supercopa Arabia Saudita",
         "title": "Al Qadisiya vs Al Ahli",
@@ -70,7 +56,7 @@
         "channel_name": "FOX DEPORTES"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-19",
         "category": "Serie A",
         "title": "AC Milan vs Como",
@@ -84,7 +70,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-19",
         "category": "Bundesliga",
         "title": "RB Leipzig vs Borussia Dortmund",
@@ -98,7 +84,7 @@
         "channel_name": "EVENTO 2"
     },
     {
-        "id": "evento_008",
+        "id": "evento_007",
         "date": "2026-12-19",
         "category": "Premier League",
         "title": "Liverpool vs Tottenham Hotspur",
@@ -112,7 +98,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_009",
+        "id": "evento_008",
         "date": "2026-12-19",
         "category": "LaLiga",
         "title": "Osasuna vs Villarreal",
@@ -126,7 +112,7 @@
         "channel_name": "DSPORTS FLOW 1"
     },
     {
-        "id": "evento_010",
+        "id": "evento_009",
         "date": "2026-12-19",
         "category": "2.Bundesliga",
         "title": "Bochum vs Magdeburg",
@@ -140,7 +126,7 @@
         "channel_name": "FOX SPORTS"
     },
     {
-        "id": "evento_011",
+        "id": "evento_010",
         "date": "2026-12-19",
         "category": "Serie A",
         "title": "Roma vs Juventus",
@@ -154,7 +140,7 @@
         "channel_name": "ESPN 3"
     },
     {
-        "id": "evento_012",
+        "id": "evento_011",
         "date": "2026-12-19",
         "category": "LaLiga",
         "title": "Barcelona vs Real Sociedad",
@@ -168,7 +154,7 @@
         "channel_name": "ESPN 2"
     },
     {
-        "id": "evento_013",
+        "id": "evento_012",
         "date": "2026-12-19",
         "category": "Copa de Francia",
         "title": "Saint-Pierre Milizac vs PSG",
@@ -182,7 +168,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_014",
+        "id": "evento_013",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
@@ -196,7 +182,7 @@
         "channel_name": "ESPN PREMIUM FLOW"
     },
     {
-        "id": "evento_015",
+        "id": "evento_014",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
@@ -210,7 +196,7 @@
         "channel_name": "EVENTO 2"
     },
     {
-        "id": "evento_016",
+        "id": "evento_015",
         "date": "2026-12-19",
         "category": "Copa Colombia",
         "title": "Once Caldas vs América de Cali",
