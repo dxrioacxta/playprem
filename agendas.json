@@ -96,19 +96,5 @@
         "target_category": "EVENTOS MAX",
         "target_channel_name": "EVENTO 2",
         "channel_name": "EVENTO 2"
-    },
-    {
-        "id": "evento_008",
-        "date": "2026-12-19",
-        "category": "Copa Colombia",
-        "title": "Once Caldas vs América de Cali",
-        "subtitle": "🇨🇴 COLOMBIA",
-        "home_team": "Once Caldas",
-        "away_team": "América de Cali",
-        "time": "20:00",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "WIN SPORTS +",
-        "channel_name": "WIN SPORTS +"
     }
 ]
