@@ -1,40 +1,5 @@
 [
     {
-        "name": "EVENTOS MAX",
-        "samples": [
-            {
-                "name": "EVENTO 1",
-                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "HLS"
-            },
-            {
-                "name": "EVENTO 2",
-                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOo95Z4ndEfisa/SczNJjzOwGWmruznDqW55hKvEDJ6A/w==",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "HLS"
-            },
-            {
-                "name": "WIN SPORTS +",
-                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
-                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
-                "type": "HLS"
-            },
-            {
-                "name": "ESPN PREMIUM",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmrojjvvtDE6CEn5tfBhPpFO6OEeWT8MeT4mvuhqB71Wq9wsJ_uhllR2c&s=10",
-                "type": "HLS",
-                "headers": {
-                    "X-App": "ps",
-                    "X-Version": "10/1.0.9",
-                    "X-Did": "3db485a932e81c10",
-                    "User-Agent": "Magma Player/10"
-                },
-                "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V/oczjR2lfL+dvg/t4z0Q2W"
-            }
-        ]
-    },
-    {
         "name": "⚽FÚTBOL PARAGUAYO🇵🇾",
         "samples": [
             {
@@ -6343,6 +6308,41 @@
                 "headers": {
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
                 }
+            }
+        ]
+    },
+    {
+        "name": "EVENTOS MAX",
+        "samples": [
+            {
+                "name": "EVENTO 1",
+                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
+                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
+                "type": "HLS"
+            },
+            {
+                "name": "EVENTO 2",
+                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOo95Z4ndEfisa/SczNJjzOwGWmruznDqW55hKvEDJ6A/w==",
+                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
+                "type": "HLS"
+            },
+            {
+                "name": "WIN SPORTS +",
+                "url": "aTNbjKIaZufbn8axxI4liyCKSQ2lFnFBacDdi7LqhOrD08WF4N7dYlNR1a2AnkO4+GS2aZ6g52ukOu00HKO6jmKF2NXAFvvpml+Af7qKLtQ=",
+                "icono": "https://i.ibb.co/jPwH6HCY/file-00000000960c820eabbeaf815f89cd70.png",
+                "type": "HLS"
+            },
+            {
+                "name": "ESPN PREMIUM",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmrojjvvtDE6CEn5tfBhPpFO6OEeWT8MeT4mvuhqB71Wq9wsJ_uhllR2c&s=10",
+                "type": "HLS",
+                "headers": {
+                    "X-App": "ps",
+                    "X-Version": "10/1.0.9",
+                    "X-Did": "3db485a932e81c10",
+                    "User-Agent": "Magma Player/10"
+                },
+                "url": "K2epGMltpeduvtW5jRJ7/fvLBKp0UWmRKF9DTyc98V/oczjR2lfL+dvg/t4z0Q2W"
             }
         ]
     }
