@@ -2556,6 +2556,13 @@
         "drm_license_uri": ""
       },
       {
+        "name": "REDE TV HD",
+        "url": "CKoL5OEfLKnhchilvpzLu2k0YksE723gzwERT7HStZIwG+LUuE5PtzW+UPi/c0NO",
+        "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e77ec3ec8016c9fd59aead82a6eca6db.webp",
+        "type": "HLS",
+        "drm_license_uri": ""
+      },
+      {
         "name": "RECORD NEWS",
         "url": "HVW0WqBZ0V9Vv1KksH8DWPDf8CdqtPPQkQ7ME7EsedA+GkvA5p016iIkpEOWxjJ8ZsT1aqjeqJ8pLgodfBJS5g==",
         "icono": "https://i.postimg.cc/FKyh1VKp/record-415eada9b66b40ac82e498324294f0d4.png",
@@ -2566,13 +2573,6 @@
         "name": "FUTURA",
         "url": "oUPKeM27VHnbpX8CzRARydxpN5hvVjPS5EQycDKwxR5Kxv5mUxyANQ8oWyz4eXU0",
         "icono": "https://i.postimg.cc/8CGBDSH5/960px-Canal-Futura.png",
-        "type": "HLS",
-        "drm_license_uri": ""
-      },
-      {
-        "name": "REDE TV HD",
-        "url": "hsg4Hzi6WGZKz0/eDIqJKZMG9KN9AeXBEI8f/xk6VOa/6QfNV8BF5REaXZ2Lui0H",
-        "icono": "https://www.cxtv.com.br/img/Tvs/Logo/webp-l/e77ec3ec8016c9fd59aead82a6eca6db.webp",
         "type": "HLS",
         "drm_license_uri": ""
       },
