@@ -44,20 +44,6 @@
     {
         "id": "evento_004",
         "date": "2026-12-19",
-        "category": "LaLiga",
-        "title": "Barcelona vs Real Sociedad",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Barcelona",
-        "away_team": "Real Sociedad",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
-    },
-    {
-        "id": "evento_005",
-        "date": "2026-12-19",
         "category": "Copa de Francia",
         "title": "Saint-Pierre Milizac vs PSG",
         "subtitle": "🇫🇷 FRANCIA",
@@ -70,7 +56,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
@@ -84,7 +70,7 @@
         "channel_name": "ESPN PREMIUM FLOW"
     },
     {
-        "id": "evento_007",
+        "id": "evento_006",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
