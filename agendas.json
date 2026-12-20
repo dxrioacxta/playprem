@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-19",
-        "category": "Supercopa Arabia Saudita",
-        "title": "Al Qadisiya vs Al Ahli",
-        "subtitle": "⚽ Football",
-        "home_team": "Al Qadisiya",
-        "away_team": "Al Ahli",
-        "time": "13:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX DEPORTES",
-        "channel_name": "FOX DEPORTES"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-19",
         "category": "Copa de Francia",
         "title": "Saint-Pierre Milizac vs PSG",
         "subtitle": "🇫🇷 FRANCIA",
@@ -28,7 +14,7 @@
         "channel_name": "EVENTO 1"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-19",
         "category": "Trofeo de Campeones",
         "title": "River Plate vs Belgrano",
