@@ -687,6 +687,12 @@
                 "type": "HLS"
             },
             {
+                "name": "DAZN 3",
+                "url": "YXssjjdKMCKFVzOzR0DdLBB5CtMCsV3TBcgzx31ns4R10nd9yZgxH/PxP/2VSyfsxK6hXxx4//bPloB+kL88Aw==",
+                "icono": "https://i.imgur.com/2rXsq2m.png",
+                "type": "HLS"
+            },
+            {
                 "name": "PLUTO DEPORTES",
                 "icono": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG.png?format=webp&trim=true",
                 "headers": {
