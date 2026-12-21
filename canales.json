@@ -693,6 +693,12 @@
                 "type": "HLS"
             },
             {
+                "name": "DAZN F1",
+                "url": "YXssjjdKMCKFVzOzR0DdLBB5CtMCsV3TBcgzx31ns4R10nd9yZgxH/PxP/2VSyfs6cMJnpzsHY9fxwgjcMUgF35YMZxRZjRB9sPu2Kgb6h8=",
+                "icono": "https://i.imgur.com/yFCr5XX.png",
+                "type": "HLS"
+            },
+            {
                 "name": "PLUTO DEPORTES",
                 "icono": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG.png?format=webp&trim=true",
                 "headers": {
