@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-21",
-        "category": "Saudi Pro League",
-        "title": "Al Ittihad vs Al Shabab",
-        "subtitle": "⚽ Football",
-        "home_team": "Al Ittihad",
-        "away_team": "Al Shabab",
-        "time": "14:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX DEPORTES",
-        "channel_name": "FOX DEPORTES"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-21",
         "category": "LaLiga Hypermotion",
         "title": "Celta Fortuna vs Eldense",
         "subtitle": "🇪🇸 ESPAÑA",
@@ -28,7 +14,7 @@
         "channel_name": "LaLiga Hypermotion"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-21",
         "category": "Premier League",
         "title": "Chelsea vs Aston Villa",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-21",
         "category": "NFL",
         "title": "New England Patriots vs Kansas City Chiefs",
