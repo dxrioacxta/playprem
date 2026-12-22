@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-21",
-        "category": "LaLiga Hypermotion",
-        "title": "Celta Fortuna vs Eldense",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Celta Fortuna",
-        "away_team": "Eldense",
-        "time": "16:30",
-        "duration_minutes": 120,
-        "target_category": "⚽DEPORTES INTERNACIONAL 🌎",
-        "target_channel_name": "LaLiga Hypermotion",
-        "channel_name": "LaLiga Hypermotion"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-21",
         "category": "Premier League",
         "title": "Chelsea vs Aston Villa",
         "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
@@ -28,7 +14,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-21",
         "category": "NFL",
         "title": "New England Patriots vs Kansas City Chiefs",
