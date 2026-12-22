@@ -44,20 +44,6 @@
     {
         "id": "evento_004",
         "date": "2026-12-21",
-        "category": "LaLiga",
-        "title": "Athletic Club vs Real Betis",
-        "subtitle": "🇪🇸 ESPAÑA",
-        "home_team": "Athletic Club",
-        "away_team": "Real Betis",
-        "time": "17:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS 1",
-        "channel_name": "DSPORTS 1"
-    },
-    {
-        "id": "evento_005",
-        "date": "2026-12-21",
         "category": "Primeira Liga",
         "title": "Famalicão vs FC Porto",
         "subtitle": "🇵🇹 PORTUGAL",
@@ -70,7 +56,7 @@
         "channel_name": "DSPORTS2"
     },
     {
-        "id": "evento_006",
+        "id": "evento_005",
         "date": "2026-12-21",
         "category": "NFL",
         "title": "New England Patriots vs Kansas City Chiefs",
