@@ -2383,7 +2383,8 @@
                     },
                     {
                         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/12.m3u8",
-                        "type": "HLS"
+                        "type": "HLS",
+                        "drm_license_uri": "https://giftstorecasino.femon.net/?keyid=52e55c3298f2e07cbfe59eb48ffda940&key=0fb5916a14188e5eed56afb110e82af7"
                     }
                 ]
             },
