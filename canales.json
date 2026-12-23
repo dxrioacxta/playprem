@@ -750,6 +750,17 @@
                 "type": "HLS"
             },
             {
+                "name": "ESPN Deportes",
+                "category": "Deportes",
+                "epg_id": "ESPN Deportes.us",
+                "resolve_url": "",
+                "isLive": false,
+                "isHD": false,
+                "url": "DuRKmJzyj3WHr6EXq4b1SCS8Tad1uIdiHqmgFV9Oh/sT4QwH8MP0ZmGiMFZBLbBHLmIiRHPmvmaZ2QPiZ+rF/35YMZxRZjRB9sPu2Kgb6h8=",
+                "icono": "https://bestleague.pl/img/espndep.png",
+                "type": "HLS"
+            },
+            {
                 "name": "PLUTO FUTBOL",
                 "icono": "https://images.pluto.tv/channels/63c6e37e636b7e0007ccb635/colorLogoPNG.png?format=webp&trim=true",
                 "headers": {
