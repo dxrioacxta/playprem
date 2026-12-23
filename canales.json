@@ -4324,8 +4324,7 @@
                 "name": "TNT NOVELAS",
                 "url": "SJaDv3i2fR9rX4GKeeULb4IG5/d+xJPhObMgMfC6KtcDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4eeRb/tdqhChkNKw3Qq6rzDMBD1aFyBAt6c5prdYTa3RMraSai13SrHNfeDOSPo+9E1/Zf6w2RlxCI1Rz14jvylZO61t2LMvuOIJ9ydf/6gkMJE3xkZ2369koKHNcuJhSSt4S6exExpDeQUHGss6UulWJtw2p1zsFweajbPaDhxqAvt3mPrOehIoEIP3y9iKaoapu3e1/qpo/RBYFUpu1urXxUEmYLYiYRr1mQWkm4g/sLYTu/+NVsevAbWPWaQH0EO1K6Of7KOPoS4CRLpr6yu1Wucbn80cJLmRm+fk26PxIGhWn0npnzL/35AZii0QlQouYS+tdhi25FE5HRQmZuXKhlmTMjoLGVFyQcbIRHn0kgY3ahR/MxthCnHOREWOVoszkNRx2jcJSI4/hwO8dI96rWF+khC4xK0p97+VqyH98ONbPHLWIk5/pzxNEXuTOP64nxu1KnJBwlDf/jNX/tE/5pUbBuAq3aUC3gMKZu6fCY5hUo5AakW8YEHdLvly7BySLH9vZ0S0JiN+0/9UXAcwGj9XAGQeZLd6SdQ4E8XcIp87rJ+q3HooL1eir3uQEm/RWm/FlbXH53LreClsAnxrTolAmls2rIEtnhgLQruQx8dY9dv74gBxfKjjzme+ZA6nTsYA32VnWhK0Sfw6bSsuXa1cOIK2h0GuGQPsiNLCZAuK79hhntnuL4bk6f2YHGbF4BqzVY5GZoohWc0h+B/DmRVmW3Iqh71ZFheTWwk7hkDx1XTRA/8xsRDC3kHre2C8m+lEyg1O1Ip1BGX4Y8Cfc/pJAzZvsuuD0ChhC68lWaNUdX+58GvNJQfCILopYAHntNznHBkM4PNZOAnA/ajtK7+Ncriq5JkIxrNrUddMvBu6DOZBw1yiQyrI3J7shQI=",
                 "icono": "https://cdn.bo.flow.com.ar/images/content//228/228/NHkxUfsgs3z-DC1t0Jf2mA?tags=CH_LOGO",
-                "type": "CLEARKEY",
-                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jxTnh273GRjC1ancp7CU9Y26ZDjRVuWZM3TB+tQVGlkjEApsYZlhwsARJM7WD7mv5NOvtep7e5NOmirgfyT9hCaYeN/ErDaWSW7JCMKISi/OA==",
+                "type": "DASH",
                 "headers": {
                     "Origin": "https://portal.app.flow.com.py",
                     "Referer": "https://portal.app.flow.com.py/",
@@ -4340,7 +4339,33 @@
                     "Sec-Fetch-Site": "cross-site",
                     "Cache-Control": "no-cache, no-store, must-revalidate",
                     "Connection": "Keep-Alive"
-                }
+                },
+                "sources": [
+                    {
+                        "url": "https://edge-live09-hr.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4MTE5MjkyIiwic2lwIjoiMTg2LjE5MS4xMzMuNDgiLCJwYXRoIjoiL2xpdmUvYzdlZHMvQ2FuYWxfUFJPL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI2Zjg1NDNhNDViYzMxMzM2Iiwic2Vzc2lvbl9pZCI6ImY4MzgyM2ZjNGRiYWJjZTU2OWVhNDMwN2RlM2FmNzI0LTE3OTc5NDY0OTEtMTQ1IiwiY2xpZW50X2lkIjoiZmxvdzo5OTk5MDAwMDY5ODM4NTUtLWZsb3c6OTk5OTAwMDA2OTgzODU1OlAiLCJkZXZpY2VfaWQiOiJmODM4MjNmYzRkYmFiY2U1NjllYTQzMDdkZTNhZjcyNCIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNCIsImF1ZCI6IjMxNCIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.SM86i0vnrj4k7fu1s4UUHuy2W1WMVb_ANiA12M0J16MnT9dpCurdmOw72ROfV45sHYcB9mFh1Y-0fPdN-ztkmg==/live/c6eds/TBS/SA_Live_dash_enc/TBS.mpd",
+                        "type": "DASH",
+                        "headers": {
+                            "Origin": "https://portal.app.flow.com.py",
+                            "Referer": "https://portal.app.flow.com.py/",
+                            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+                            "Accept-Encoding": "identity",
+                            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+                            "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not-A.Brand\";v=\"24\", \"Brave\";v=\"131\"",
+                            "sec-ch-ua-mobile": "?0",
+                            "sec-ch-ua-platform": "\"Windows\"",
+                            "Sec-Fetch-Dest": "empty",
+                            "Sec-Fetch-Mode": "cors",
+                            "Sec-Fetch-Site": "cross-site",
+                            "Cache-Control": "no-cache, no-store, must-revalidate",
+                            "Connection": "Keep-Alive"
+                        },
+                        "drm_license_uri": "https://giftstorecasino.femon.net/?keyid=335d12d0d4515548f7f25bde9eef1b67&key=59a410da4f04672990f5112eea4dcdfb"
+                    },
+                    {
+                        "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/57.m3u8",
+                        "type": "HLS"
+                    }
+                ]
             },
             {
                 "name": "CINEMAX",
