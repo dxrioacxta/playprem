@@ -2340,7 +2340,7 @@
                 }
             },
             {
-                "name": "CANAL 26",
+                "name": "CANAL 267",
                 "url": "Yg0GIjyEd+DQHk5AbupMcM5Tz6NbbMD5eFzabi6VJNApzdl8zjo2VCcSLFzVbGYPf8/cZj6RBuHZ4AFXYT8qbPKlyiSk/M2mPSeG5Nxh8LbjwbLvxEVzi0AtXFVr5iED0QB86cI0cxQr/4rVJPUcc0kLPGUigM/lWGlRFEZZmLKRNPxrWs/BUDwT+v1UJ7qe8Df7fxYHFvPwUeC9C413QPCPVlXfVPpOMjMhnTq7RjWKn09hfHuFfq6VRrYIk3568DUyka4lFjPB7AyQIxe6Joqi3KW59uix37pY0T0VuCnapdsHnSerweaSziSiR8A5QtsVAWWbYwvNG+/+clVCER7n2oIJiGD1P6MJ8awltcWaVcJPIXMIzHMB3xToRFXkrTu4fpnkODqa8zxpr1z7BTSdey2bTZ/NcmtDDm/xLC680psZKwjEec+errePTp4/Un6gTtPIuCxBIorf63nj43bsAYd/WdohPhJwJ6D7IYm5HljB9jV75CER/BarHVVuYcAghcpVgWFpmZNI0PcOOzX+qdtxn8p9CnAo35OSE3Rgs0YNlPVKHFFcAUs9J5OdwaxQjJaDFYKqbYLpxREsiy9zYfB8M7dSwJoq1X/TUPlm40TUS4abNm+efWigfyM/bkwqHN1VZx26CqVS7XxDmMV0t5lcpP3+JedQe34qyito4x9U7GprO+ass66w1FjnoOzcBreaJTMJQ7IzB8A3GPgKbYowLIiZdg5JiaLEw/qaZIzklnCcm41AEkRxW2T6F0RUh5RnGvuyuDXumfpMi6BAJZ2DsHJPTd3R+H7Ntx80UoyUijbWZH04pjl7JLyx7Aag23STtzO0MZwcvH7veIL6MOa6c/dCyIsynOY2WPbS7ZjBxlbiwsHwiDee85FKZkJO1oDfiM3I/O7KI5RMRHNkwzJK+8c8M9hcRhqOCh2vYt2FGeh8S3eUAE/X9kSxuGlLHcQEZEaIXY6QUvuNTvSgo9+HQ5sjr8ejCMVBSg4mTkeGTS6CIR2HlJUwaBjLYQPxOzlqo/+5gLj5waKktw571U8dIZiZaZm7rfDD2q4t3WcwuzQiX7b3L/rpUzWx",
                 "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/u5NM8LAogdMb7qWMWD1jGg?tags=CH_LOGO",
                 "type": "DASH",
@@ -2377,8 +2377,7 @@
                             "Sec-Fetch-Site": "cross-site",
                             "Cache-Control": "no-cache, no-store, must-revalidate",
                             "Connection": "Keep-Alive"
-                        },
-                        "drm_license_uri": "https://giftstorecasino.femon.net/?keyid=52e55c3298f2e07cbfe59eb48ffda940&key=0fb5916a14188e5eed56afb110e82af7"
+                        }
                     },
                     {
                         "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/12.m3u8",
