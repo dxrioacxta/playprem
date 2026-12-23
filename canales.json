@@ -5664,6 +5664,17 @@
         "name": "CINE 24/7",
         "samples": [
             {
+                "name": "Caso Cerrado 24/7",
+                "category": "Entretenimiento",
+                "epg_id": "",
+                "resolve_url": "",
+                "isLive": false,
+                "isHD": false,
+                "url": "cj4mNZ27aJsou8m6YCTXc2b5tEfw9FusOQsRs/Tz3f0TSCSFpLnsenzu+kyknf6ozlgRDOCJ46JUE3/uUxV05+5tHsKAb9l1JEahRnHklplQl5HPcB3KIMdZRMCPgF6A",
+                "icono": "https://static.wikia.nocookie.net/logopedia/images/7/79/Caso_Cerrado_octubre_2018.png/revision/latest?cb=20200816205635&path-prefix=es",
+                "type": "HLS"
+            },
+            {
                 "name": "EL CHAVO",
                 "uri": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8",
                 "icono": "https://gia.tv/streams/pptv/211465.png",
