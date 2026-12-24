@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-23",
-        "category": "Euroliga",
-        "title": "Dubai Basketball vs Panathinaikos",
-        "subtitle": "⚽ Football",
-        "home_team": "Dubai Basketball",
-        "away_team": "Panathinaikos",
-        "time": "13:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS PLUS",
-        "channel_name": "DSPORTS PLUS"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-23",
         "category": "Supercopa Arabia Saudita - Final",
         "title": "Al Nassr vs Al Ahli",
         "subtitle": "⚽ Football",
