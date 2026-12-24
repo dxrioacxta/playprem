@@ -1,1 +1,16 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-24",
+        "category": "NFL",
+        "title": "Houston Texans vs Philadelphia Eagles",
+        "subtitle": "🏈 American Football",
+        "home_team": "Houston Texans",
+        "away_team": "Philadelphia Eagles",
+        "time": "22:15",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 5",
+        "channel_name": "ESPN 5"
+    }
+]
