@@ -412,28 +412,6 @@
                 "type": "CLEARKEY"
             },
             {
-                "name": "ESPN PREMIUM",
-                "url": "Yc4VJjTvFCIHuruuR96KyYEe3C4ChaC4h/LPxmwszJzU8nmjUAmlt1juvLpKEZ+iZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp/uzbv1oSebH7wF9WYCds3z1KKADz0AnbX87sQtdEKqmUHeEIWSu/91r/MSuAxK3il/7k/qaPq15E0cPp6g5J3SISGd/4O6arlmgdAuYfBYdLWEITXCQfjF8m1uqTCV9uc=",
-                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyZ5dYPT/bn/PXMmqsKUks8T3lQ7p+KJZQM5160mn7/GQUehdpjoZrYhHy949gZPA5D8U9PgRzw30sb2LUsLfJ8GBXTODGem34OWAcH8sChNw==",
-                "headers": {
-                    "Origin": "https://www.directvgo.com/",
-                    "Referer": "https://www.directvgo.com/",
-                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
-                    "Accept-Encoding": "identity",
-                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
-                    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not-A.Brand\";v=\"24\", \"Brave\";v=\"131\"",
-                    "sec-ch-ua-mobile": "?0",
-                    "sec-ch-ua-platform": "\"Windows\"",
-                    "Sec-Fetch-Dest": "empty",
-                    "Sec-Fetch-Mode": "cors",
-                    "Sec-Fetch-Site": "cross-site",
-                    "Cache-Control": "no-cache, no-store, must-revalidate",
-                    "Connection": "Keep-Alive"
-                }
-            },
-            {
                 "name": "TNT SPORT",
                 "url": "SJaDv3i2fR9rX4GKeeULb1HkU3+ssCxreb7frYIQhGMDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ecIMeWg1klTq7HwAQQsRFJ9UqkUiwY2zfRAALD5YTnEr7aSai13SrHNfeDOSPo+9E1HfW+203lBHp+BKdoHspBIO61t2LMvuOIJ9ydf/6gkMM0Vl0j1qIsqh+HkSKOxEjqSw4OWMDLfn5ci/o8DDgxrxH1lXINFG+Cbkj6FfSDulUfzwkOJ3fa924qP4k86yTaadj7SFCLLR4coPsRrKvpGbhYe3bY0Wt7YjV5D6TuZa0WEfLdgYq6s74XxU+SdAZRmFCU4a21JMPdYrw/t+iKvFgoL+aUdJsXELOekWjFX0jajc91gWfWUxhBhYrZVpz2WwYCxkuJDluqJKOxp3aqLgt1cNGZWh2iVmC8KIfrCKa1hfpIQuMStKfe/lash/fDWKyQDJjEc9YVh+3fN8KvBp6fhdTT/3RHZgeNwEmkavSr9EPwP8f4pO3iqepH43lbA5wX4fYrAeLxxDq90dDkIb15489NrimJDJ30Gy0Hlbc6zcA4dA1vZRBBn8XMDB1biSwk6vBr1Mrqe+zmnDmYGvAeKxLkYT2qPwhnWoJIHsA8h+bjWy573IFLVIMdUS5RnpPwywGhmsF5t8UXBvPZpHJ/dr4DCIT2orF3QdkVo+XJAdoV+l3MPmg+TkysyU2d/wC92amn2J8KmrmUjgKTYvehUTgRw2PownUrCzCAY9LxR3996OMsYpC/eA/FrBRr3HwDqw+hzcUb/gPm99tM3IMLKc+qfh9ggm7E7msDUs+xjsAGyWUQsCo8kMO3em1GlmFMXmQtP25Ann8Dmzoh0tCl0/9qGl9+SkZwDHmSX00plaH14NhgyB68A1Hy4msrlFjksEqJR7cG0T9OZvMQRzCxNhh+Rc23y09mnmpELOTeCtEAJlG1K9skCP8iAo0W336cvjd8DvDZnQPHtO7lH",
                 "icono": "https://i.postimg.cc/zXj9wdCL/tnt-sports-chile-logo-png-seeklogo-400914.png",
@@ -804,6 +782,28 @@
                 "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj1wIab7Sn21u76TecNl3MN34Gs-dVlLkHlPv6GBu_yA&s=10",
                 "url": "8xjzvLynnvpz1+XOCF0721Af4ubWqoXjK3AsP13hpU4e0S1g++M2fNXYDS00k2nTJge3xvkSHB5yw32tjTHjqcY+8ATFumY9gf0IktXFE18PrFR3tj13j2TnMyeMOeAiQGEx5Rtq2o1t65cFVR3N8w==",
                 "type": "DASH"
+            },
+            {
+                "name": "ESPN PREMIUM",
+                "url": "Yc4VJjTvFCIHuruuR96KyYEe3C4ChaC4h/LPxmwszJzU8nmjUAmlt1juvLpKEZ+iZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp/uzbv1oSebH7wF9WYCds3z1KKADz0AnbX87sQtdEKqmUHeEIWSu/91r/MSuAxK3il/7k/qaPq15E0cPp6g5J3SISGd/4O6arlmgdAuYfBYdLWEITXCQfjF8m1uqTCV9uc=",
+                "icono": "https://i.ibb.co/0jSPkhK/1917793265-ESPNPremium-11-png-c58d52a209062a470b942de50e11f529.png",
+                "type": "DASH",
+                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyZ5dYPT/bn/PXMmqsKUks8T3lQ7p+KJZQM5160mn7/GQUehdpjoZrYhHy949gZPA5D8U9PgRzw30sb2LUsLfJ8GBXTODGem34OWAcH8sChNw==",
+                "headers": {
+                    "Origin": "https://www.directvgo.com/",
+                    "Referer": "https://www.directvgo.com/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
+                    "Accept-Encoding": "identity",
+                    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
+                    "sec-ch-ua": "\"Chromium\";v=\"131\", \"Not-A.Brand\";v=\"24\", \"Brave\";v=\"131\"",
+                    "sec-ch-ua-mobile": "?0",
+                    "sec-ch-ua-platform": "\"Windows\"",
+                    "Sec-Fetch-Dest": "empty",
+                    "Sec-Fetch-Mode": "cors",
+                    "Sec-Fetch-Site": "cross-site",
+                    "Cache-Control": "no-cache, no-store, must-revalidate",
+                    "Connection": "Keep-Alive"
+                }
             },
             {
                 "name": "CLARO SPORTS FAST",
