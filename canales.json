@@ -4882,8 +4882,10 @@
                 "url": "SJaDv3i2fR9rX4GKeeULb1HkU3+ssCxreb7frYIQhGMDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ecIMeWg1klTq7HwAQQsRFJ9UqkUiwY2zfRAALD5YTnEr7aSai13SrHNfeDOSPo+9E1HfW+203lBHp+BKdoHspBIO61t2LMvuOIJ9ydf/6gkMM0Vl0j1qIsqh+HkSKOxEjqSw4OWMDLfn5ci/o8DDgxrxH1lXINFG+Cbkj6FfSDulUfzwkOJ3fa924qP4k86yTaadj7SFCLLR4coPsRrKvpGbhYe3bY0Wt7YjV5D6TuZa0WEfLdgYq6s74XxU+SdAZRmFCU4a21JMPdYrw/t+iKvFgoL+aUdJsXELOekWjFX0jajc91gWfWUxhBhYrZVpz2WwYCxkuJDluqJKOxp3aqLgt1cNGZWh2iVmC8KIfrCKa1hfpIQuMStKfe/lash/fDWKyQDJjEc9YVh+3fN8KvBp6fhdTT/3RHZgeNwEmkavSr9EPwP8f4pO3iqepH43lbA5wX4fYrAeLxxDq90dDkIb15489NrimJDJ30Gy0Hlbc6zcA4dA1vZRBBn8XMDB1biSwk6vBr1Mrqe+zmnDmYGvAeKxLkYT2qPwhnWoJIHsA8h+bjWy573IFLVIMdUS5RnpPwywGhmsF5t8UXBvPZpHJ/dr4DCIT2orF3QdkVo+XJAdoV+l3MPmg+TkysyU2d/wC92amn2J8KmrmUjgKTYvehUTgRw2PownUrCzCAY9LxR3996OMsYpC/eA/FrBRr3HwDqw+hzcUb/gPm99tM3IMLKc+qfh9ggm7E7msDUs+xjsAGyWUQsCo8kMO3em1GlmFMXmQtP25Ann8Dmzoh0tCl0/9qGl9+SkZwDHmSX00plaH14NhgyB68A1Hy4msr3JQMuOza3lphKXcPg9ZS6dZmSqSLhxmEeGdtCyeGNAPp9f8sa37RE5TUDgUzojRWfDqMA4ni9aBk58mQ1peMEV8x0L66GRfdmwZ92xdtb0w==",
                 "icono": "https://geo.edge.pontiscloud.com:9002/images/1284/CH_LOGO/800/542/0/0/34307524076949.png",
                 "type": "DASH",
-                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jzH0kMShUBAYUKDMNNCVpy1/kXjIV+5qUh68qy4GS9ANcOFVOvAvXAxPtIpawiWn4Vnj9fyWKhBzlmrMv/ygMYy5OYpGGBIXLaQVJu4oODS+Q==",
+                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwvnpSaqTJXEJffjj7p08zrxDY/sBsaVyp2y9MM0lIRnqx2VoFvshOuOPnSYYSFaebfg3CUPOaLwLHvfgn5z5n+4zIzjibV3nxzqSaCBSlyRc=",
                 "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
                     "Accept-Encoding": "identity",
                     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
