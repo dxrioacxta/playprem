@@ -982,6 +982,28 @@
                 "url": "NduOh5oBPUT5oLDKKwd2U9UCcAqBzt9+KuexZ6l4UOabeH9A5WJQC8uiWHWQOpSxNy6yCNF3dN404LUrXo/LaAWZ9j/tZV4BYR/RDdtDzEk=",
                 "icono": "https://i.imgur.com/Hf0EiaW.png",
                 "type": "HLS"
+            },
+            {
+                "name": "ESPN 5 (VEN)",
+                "category": "Deportes",
+                "epg_id": "",
+                "resolve_url": "",
+                "isLive": false,
+                "isHD": false,
+                "url": "hg9lDGkfs8Qn80/tOC0/zDfQS+a6V/nTgCG8oQ562uWX153r/kAykBbZT8WkCqcT0AtdpKTrPOaDGjhmriXt+NSwxfgu4RC7VtvY/H6MSwI=",
+                "icono": "https://imagenes.gatotv.com/logos/canales/claros/espn_5-mediano.png",
+                "type": "HLS"
+            },
+            {
+                "name": "ESPN 5 (EC)",
+                "category": "Deportes",
+                "epg_id": "",
+                "resolve_url": "",
+                "isLive": false,
+                "isHD": false,
+                "url": "do10JiMpiCcSsQpsCmEBjlQijq2MyjzGngW7tvMpWpBGQWS9QI1xRCq8hH7SmxT6F1p/jdJcLhLSIboR6HfY8w==",
+                "icono": "https://imagenes.gatotv.com/logos/canales/claros/espn_5-mediano.png",
+                "type": "HLS"
             }
         ]
     },
