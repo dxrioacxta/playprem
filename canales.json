@@ -391,6 +391,17 @@
                 }
             },
             {
+                "name": "ESPN LPF",
+                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9zuUENnt28NHbxyvdVm1MyGdinE9xcvNMQZuugp3Eo6gHPEYmtyU9VPIqLAZI1vAstKfTc46QSIy8g5eLkZszP9enRMY1umx4veQwlA/2UfnUoA3a5Ej2Ry+7SZzG4AqTw=",
+                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjb8xYYksAq7ZqpK1h_34Y4TtSblkFF10pnhH8_o3XPR8IqGbYwivYZU4&s=10",
+                "headers": {
+                    "Origin": "android_mobile.directvgo.com",
+                    "User-Agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1"
+                },
+                "url": "dXxgOoi1T1fNkkgqyZdu8NcOkpsTZsZ/o0zdVOh2HiMhdkLtcri1nZqWl3X4yJVPZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp/uzbv1oSebH7wF9WYCds3z1KKADz0AnbX87sQtdEKqmUHeEIWSu/91r/MSuAxK3in+sSjhPwLHVuaDBoQov1GgOdtkVSD5lL6uEHMshMybnbWEITXCQfjF8m1uqTCV9uc=",
+                "type": "DASH"
+            },
+            {
                 "name": "FOX TUBI",
                 "icono": "https://foxone.asset.viewlift.com/images/2025/12/01/fox-tubi-logo-1764604643459.png",
                 "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jyMXhSXnRGyCW628fGyWe7RcZDIuTYjqFTJBEeI6LtoOqrQ2ygqShFqPBCdT1M8tMYG92Z/LdWZuM/YKjROg4WDqOQquYMiPHWldYns8Uqc+Q==",
@@ -652,17 +663,6 @@
                     "Cache-Control": "no-cache, no-store, must-revalidate",
                     "Connection": "Keep-Alive"
                 }
-            },
-            {
-                "name": "ESPN LPF",
-                "drm_license_uri": "NFUTa1vm7Hzn5cmsGsR9puaR9nKRJ/A/0AiRdI2CM9zuUENnt28NHbxyvdVm1MyGdinE9xcvNMQZuugp3Eo6gHPEYmtyU9VPIqLAZI1vAstKfTc46QSIy8g5eLkZszP9enRMY1umx4veQwlA/2UfnUoA3a5Ej2Ry+7SZzG4AqTw=",
-                "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjb8xYYksAq7ZqpK1h_34Y4TtSblkFF10pnhH8_o3XPR8IqGbYwivYZU4&s=10",
-                "headers": {
-                    "User-Agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1",
-                    "Origin": "android_mobile.directvgo.com"
-                },
-                "url": "dXxgOoi1T1fNkkgqyZdu8NcOkpsTZsZ/o0zdVOh2HiMhdkLtcri1nZqWl3X4yJVPZ/H96OyletW6L0Z7D5PqQdx8Xm4CplFj5qVyY0qSVp/uzbv1oSebH7wF9WYCds3z1KKADz0AnbX87sQtdEKqmUHeEIWSu/91r/MSuAxK3in+sSjhPwLHVuaDBoQov1GgOdtkVSD5lL6uEHMshMybnbWEITXCQfjF8m1uqTCV9uc=",
-                "type": "CLEARKEY"
             }
         ]
     },
