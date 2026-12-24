@@ -4881,11 +4881,9 @@
                 "name": "UNIVERSAL CRIME",
                 "url": "jAJME2WlFTTzy6/K92m9JJarFGBdwV7ljK4P3lnZZeJEmIZGy/o7ZtVDCjQBHj92fROg5qs48KQcT+45qy5zEUugR1g4ON6OhjYTEwadDnv7p+zjYn22Xl5Ci3Nyg2uG/soKec228Eg8besXBCE2OcHLeaXzxbr0pQlD27bZw+JihdjVwBb76ZpfgH+6ii7U",
                 "icono": "https://geo.edge.pontiscloud.com:9002/images/1284/CH_LOGO/800/542/0/0/34307524076949.png",
-                "type": "CLEARKEY",
-                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jznbSCvXpbR8NRCZ1fEU+7Q",
+                "type": "DASH",
+                "drm_license_uri": "+pbG4BnXYeUPKF/ypQ73GWq1tKS7Degxtu2g23Hh5jzH0kMShUBAYUKDMNNCVpy1/kXjIV+5qUh68qy4GS9ANcOFVOvAvXAxPtIpawiWn4Vnj9fyWKhBzlmrMv/ygMYy5OYpGGBIXLaQVJu4oODS+Q==",
                 "headers": {
-                    "Origin": "",
-                    "Referer": "",
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36",
                     "Accept-Encoding": "identity",
                     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8",
