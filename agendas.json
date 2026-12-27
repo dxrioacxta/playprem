@@ -110,19 +110,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "ESPN 1",
         "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_009",
-        "date": "2026-12-26",
-        "category": "NFL",
-        "title": "Cincinnati Bengals vs Indianapolis Colts",
-        "subtitle": "🏈 American Football",
-        "home_team": "Cincinnati Bengals",
-        "away_team": "Indianapolis Colts",
-        "time": "18:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 2",
-        "channel_name": "ESPN 2"
     }
 ]
