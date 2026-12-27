@@ -1,16 +1,1 @@
-[
-    {
-        "id": "evento_001",
-        "date": "2026-12-26",
-        "category": "Premier League",
-        "title": "Hull City vs Liverpool",
-        "subtitle": "🏴󠁧󠁢󠁥󠁮󠁧󠁿 INGLATERRA",
-        "home_team": "Hull City",
-        "away_team": "Liverpool",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    }
-]
+[]
