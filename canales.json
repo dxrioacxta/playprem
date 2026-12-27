@@ -1611,10 +1611,15 @@
             },
             {
                 "name": "MONUMENTAL TV",
-                "url": "skL0SptDEV+upha/QLFyRpHXTdQFXWP4GGAw9thlg8utJ3JACsgthvpvrGK5xNdhgp5Q2guwtY2Y25auVZ69pVBsc/D2OT7scQS6woHsQxX/hQNixkqXXRxGgjCIH157",
+                "url": "SJaDv3i2fR9rX4GKeeULb+H9HjBX+Rqw3IaWyZXUdowDs89PK4MG+I6as5ns6VdIyUVn+TnxOWfrnN9NSRIF423BtaSIrQZwPRofbG7i4ecL0xf2oemiVgYRmxCIANG9dIIcxURWqmKsesXkrgK08BlnYfGHO7F3/BLPATOlzTdZJu14jTwB+vtEs0QjmY4eeuIVGxEHthXGv7S09sRX5uuwZd/f9R5v8w7yrJnts7AuI4Q4TM3ZEBA4bTxfTYHYC9hjthy72ju31tKWnWQygmcQ5Os6qPaysSGWjfNQfudBluJGNtGpmYH3FT3gXWuSwsp4RLI4zOizaH29Bsglrc7gzy/8ayS9jIFoogRonR/x8OvnzKBYwSwBAZd4rpRO5OLlshUpPwvORjNECIQMoInv46BMQXXeowJlCUH8WZBD6QBCqZkbFX+5wiRzq2JY/FBtOqMWxkWwxSocyreyUekEYjl4pvqKEu53PWmZ6p0a4KZIUvWpmCAZh4eL7BdfpCNUojyQ2amaSlKyR4bGuSo5i2dN9z0uUp6OhKP337Y8lf3YY0fD7+E5T4XIJ5yf8JxG/dkWsR2LecdlOUnJeqdX16lyILaUUxU0BuGbhmlnSTKwNob/QTKqv2MUevNwTbOIieTHSodrmKRvhbg3f6QBZRFQxHYbqk81ylRwjOY1HNqEwul4ahnlkLHxY1ly+oMrA2WU2r36QTw8tZjnzT1ihCf9LpYBGAi8q4Xk5zefg2R4F6yTnjEMDTzohbO+taul61Hh4pOR/RnJcNGwzZshfWdeg2XRIrDUHuQloNFYdAzmZ/KmX9zT5TeK6UZuw1aAf73HvEhZN+LyeaRKkIZPin2g6hJRK/JjNlUFA6g8MM8MDDOkqsqxFUZB82ivVN+UL3SNA1zwbXgy7L4cdS2GsZPhR/l5APE4cDOz5UQZ4P9ZVtE/+Gh0CY/qXIAKzgtDIAZV1X9gfzZGN65UvKIQak6v9VBgaFU6DhTrNahxzRoaQPIiiPFMtkn4Q9xE4/rAE8sERh0fIEgeLDecIw==",
                 "icono": "https://i.postimg.cc/9fj4Y4dj/monumental-fm-a475bc7540824a468ca857af6cd2fd84.png",
-                "type": "HLS",
-                "drm_license_uri": ""
+                "type": "CLEARKEY",
+                "drm_license_uri": "kRHKNycgmiPLAfzeq1zLrM8qIg4AVT+SlyCtxs2rN5/MElSW7lfpgKtroZslhucwExOVGYTxyrNQwA8opyzBcdCKTAqFhF6lOJ25ZABz9+j1qSeK8EToNtcUP5XoZ3tY4TNZUG4MtnB7ph9K7E0qH9mRt6zlNkUgvgMDN6kKT3U=",
+                "headers": {
+                    "Origin": "https://portal.app.flow.com.py",
+                    "Referer": "https://portal.app.flow.com.py/",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+                }
             },
             {
                 "name": "E 40",
