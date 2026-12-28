@@ -44,13 +44,6 @@
     "name": "📺FIERA PRODUCCIONES",
     "samples": [
       {
-        "name": "FIERA TV HD",
-        "url": "QKBQ25vWhdU3V1IAGVqSca/gCfNRRxodyYiS2dbUdYy/AnbO71yJmadQyytu3WVp",
-        "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
-        "type": "HLS",
-        "drm_license_uri": ""
-      },
-      {
         "name": "FIERA TV",
         "url": "NAHcO3RwzEHQjC13UPSh7CYHEKB0i44U3e7w32R2Ta707/0Z1+xS7207zivjNbd3",
         "icono": "https://imagizer.imageshack.com/img921/4702/OcIpwu.png",
