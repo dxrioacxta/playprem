@@ -44,6 +44,13 @@
     "name": "📺FIERA PRODUCCIONES",
     "samples": [
       {
+        "name": "PRUEBA",
+        "url": "QKBQ25vWhdU3V1IAGVqSccvccyoNLux6YN3RnbybUkpU3+MrUc1/oOgQ7vWZZyBth8ioe4AthKgYPkvg1BM5ymKF2NXAFvvpml+Af7qKLtQ=",
+        "icono": "https://portal.app.flow.com.py/assets/loader-CdbRMuF2.gif",
+        "type": "HLS",
+        "drm_license_uri": ""
+      },
+      {
         "name": "FIERA TV HD",
         "url": "QKBQ25vWhdU3V1IAGVqSca/gCfNRRxodyYiS2dbUdYy/AnbO71yJmadQyytu3WVp",
         "icono": "https://imagizer.imageshack.com/img923/9616/Vz97f6.png",
