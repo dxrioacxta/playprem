@@ -58,20 +58,6 @@
     {
         "id": "evento_005",
         "date": "2026-12-30",
-        "category": "Premier League",
-        "title": "Ipswich Town vs Chelsea",
-        "subtitle": "⚽ Football",
-        "home_team": "Ipswich Town",
-        "away_team": "Chelsea",
-        "time": "17:15",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "EVENTO 2",
-        "channel_name": "EVENTO 2"
-    },
-    {
-        "id": "evento_006",
-        "date": "2026-12-30",
         "category": "Fiesta Bowl",
         "title": "Miami Hurricanes vs Utah Utes",
         "subtitle": "⚽ Football",
