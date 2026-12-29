@@ -30,20 +30,6 @@
     {
         "id": "evento_003",
         "date": "2026-12-30",
-        "category": "Premier League",
-        "title": "Aston Villa vs Liverpool",
-        "subtitle": "⚽ Football",
-        "home_team": "Aston Villa",
-        "away_team": "Liverpool",
-        "time": "17:15",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-30",
         "category": "Fiesta Bowl",
         "title": "Miami Hurricanes vs Utah Utes",
         "subtitle": "⚽ Football",
