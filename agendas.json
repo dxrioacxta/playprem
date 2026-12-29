@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2026-12-30",
-        "category": "Premier League",
-        "title": "Coventry City vs Brentford",
-        "subtitle": "⚽ Football",
-        "home_team": "Coventry City",
-        "away_team": "Brentford",
-        "time": "16:30",
-        "duration_minutes": 120,
-        "target_category": "EVENTOS MAX",
-        "target_channel_name": "EVENTO 2",
-        "channel_name": "EVENTO 2"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-30",
         "category": "Euroliga",
         "title": "Paris Basketball vs Estrella Roja",
         "subtitle": "🏀 Basketball",
@@ -28,7 +14,7 @@
         "channel_name": "DSPORTS PLUS"
     },
     {
-        "id": "evento_003",
+        "id": "evento_002",
         "date": "2026-12-30",
         "category": "Fiesta Bowl",
         "title": "Miami Hurricanes vs Utah Utes",
