@@ -12,19 +12,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "DSPORTS 1",
         "channel_name": "DSPORTS 1"
-    },
-    {
-        "id": "evento_002",
-        "date": "2026-12-29",
-        "category": "Liga Nacional de Básquet",
-        "title": "San Martín vs Regatas Corrientes",
-        "subtitle": "⚽ Football",
-        "home_team": "San Martín",
-        "away_team": "Regatas Corrientes",
-        "time": "22:05",
-        "duration_minutes": 100,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "TYC SPORTS HD",
-        "channel_name": "TYC SPORTS HD"
     }
 ]
