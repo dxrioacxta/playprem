@@ -16,20 +16,6 @@
     {
         "id": "evento_002",
         "date": "2026-12-29",
-        "category": "Premier League",
-        "title": "Everton vs Manchester City",
-        "subtitle": "⚽ Football",
-        "home_team": "Everton",
-        "away_team": "Manchester City",
-        "time": "17:15",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 1",
-        "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_003",
-        "date": "2026-12-29",
         "category": "Primeira Liga",
         "title": "Benfica vs Sporting CP",
         "subtitle": "⚽ Football",
@@ -42,7 +28,7 @@
         "channel_name": "DSPORTS 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2026-12-29",
         "category": "Liga Nacional de Básquet",
         "title": "San Martín vs Regatas Corrientes",
