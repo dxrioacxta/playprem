@@ -68,19 +68,5 @@
         "target_category": "EVENTOS MAX",
         "target_channel_name": "EVENTO 2",
         "channel_name": "EVENTO 2"
-    },
-    {
-        "id": "evento_006",
-        "date": "2026-12-30",
-        "category": "Fiesta Bowl",
-        "title": "Miami Hurricanes vs Utah Utes",
-        "subtitle": "⚽ Football",
-        "home_team": "Miami Hurricanes",
-        "away_team": "Utah Utes",
-        "time": "21:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 4",
-        "channel_name": "ESPN 4"
     }
 ]
