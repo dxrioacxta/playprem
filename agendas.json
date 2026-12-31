@@ -1,1 +1,44 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2026-12-31",
+        "category": "Saudi Pro League",
+        "title": "Al Ittihad vs Al Taawoun",
+        "subtitle": "⚽ Football",
+        "home_team": "Al Ittihad",
+        "away_team": "Al Taawoun",
+        "time": "14:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX DEPORTES",
+        "channel_name": "FOX DEPORTES"
+    },
+    {
+        "id": "evento_002",
+        "date": "2026-12-31",
+        "category": "NFL",
+        "title": "Baltimore Ravens vs Cincinnati Bengals",
+        "subtitle": "🏈 American Football",
+        "home_team": "Baltimore Ravens",
+        "away_team": "Cincinnati Bengals",
+        "time": "22:15",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX SPORTS 3",
+        "channel_name": "FOX SPORTS 3"
+    },
+    {
+        "id": "evento_003",
+        "date": "2026-12-31",
+        "category": "United Cup",
+        "title": "Croacia vs Kazajistán",
+        "subtitle": "🎾 Tennis",
+        "home_team": "Croacia",
+        "away_team": "Kazajistán",
+        "time": "23:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "TYC SPORTS HD",
+        "channel_name": "TYC SPORTS HD"
+    }
+]
