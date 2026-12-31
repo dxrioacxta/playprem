@@ -30,20 +30,6 @@
     {
         "id": "evento_003",
         "date": "2026-12-30",
-        "category": "Euroliga",
-        "title": "Paris Basketball vs Estrella Roja",
-        "subtitle": "🏀 Basketball",
-        "home_team": "Paris Basketball",
-        "away_team": "Estrella Roja",
-        "time": "16:45",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "DSPORTS PLUS",
-        "channel_name": "DSPORTS PLUS"
-    },
-    {
-        "id": "evento_004",
-        "date": "2026-12-30",
         "category": "Premier League",
         "title": "Ipswich Town vs Chelsea",
         "subtitle": "⚽ Football",
