@@ -1,1 +1,86 @@
-[]
+[
+    {
+        "id": "evento_001",
+        "date": "2027-01-01",
+        "category": "Championship",
+        "title": "Millwall vs Wolverhampton Wanderers",
+        "subtitle": "⚽ Football",
+        "home_team": "Millwall",
+        "away_team": "Wolverhampton Wanderers",
+        "time": "09:30",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX SPORTS",
+        "channel_name": "FOX SPORTS"
+    },
+    {
+        "id": "evento_002",
+        "date": "2027-01-01",
+        "category": "Saudi Pro League",
+        "title": "Al Nassr vs Al Hilal",
+        "subtitle": "⚽ Football",
+        "home_team": "Al Nassr",
+        "away_team": "Al Hilal",
+        "time": "13:30",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX DEPORTES",
+        "channel_name": "FOX DEPORTES"
+    },
+    {
+        "id": "evento_003",
+        "date": "2027-01-01",
+        "category": "Championship",
+        "title": "Burnley vs Sheffield United",
+        "subtitle": "⚽ Football",
+        "home_team": "Burnley",
+        "away_team": "Sheffield United",
+        "time": "14:30",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "FOX SPORTS",
+        "channel_name": "FOX SPORTS"
+    },
+    {
+        "id": "evento_004",
+        "date": "2027-01-01",
+        "category": "Premier League",
+        "title": "Leeds United vs Everton",
+        "subtitle": "⚽ Football",
+        "home_team": "Leeds United",
+        "away_team": "Everton",
+        "time": "17:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 1",
+        "channel_name": "ESPN 1"
+    },
+    {
+        "id": "evento_005",
+        "date": "2027-01-01",
+        "category": "Peach Bowl",
+        "title": "BYU Cougars vs Georgia Bulldogs",
+        "subtitle": "🏀 Basketball",
+        "home_team": "BYU Cougars",
+        "away_team": "Georgia Bulldogs",
+        "time": "18:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 4",
+        "channel_name": "ESPN 4"
+    },
+    {
+        "id": "evento_006",
+        "date": "2027-01-01",
+        "category": "Rose Bowl",
+        "title": "Texas Longhorns vs Wake Forest",
+        "subtitle": "🏀 Basketball",
+        "home_team": "Texas Longhorns",
+        "away_team": "Wake Forest",
+        "time": "22:00",
+        "duration_minutes": 120,
+        "target_category": "⚽️DEPORTES FULL ARG",
+        "target_channel_name": "ESPN 4",
+        "channel_name": "ESPN 4"
+    }
+]
