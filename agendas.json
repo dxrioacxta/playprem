@@ -16,20 +16,6 @@
     {
         "id": "evento_002",
         "date": "2027-01-01",
-        "category": "Championship",
-        "title": "Burnley vs Sheffield United",
-        "subtitle": "⚽ Football",
-        "home_team": "Burnley",
-        "away_team": "Sheffield United",
-        "time": "14:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX SPORTS",
-        "channel_name": "FOX SPORTS"
-    },
-    {
-        "id": "evento_003",
-        "date": "2027-01-01",
         "category": "Premier League",
         "title": "Leeds United vs Everton",
         "subtitle": "⚽ Football",
@@ -42,7 +28,7 @@
         "channel_name": "ESPN 1"
     },
     {
-        "id": "evento_004",
+        "id": "evento_003",
         "date": "2027-01-01",
         "category": "Peach Bowl",
         "title": "BYU Cougars vs Georgia Bulldogs",
