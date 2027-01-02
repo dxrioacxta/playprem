@@ -26,19 +26,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "ESPN 1",
         "channel_name": "ESPN 1"
-    },
-    {
-        "id": "evento_003",
-        "date": "2027-01-01",
-        "category": "Peach Bowl",
-        "title": "BYU Cougars vs Georgia Bulldogs",
-        "subtitle": "🏀 Basketball",
-        "home_team": "BYU Cougars",
-        "away_team": "Georgia Bulldogs",
-        "time": "18:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 4",
-        "channel_name": "ESPN 4"
     }
 ]
