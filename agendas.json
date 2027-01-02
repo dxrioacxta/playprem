@@ -2,20 +2,6 @@
     {
         "id": "evento_001",
         "date": "2027-01-01",
-        "category": "Saudi Pro League",
-        "title": "Al Nassr vs Al Hilal",
-        "subtitle": "⚽ Football",
-        "home_team": "Al Nassr",
-        "away_team": "Al Hilal",
-        "time": "13:30",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "FOX DEPORTES",
-        "channel_name": "FOX DEPORTES"
-    },
-    {
-        "id": "evento_002",
-        "date": "2027-01-01",
         "category": "Premier League",
         "title": "Leeds United vs Everton",
         "subtitle": "⚽ Football",
