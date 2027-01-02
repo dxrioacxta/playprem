@@ -68,19 +68,5 @@
         "target_category": "⚽️DEPORTES FULL ARG",
         "target_channel_name": "ESPN 4",
         "channel_name": "ESPN 4"
-    },
-    {
-        "id": "evento_006",
-        "date": "2027-01-01",
-        "category": "Rose Bowl",
-        "title": "Texas Longhorns vs Wake Forest",
-        "subtitle": "🏀 Basketball",
-        "home_team": "Texas Longhorns",
-        "away_team": "Wake Forest",
-        "time": "22:00",
-        "duration_minutes": 120,
-        "target_category": "⚽️DEPORTES FULL ARG",
-        "target_channel_name": "ESPN 4",
-        "channel_name": "ESPN 4"
     }
 ]
